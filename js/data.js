@@ -239,10 +239,10 @@ const DATA = {
         "cls": "P4A",
         "num": 19,
         "name": "P4A 19號",
-        "time": 98.0,
-        "bestTime": 98.0,
-        "best10": 98.0,
-        "rawTime": 98.0,
+        "time": 98,
+        "bestTime": 98,
+        "best10": 98,
+        "rawTime": 98,
         "accuracy": 100,
         "cpm": 6
       },
@@ -498,10 +498,10 @@ const DATA = {
         "cls": "P4A",
         "num": 19,
         "name": "P4A 19號",
-        "time": 98.0,
-        "bestTime": 98.0,
-        "best10": 98.0,
-        "rawTime": 98.0,
+        "time": 98,
+        "bestTime": 98,
+        "best10": 98,
+        "rawTime": 98,
         "accuracy": 100,
         "cpm": 6
       },
@@ -565,56 +565,8 @@ const DATA = {
   "top40": [
     {
       "rank": 1,
-      "class": "P4F",
-      "seat": 33,
-      "name": "P4F 33號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-09 13:24:33",
-      "cls": "P4F",
-      "num": 33
-    },
-    {
-      "rank": 2,
-      "class": "P4F",
-      "seat": 9,
-      "name": "P4F 09號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-09 18:58:04",
-      "cls": "P4F",
-      "num": 9
-    },
-    {
-      "rank": 3,
-      "class": "P4A",
-      "seat": 22,
-      "name": "P4A 22號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-09 18:59:18",
-      "cls": "P4A",
-      "num": 22
-    },
-    {
-      "rank": 4,
-      "class": "P4B",
-      "seat": 4,
+      "cls": "P4B",
+      "num": 4,
       "name": "P4B 04號",
       "hw1": 100,
       "hw2": 100,
@@ -623,30 +575,12 @@ const DATA = {
       "total": 400,
       "stamps": 5,
       "badges": 5,
-      "date": "2026-11-09 19:08:13",
-      "cls": "P4B",
-      "num": 4
+      "date": "2026-11-16 13:11:46"
     },
     {
-      "rank": 5,
-      "class": "P4B",
-      "seat": 24,
-      "name": "P4B 24號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-09 19:37:03",
-      "cls": "P4B",
-      "num": 24
-    },
-    {
-      "rank": 6,
-      "class": "P4A",
-      "seat": 27,
+      "rank": 2,
+      "cls": "P4A",
+      "num": 27,
       "name": "P4A 27號",
       "hw1": 100,
       "hw2": 100,
@@ -655,14 +589,26 @@ const DATA = {
       "total": 400,
       "stamps": 5,
       "badges": 5,
-      "date": "2026-11-09 19:53:58",
-      "cls": "P4A",
-      "num": 27
+      "date": "2026-11-16 16:58:44"
     },
     {
-      "rank": 7,
-      "class": "P4E",
-      "seat": 26,
+      "rank": 3,
+      "cls": "P4F",
+      "num": 33,
+      "name": "P4F 33號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-16 17:16:49"
+    },
+    {
+      "rank": 4,
+      "cls": "P4E",
+      "num": 26,
       "name": "P4E 26號",
       "hw1": 100,
       "hw2": 100,
@@ -671,15 +617,13 @@ const DATA = {
       "total": 400,
       "stamps": 5,
       "badges": 5,
-      "date": "2026-11-09 19:57:27",
-      "cls": "P4E",
-      "num": 26
+      "date": "2026-11-16 17:51:51"
     },
     {
-      "rank": 8,
-      "class": "P4E",
-      "seat": 12,
-      "name": "P4E 12號",
+      "rank": 5,
+      "cls": "P4A",
+      "num": 22,
+      "name": "P4A 22號",
       "hw1": 100,
       "hw2": 100,
       "hw3": 100,
@@ -687,46 +631,12 @@ const DATA = {
       "total": 400,
       "stamps": 5,
       "badges": 5,
-      "date": "2026-11-09 20:02:00",
-      "cls": "P4E",
-      "num": 12
+      "date": "2026-11-16 18:43:11"
     },
     {
-      "rank": 9,
-      "class": "P4C",
-      "seat": 28,
-      "name": "P4C 28號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-09 20:03:32",
-      "cls": "P4C",
-      "num": 28
-    },
-    {
-      "rank": 10,
-      "class": "P4F",
-      "seat": 10,
-      "name": "P4F 10號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-09 20:24:22",
-      "cls": "P4F",
-      "num": 10
-    },
-    {
-      "rank": 11,
-      "class": "P4A",
-      "seat": 2,
+      "rank": 6,
+      "cls": "P4A",
+      "num": 2,
       "name": "P4A 02號",
       "hw1": 100,
       "hw2": 100,
@@ -735,31 +645,13 @@ const DATA = {
       "total": 400,
       "stamps": 5,
       "badges": 5,
-      "date": "2026-11-09 20:43:33",
-      "cls": "P4A",
-      "num": 2
+      "date": "2026-11-16 19:20:52"
     },
     {
-      "rank": 12,
-      "class": "P4F",
-      "seat": 7,
-      "name": "P4F 07號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-09 21:04:18",
+      "rank": 7,
       "cls": "P4F",
-      "num": 7
-    },
-    {
-      "rank": 13,
-      "class": "P4A",
-      "seat": 20,
-      "name": "P4A 20號",
+      "num": 10,
+      "name": "P4F 10號",
       "hw1": 100,
       "hw2": 100,
       "hw3": 100,
@@ -767,62 +659,12 @@ const DATA = {
       "total": 400,
       "stamps": 5,
       "badges": 5,
-      "date": "2026-11-09 21:05:12",
-      "cls": "P4A",
-      "num": 20
+      "date": "2026-11-16 20:32:47"
     },
     {
-      "rank": 14,
-      "class": "P4D",
-      "seat": 19,
-      "name": "P4D 19號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-09 21:06:40",
-      "cls": "P4D",
-      "num": 19
-    },
-    {
-      "rank": 15,
-      "class": "P4B",
-      "seat": 34,
-      "name": "P4B 34號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-09 21:30:34",
-      "cls": "P4B",
-      "num": 34
-    },
-    {
-      "rank": 16,
-      "class": "P4F",
-      "seat": 13,
-      "name": "P4F 13號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-09 21:36:39",
-      "cls": "P4F",
-      "num": 13
-    },
-    {
-      "rank": 17,
-      "class": "P4C",
-      "seat": 12,
+      "rank": 8,
+      "cls": "P4C",
+      "num": 12,
       "name": "P4C 12號",
       "hw1": 100,
       "hw2": 100,
@@ -831,14 +673,12 @@ const DATA = {
       "total": 400,
       "stamps": 5,
       "badges": 5,
-      "date": "2026-11-09 21:46:02",
-      "cls": "P4C",
-      "num": 12
+      "date": "2026-11-16 21:02:20"
     },
     {
-      "rank": 18,
-      "class": "P4C",
-      "seat": 4,
+      "rank": 9,
+      "cls": "P4C",
+      "num": 4,
       "name": "P4C 04號",
       "hw1": 100,
       "hw2": 100,
@@ -847,286 +687,12 @@ const DATA = {
       "total": 400,
       "stamps": 5,
       "badges": 5,
-      "date": "2026-11-09 21:49:21",
-      "cls": "P4C",
-      "num": 4
+      "date": "2026-11-16 21:04:25"
     },
     {
-      "rank": 19,
-      "class": "P4F",
-      "seat": 19,
-      "name": "P4F 19號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-10 19:08:44",
-      "cls": "P4F",
-      "num": 19
-    },
-    {
-      "rank": 20,
-      "class": "P4A",
-      "seat": 15,
-      "name": "P4A 15號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-10 19:17:58",
+      "rank": 10,
       "cls": "P4A",
-      "num": 15
-    },
-    {
-      "rank": 21,
-      "class": "P4D",
-      "seat": 12,
-      "name": "P4D 12號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-10 20:06:21",
-      "cls": "P4D",
-      "num": 12
-    },
-    {
-      "rank": 22,
-      "class": "P4D",
-      "seat": 20,
-      "name": "P4D 20號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-10 20:17:25",
-      "cls": "P4D",
-      "num": 20
-    },
-    {
-      "rank": 23,
-      "class": "P4E",
-      "seat": 16,
-      "name": "P4E 16號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-10 20:28:47",
-      "cls": "P4E",
-      "num": 16
-    },
-    {
-      "rank": 24,
-      "class": "P4E",
-      "seat": 29,
-      "name": "P4E 29號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-10 20:35:14",
-      "cls": "P4E",
-      "num": 29
-    },
-    {
-      "rank": 25,
-      "class": "P4D",
-      "seat": 33,
-      "name": "P4D 33號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-10 20:41:48",
-      "cls": "P4D",
-      "num": 33
-    },
-    {
-      "rank": 26,
-      "class": "P4E",
-      "seat": 18,
-      "name": "P4E 18號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-10 20:51:49",
-      "cls": "P4E",
-      "num": 18
-    },
-    {
-      "rank": 27,
-      "class": "P4A",
-      "seat": 8,
-      "name": "P4A 08號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-10 20:54:16",
-      "cls": "P4A",
-      "num": 8
-    },
-    {
-      "rank": 28,
-      "class": "P4F",
-      "seat": 22,
-      "name": "P4F 22號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-10 21:08:10",
-      "cls": "P4F",
-      "num": 22
-    },
-    {
-      "rank": 29,
-      "class": "P4A",
-      "seat": 26,
-      "name": "P4A 26號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-10 21:42:37",
-      "cls": "P4A",
-      "num": 26
-    },
-    {
-      "rank": 30,
-      "class": "P4B",
-      "seat": 21,
-      "name": "P4B 21號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-10 22:10:06",
-      "cls": "P4B",
-      "num": 21
-    },
-    {
-      "rank": 31,
-      "class": "P4C",
-      "seat": 9,
-      "name": "P4C 09號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-10 22:20:18",
-      "cls": "P4C",
-      "num": 9
-    },
-    {
-      "rank": 32,
-      "class": "P4B",
-      "seat": 7,
-      "name": "P4B 07號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-11 15:55:55",
-      "cls": "P4B",
-      "num": 7
-    },
-    {
-      "rank": 33,
-      "class": "P4A",
-      "seat": 21,
-      "name": "P4A 21號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-11 17:33:34",
-      "cls": "P4A",
-      "num": 21
-    },
-    {
-      "rank": 34,
-      "class": "P4B",
-      "seat": 18,
-      "name": "P4B 18號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-11 18:26:00",
-      "cls": "P4B",
-      "num": 18
-    },
-    {
-      "rank": 35,
-      "class": "P4A",
-      "seat": 18,
-      "name": "P4A 18號",
-      "hw1": 100,
-      "hw2": 100,
-      "hw3": 100,
-      "hw4": 100,
-      "total": 400,
-      "stamps": 5,
-      "badges": 5,
-      "date": "2026-11-11 20:26:27",
-      "cls": "P4A",
-      "num": 18
-    },
-    {
-      "rank": 36,
-      "class": "P4A",
-      "seat": 19,
+      "num": 19,
       "name": "P4A 19號",
       "hw1": 100,
       "hw2": 100,
@@ -1135,15 +701,167 @@ const DATA = {
       "total": 400,
       "stamps": 5,
       "badges": 5,
-      "date": "2026-11-11 20:41:53",
+      "date": "2026-11-16 21:22:45"
+    },
+    {
+      "rank": 11,
+      "cls": "P4B",
+      "num": 34,
+      "name": "P4B 34號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-16 21:48:41"
+    },
+    {
+      "rank": 12,
+      "cls": "P4F",
+      "num": 14,
+      "name": "P4F 14號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-16 22:07:25"
+    },
+    {
+      "rank": 13,
+      "cls": "P4D",
+      "num": 19,
+      "name": "P4D 19號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-17 19:13:10"
+    },
+    {
+      "rank": 14,
+      "cls": "P4F",
+      "num": 9,
+      "name": "P4F 09號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-17 19:16:25"
+    },
+    {
+      "rank": 15,
+      "cls": "P4E",
+      "num": 18,
+      "name": "P4E 18號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-17 20:26:45"
+    },
+    {
+      "rank": 16,
+      "cls": "P4B",
+      "num": 26,
+      "name": "P4B 26號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-17 20:47:51"
+    },
+    {
+      "rank": 17,
+      "cls": "P4F",
+      "num": 19,
+      "name": "P4F 19號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-17 20:53:01"
+    },
+    {
+      "rank": 18,
+      "cls": "P4D",
+      "num": 33,
+      "name": "P4D 33號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-17 20:53:08"
+    },
+    {
+      "rank": 19,
+      "cls": "P4E",
+      "num": 12,
+      "name": "P4E 12號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-17 20:54:59"
+    },
+    {
+      "rank": 20,
+      "cls": "P4D",
+      "num": 20,
+      "name": "P4D 20號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-17 20:59:39"
+    },
+    {
+      "rank": 21,
+      "cls": "P4F",
+      "num": 22,
+      "name": "P4F 22號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-17 21:14:15"
+    },
+    {
+      "rank": 22,
       "cls": "P4A",
-      "num": 19
-    },
-    {
-      "rank": 37,
-      "class": "P4C",
-      "seat": 7,
-      "name": "P4C 07號",
+      "num": 32,
+      "name": "P4A 32號",
       "hw1": 100,
       "hw2": 100,
       "hw3": 100,
@@ -1151,15 +869,13 @@ const DATA = {
       "total": 400,
       "stamps": 5,
       "badges": 5,
-      "date": "2026-11-11 20:51:34",
-      "cls": "P4C",
-      "num": 7
+      "date": "2026-11-18 16:15:15"
     },
     {
-      "rank": 38,
-      "class": "P4C",
-      "seat": 6,
-      "name": "P4C 06號",
+      "rank": 23,
+      "cls": "P4A",
+      "num": 7,
+      "name": "P4A 07號",
       "hw1": 100,
       "hw2": 100,
       "hw3": 100,
@@ -1167,14 +883,12 @@ const DATA = {
       "total": 400,
       "stamps": 5,
       "badges": 5,
-      "date": "2026-11-11 20:54:34",
-      "cls": "P4C",
-      "num": 6
+      "date": "2026-11-18 20:33:55"
     },
     {
-      "rank": 39,
-      "class": "P4E",
-      "seat": 15,
+      "rank": 24,
+      "cls": "P4E",
+      "num": 15,
       "name": "P4E 15號",
       "hw1": 100,
       "hw2": 100,
@@ -1183,14 +897,12 @@ const DATA = {
       "total": 400,
       "stamps": 5,
       "badges": 5,
-      "date": "2026-11-11 21:26:45",
-      "cls": "P4E",
-      "num": 15
+      "date": "2026-11-18 20:43:08"
     },
     {
-      "rank": 40,
-      "class": "P4E",
-      "seat": 24,
+      "rank": 25,
+      "cls": "P4E",
+      "num": 24,
       "name": "P4E 24號",
       "hw1": 100,
       "hw2": 100,
@@ -1199,33 +911,225 @@ const DATA = {
       "total": 400,
       "stamps": 5,
       "badges": 5,
-      "date": "2026-11-11 22:00:00",
+      "date": "2026-11-18 20:53:12"
+    },
+    {
+      "rank": 26,
+      "cls": "P4C",
+      "num": 31,
+      "name": "P4C 31號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-18 21:52:21"
+    },
+    {
+      "rank": 27,
       "cls": "P4E",
-      "num": 24
+      "num": 34,
+      "name": "P4E 34號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-18 23:06:59"
+    },
+    {
+      "rank": 28,
+      "cls": "P4C",
+      "num": 7,
+      "name": "P4C 07號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-19 17:34:47"
+    },
+    {
+      "rank": 29,
+      "cls": "P4D",
+      "num": 12,
+      "name": "P4D 12號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-19 18:44:51"
+    },
+    {
+      "rank": 30,
+      "cls": "P4B",
+      "num": 8,
+      "name": "P4B 08號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-19 18:50:45"
+    },
+    {
+      "rank": 31,
+      "cls": "P4C",
+      "num": 35,
+      "name": "P4C 35號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-19 19:59:11"
+    },
+    {
+      "rank": 32,
+      "cls": "P4A",
+      "num": 12,
+      "name": "P4A 12號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-19 21:13:31"
+    },
+    {
+      "rank": 33,
+      "cls": "P4F",
+      "num": 31,
+      "name": "P4F 31號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-19 21:24:44"
+    },
+    {
+      "rank": 34,
+      "cls": "P4B",
+      "num": 19,
+      "name": "P4B 19號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-19 22:43:36"
+    },
+    {
+      "rank": 35,
+      "cls": "P4A",
+      "num": 10,
+      "name": "P4A 10號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-20 16:28:53"
+    },
+    {
+      "rank": 36,
+      "cls": "P4C",
+      "num": 26,
+      "name": "P4C 26號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-20 19:37:51"
+    },
+    {
+      "rank": 37,
+      "cls": "P4B",
+      "num": 22,
+      "name": "P4B 22號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-20 20:55:09"
+    },
+    {
+      "rank": 38,
+      "cls": "P4C",
+      "num": 6,
+      "name": "P4C 06號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-20 21:19:02"
+    },
+    {
+      "rank": 39,
+      "cls": "P4A",
+      "num": 28,
+      "name": "P4A 28號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-20 21:32:24"
+    },
+    {
+      "rank": 40,
+      "cls": "P4E",
+      "num": 29,
+      "name": "P4E 29號",
+      "hw1": 100,
+      "hw2": 100,
+      "hw3": 100,
+      "hw4": 100,
+      "total": 400,
+      "stamps": 5,
+      "badges": 5,
+      "date": "2026-11-20 21:43:51"
     }
   ],
   "class_top10": {
     "P4A": [
       {
         "rank": 1,
-        "class": "P4A",
-        "seat": 22,
-        "name": "P4A 22號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-09 18:59:18",
         "cls": "P4A",
-        "num": 22
-      },
-      {
-        "rank": 2,
-        "class": "P4A",
-        "seat": 27,
+        "num": 27,
         "name": "P4A 27號",
         "hw1": 100,
         "hw2": 100,
@@ -1234,14 +1138,26 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-09 19:53:58",
+        "date": "2026-11-16 16:58:44"
+      },
+      {
+        "rank": 2,
         "cls": "P4A",
-        "num": 27
+        "num": 22,
+        "name": "P4A 22號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-16 18:43:11"
       },
       {
         "rank": 3,
-        "class": "P4A",
-        "seat": 2,
+        "cls": "P4A",
+        "num": 2,
         "name": "P4A 02號",
         "hw1": 100,
         "hw2": 100,
@@ -1250,110 +1166,12 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-09 20:43:33",
-        "cls": "P4A",
-        "num": 2
+        "date": "2026-11-16 19:20:52"
       },
       {
         "rank": 4,
-        "class": "P4A",
-        "seat": 20,
-        "name": "P4A 20號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-09 21:05:12",
         "cls": "P4A",
-        "num": 20
-      },
-      {
-        "rank": 5,
-        "class": "P4A",
-        "seat": 15,
-        "name": "P4A 15號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-10 19:17:58",
-        "cls": "P4A",
-        "num": 15
-      },
-      {
-        "rank": 6,
-        "class": "P4A",
-        "seat": 8,
-        "name": "P4A 08號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-10 20:54:16",
-        "cls": "P4A",
-        "num": 8
-      },
-      {
-        "rank": 7,
-        "class": "P4A",
-        "seat": 26,
-        "name": "P4A 26號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-10 21:42:37",
-        "cls": "P4A",
-        "num": 26
-      },
-      {
-        "rank": 8,
-        "class": "P4A",
-        "seat": 21,
-        "name": "P4A 21號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-11 17:33:34",
-        "cls": "P4A",
-        "num": 21
-      },
-      {
-        "rank": 9,
-        "class": "P4A",
-        "seat": 18,
-        "name": "P4A 18號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-11 20:26:27",
-        "cls": "P4A",
-        "num": 18
-      },
-      {
-        "rank": 10,
-        "class": "P4A",
-        "seat": 19,
+        "num": 19,
         "name": "P4A 19號",
         "hw1": 100,
         "hw2": 100,
@@ -1362,16 +1180,98 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-11 20:41:53",
+        "date": "2026-11-16 21:22:45"
+      },
+      {
+        "rank": 5,
         "cls": "P4A",
-        "num": 19
+        "num": 32,
+        "name": "P4A 32號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-18 16:15:15"
+      },
+      {
+        "rank": 6,
+        "cls": "P4A",
+        "num": 7,
+        "name": "P4A 07號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-18 20:33:55"
+      },
+      {
+        "rank": 7,
+        "cls": "P4A",
+        "num": 12,
+        "name": "P4A 12號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-19 21:13:31"
+      },
+      {
+        "rank": 8,
+        "cls": "P4A",
+        "num": 10,
+        "name": "P4A 10號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-20 16:28:53"
+      },
+      {
+        "rank": 9,
+        "cls": "P4A",
+        "num": 28,
+        "name": "P4A 28號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-20 21:32:24"
+      },
+      {
+        "rank": 10,
+        "cls": "P4A",
+        "num": 17,
+        "name": "P4A 17號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-21 09:53:20"
       }
     ],
     "P4B": [
       {
         "rank": 1,
-        "class": "P4B",
-        "seat": 4,
+        "cls": "P4B",
+        "num": 4,
         "name": "P4B 04號",
         "hw1": 100,
         "hw2": 100,
@@ -1380,30 +1280,12 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-09 19:08:13",
-        "cls": "P4B",
-        "num": 4
+        "date": "2026-11-16 13:11:46"
       },
       {
         "rank": 2,
-        "class": "P4B",
-        "seat": 24,
-        "name": "P4B 24號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-09 19:37:03",
         "cls": "P4B",
-        "num": 24
-      },
-      {
-        "rank": 3,
-        "class": "P4B",
-        "seat": 34,
+        "num": 34,
         "name": "P4B 34號",
         "hw1": 100,
         "hw2": 100,
@@ -1412,62 +1294,26 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-09 21:30:34",
+        "date": "2026-11-16 21:48:41"
+      },
+      {
+        "rank": 3,
         "cls": "P4B",
-        "num": 34
+        "num": 26,
+        "name": "P4B 26號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-17 20:47:51"
       },
       {
         "rank": 4,
-        "class": "P4B",
-        "seat": 21,
-        "name": "P4B 21號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-10 22:10:06",
         "cls": "P4B",
-        "num": 21
-      },
-      {
-        "rank": 5,
-        "class": "P4B",
-        "seat": 7,
-        "name": "P4B 07號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-11 15:55:55",
-        "cls": "P4B",
-        "num": 7
-      },
-      {
-        "rank": 6,
-        "class": "P4B",
-        "seat": 18,
-        "name": "P4B 18號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-11 18:26:00",
-        "cls": "P4B",
-        "num": 18
-      },
-      {
-        "rank": 7,
-        "class": "P4B",
-        "seat": 8,
+        "num": 8,
         "name": "P4B 08號",
         "hw1": 100,
         "hw2": 100,
@@ -1476,14 +1322,82 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-12 19:11:23",
+        "date": "2026-11-19 18:50:45"
+      },
+      {
+        "rank": 5,
         "cls": "P4B",
-        "num": 8
+        "num": 19,
+        "name": "P4B 19號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-19 22:43:36"
+      },
+      {
+        "rank": 6,
+        "cls": "P4B",
+        "num": 22,
+        "name": "P4B 22號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-20 20:55:09"
+      },
+      {
+        "rank": 7,
+        "cls": "P4B",
+        "num": 2,
+        "name": "P4B 02號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-21 17:22:16"
       },
       {
         "rank": 8,
-        "class": "P4B",
-        "seat": 16,
+        "cls": "P4B",
+        "num": 28,
+        "name": "P4B 28號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-21 20:11:15"
+      },
+      {
+        "rank": 9,
+        "cls": "P4B",
+        "num": 11,
+        "name": "P4B 11號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-21 20:41:18"
+      },
+      {
+        "rank": 10,
+        "cls": "P4B",
+        "num": 16,
         "name": "P4B 16號",
         "hw1": 100,
         "hw2": 100,
@@ -1492,64 +1406,14 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-13 15:17:05",
-        "cls": "P4B",
-        "num": 16
-      },
-      {
-        "rank": 9,
-        "class": "P4B",
-        "seat": 17,
-        "name": "P4B 17號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-14 09:43:21",
-        "cls": "P4B",
-        "num": 17
-      },
-      {
-        "rank": 10,
-        "class": "P4B",
-        "seat": 13,
-        "name": "P4B 13號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-14 10:01:27",
-        "cls": "P4B",
-        "num": 13
+        "date": "2026-11-22 09:59:33"
       }
     ],
     "P4C": [
       {
         "rank": 1,
-        "class": "P4C",
-        "seat": 28,
-        "name": "P4C 28號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-09 20:03:32",
         "cls": "P4C",
-        "num": 28
-      },
-      {
-        "rank": 2,
-        "class": "P4C",
-        "seat": 12,
+        "num": 12,
         "name": "P4C 12號",
         "hw1": 100,
         "hw2": 100,
@@ -1558,14 +1422,12 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-09 21:46:02",
-        "cls": "P4C",
-        "num": 12
+        "date": "2026-11-16 21:02:20"
       },
       {
-        "rank": 3,
-        "class": "P4C",
-        "seat": 4,
+        "rank": 2,
+        "cls": "P4C",
+        "num": 4,
         "name": "P4C 04號",
         "hw1": 100,
         "hw2": 100,
@@ -1574,15 +1436,13 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-09 21:49:21",
-        "cls": "P4C",
-        "num": 4
+        "date": "2026-11-16 21:04:25"
       },
       {
-        "rank": 4,
-        "class": "P4C",
-        "seat": 9,
-        "name": "P4C 09號",
+        "rank": 3,
+        "cls": "P4C",
+        "num": 31,
+        "name": "P4C 31號",
         "hw1": 100,
         "hw2": 100,
         "hw3": 100,
@@ -1590,14 +1450,12 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-10 22:20:18",
-        "cls": "P4C",
-        "num": 9
+        "date": "2026-11-18 21:52:21"
       },
       {
-        "rank": 5,
-        "class": "P4C",
-        "seat": 7,
+        "rank": 4,
+        "cls": "P4C",
+        "num": 7,
         "name": "P4C 07號",
         "hw1": 100,
         "hw2": 100,
@@ -1606,30 +1464,12 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-11 20:51:34",
-        "cls": "P4C",
-        "num": 7
+        "date": "2026-11-19 17:34:47"
       },
       {
-        "rank": 6,
-        "class": "P4C",
-        "seat": 6,
-        "name": "P4C 06號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-11 20:54:34",
+        "rank": 5,
         "cls": "P4C",
-        "num": 6
-      },
-      {
-        "rank": 7,
-        "class": "P4C",
-        "seat": 35,
+        "num": 35,
         "name": "P4C 35號",
         "hw1": 100,
         "hw2": 100,
@@ -1638,14 +1478,40 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-12 20:44:07",
+        "date": "2026-11-19 19:59:11"
+      },
+      {
+        "rank": 6,
         "cls": "P4C",
-        "num": 35
+        "num": 26,
+        "name": "P4C 26號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-20 19:37:51"
+      },
+      {
+        "rank": 7,
+        "cls": "P4C",
+        "num": 6,
+        "name": "P4C 06號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-20 21:19:02"
       },
       {
         "rank": 8,
-        "class": "P4C",
-        "seat": 13,
+        "cls": "P4C",
+        "num": 13,
         "name": "P4C 13號",
         "hw1": 100,
         "hw2": 100,
@@ -1654,15 +1520,13 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-12 20:47:53",
-        "cls": "P4C",
-        "num": 13
+        "date": "2026-11-21 20:31:45"
       },
       {
         "rank": 9,
-        "class": "P4C",
-        "seat": 27,
-        "name": "P4C 27號",
+        "cls": "P4C",
+        "num": 1,
+        "name": "P4C 01號",
         "hw1": 100,
         "hw2": 100,
         "hw3": 100,
@@ -1670,15 +1534,13 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-14 15:08:54",
-        "cls": "P4C",
-        "num": 27
+        "date": "2026-11-21 21:49:38"
       },
       {
         "rank": 10,
-        "class": "P4C",
-        "seat": 2,
-        "name": "P4C 02號",
+        "cls": "P4C",
+        "num": 28,
+        "name": "P4C 28號",
         "hw1": 100,
         "hw2": 100,
         "hw3": 100,
@@ -1686,16 +1548,14 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-14 16:11:32",
-        "cls": "P4C",
-        "num": 2
+        "date": "2026-11-21 23:39:51"
       }
     ],
     "P4D": [
       {
         "rank": 1,
-        "class": "P4D",
-        "seat": 19,
+        "cls": "P4D",
+        "num": 19,
         "name": "P4D 19號",
         "hw1": 100,
         "hw2": 100,
@@ -1704,46 +1564,12 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-09 21:06:40",
-        "cls": "P4D",
-        "num": 19
+        "date": "2026-11-17 19:13:10"
       },
       {
         "rank": 2,
-        "class": "P4D",
-        "seat": 12,
-        "name": "P4D 12號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-10 20:06:21",
         "cls": "P4D",
-        "num": 12
-      },
-      {
-        "rank": 3,
-        "class": "P4D",
-        "seat": 20,
-        "name": "P4D 20號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-10 20:17:25",
-        "cls": "P4D",
-        "num": 20
-      },
-      {
-        "rank": 4,
-        "class": "P4D",
-        "seat": 33,
+        "num": 33,
         "name": "P4D 33號",
         "hw1": 100,
         "hw2": 100,
@@ -1752,15 +1578,13 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-10 20:41:48",
-        "cls": "P4D",
-        "num": 33
+        "date": "2026-11-17 20:53:08"
       },
       {
-        "rank": 5,
-        "class": "P4D",
-        "seat": 15,
-        "name": "P4D 15號",
+        "rank": 3,
+        "cls": "P4D",
+        "num": 20,
+        "name": "P4D 20號",
         "hw1": 100,
         "hw2": 100,
         "hw3": 100,
@@ -1768,14 +1592,26 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-12 20:52:32",
-        "cls": "P4D",
-        "num": 15
+        "date": "2026-11-17 20:59:39"
       },
       {
-        "rank": 6,
-        "class": "P4D",
-        "seat": 10,
+        "rank": 4,
+        "cls": "P4D",
+        "num": 12,
+        "name": "P4D 12號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-19 18:44:51"
+      },
+      {
+        "rank": 5,
+        "cls": "P4D",
+        "num": 10,
         "name": "P4D 10號",
         "hw1": 100,
         "hw2": 100,
@@ -1784,15 +1620,27 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-13 21:21:25",
+        "date": "2026-11-20 22:43:06"
+      },
+      {
+        "rank": 6,
         "cls": "P4D",
-        "num": 10
+        "num": 8,
+        "name": "P4D 08號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-21 22:11:22"
       },
       {
         "rank": 7,
-        "class": "P4D",
-        "seat": 14,
-        "name": "P4D 14號",
+        "cls": "P4D",
+        "num": 4,
+        "name": "P4D 04號",
         "hw1": 100,
         "hw2": 100,
         "hw3": 100,
@@ -1800,30 +1648,12 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-13 23:08:26",
-        "cls": "P4D",
-        "num": 14
+        "date": "2026-11-22 09:26:09"
       },
       {
         "rank": 8,
-        "class": "P4D",
-        "seat": 17,
-        "name": "P4D 17號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-14 09:00:55",
         "cls": "P4D",
-        "num": 17
-      },
-      {
-        "rank": 9,
-        "class": "P4D",
-        "seat": 31,
+        "num": 31,
         "name": "P4D 31號",
         "hw1": 100,
         "hw2": 100,
@@ -1832,15 +1662,13 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-14 10:37:27",
-        "cls": "P4D",
-        "num": 31
+        "date": "2026-11-22 10:36:37"
       },
       {
-        "rank": 10,
-        "class": "P4D",
-        "seat": 27,
-        "name": "P4D 27號",
+        "rank": 9,
+        "cls": "P4D",
+        "num": 28,
+        "name": "P4D 28號",
         "hw1": 100,
         "hw2": 100,
         "hw3": 100,
@@ -1848,16 +1676,28 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-14 13:45:54",
+        "date": "2026-11-22 14:29:14"
+      },
+      {
+        "rank": 10,
         "cls": "P4D",
-        "num": 27
+        "num": 32,
+        "name": "P4D 32號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-22 16:33:24"
       }
     ],
     "P4E": [
       {
         "rank": 1,
-        "class": "P4E",
-        "seat": 26,
+        "cls": "P4E",
+        "num": 26,
         "name": "P4E 26號",
         "hw1": 100,
         "hw2": 100,
@@ -1866,62 +1706,12 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-09 19:57:27",
-        "cls": "P4E",
-        "num": 26
+        "date": "2026-11-16 17:51:51"
       },
       {
         "rank": 2,
-        "class": "P4E",
-        "seat": 12,
-        "name": "P4E 12號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-09 20:02:00",
         "cls": "P4E",
-        "num": 12
-      },
-      {
-        "rank": 3,
-        "class": "P4E",
-        "seat": 16,
-        "name": "P4E 16號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-10 20:28:47",
-        "cls": "P4E",
-        "num": 16
-      },
-      {
-        "rank": 4,
-        "class": "P4E",
-        "seat": 29,
-        "name": "P4E 29號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-10 20:35:14",
-        "cls": "P4E",
-        "num": 29
-      },
-      {
-        "rank": 5,
-        "class": "P4E",
-        "seat": 18,
+        "num": 18,
         "name": "P4E 18號",
         "hw1": 100,
         "hw2": 100,
@@ -1930,14 +1720,26 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-10 20:51:49",
-        "cls": "P4E",
-        "num": 18
+        "date": "2026-11-17 20:26:45"
       },
       {
-        "rank": 6,
-        "class": "P4E",
-        "seat": 15,
+        "rank": 3,
+        "cls": "P4E",
+        "num": 12,
+        "name": "P4E 12號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-17 20:54:59"
+      },
+      {
+        "rank": 4,
+        "cls": "P4E",
+        "num": 15,
         "name": "P4E 15號",
         "hw1": 100,
         "hw2": 100,
@@ -1946,14 +1748,12 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-11 21:26:45",
-        "cls": "P4E",
-        "num": 15
+        "date": "2026-11-18 20:43:08"
       },
       {
-        "rank": 7,
-        "class": "P4E",
-        "seat": 24,
+        "rank": 5,
+        "cls": "P4E",
+        "num": 24,
         "name": "P4E 24號",
         "hw1": 100,
         "hw2": 100,
@@ -1962,15 +1762,41 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-11 22:00:00",
+        "date": "2026-11-18 20:53:12"
+      },
+      {
+        "rank": 6,
         "cls": "P4E",
-        "num": 24
+        "num": 34,
+        "name": "P4E 34號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-18 23:06:59"
+      },
+      {
+        "rank": 7,
+        "cls": "P4E",
+        "num": 29,
+        "name": "P4E 29號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-20 21:43:51"
       },
       {
         "rank": 8,
-        "class": "P4E",
-        "seat": 8,
-        "name": "P4E 08號",
+        "cls": "P4E",
+        "num": 14,
+        "name": "P4E 14號",
         "hw1": 100,
         "hw2": 100,
         "hw3": 100,
@@ -1978,15 +1804,13 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-13 18:49:13",
-        "cls": "P4E",
-        "num": 8
+        "date": "2026-11-20 21:53:38"
       },
       {
         "rank": 9,
-        "class": "P4E",
-        "seat": 19,
-        "name": "P4E 19號",
+        "cls": "P4E",
+        "num": 28,
+        "name": "P4E 28號",
         "hw1": 100,
         "hw2": 100,
         "hw3": 100,
@@ -1994,15 +1818,13 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-13 22:42:43",
-        "cls": "P4E",
-        "num": 19
+        "date": "2026-11-21 21:02:04"
       },
       {
         "rank": 10,
-        "class": "P4E",
-        "seat": 21,
-        "name": "P4E 21號",
+        "cls": "P4E",
+        "num": 4,
+        "name": "P4E 04號",
         "hw1": 100,
         "hw2": 100,
         "hw3": 100,
@@ -2010,16 +1832,14 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-14 00:13:09",
-        "cls": "P4E",
-        "num": 21
+        "date": "2026-11-21 21:41:17"
       }
     ],
     "P4F": [
       {
         "rank": 1,
-        "class": "P4F",
-        "seat": 33,
+        "cls": "P4F",
+        "num": 33,
         "name": "P4F 33號",
         "hw1": 100,
         "hw2": 100,
@@ -2028,30 +1848,12 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-09 13:24:33",
-        "cls": "P4F",
-        "num": 33
+        "date": "2026-11-16 17:16:49"
       },
       {
         "rank": 2,
-        "class": "P4F",
-        "seat": 9,
-        "name": "P4F 09號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-09 18:58:04",
         "cls": "P4F",
-        "num": 9
-      },
-      {
-        "rank": 3,
-        "class": "P4F",
-        "seat": 10,
+        "num": 10,
         "name": "P4F 10號",
         "hw1": 100,
         "hw2": 100,
@@ -2060,110 +1862,12 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-09 20:24:22",
-        "cls": "P4F",
-        "num": 10
+        "date": "2026-11-16 20:32:47"
       },
       {
-        "rank": 4,
-        "class": "P4F",
-        "seat": 7,
-        "name": "P4F 07號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-09 21:04:18",
+        "rank": 3,
         "cls": "P4F",
-        "num": 7
-      },
-      {
-        "rank": 5,
-        "class": "P4F",
-        "seat": 13,
-        "name": "P4F 13號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-09 21:36:39",
-        "cls": "P4F",
-        "num": 13
-      },
-      {
-        "rank": 6,
-        "class": "P4F",
-        "seat": 19,
-        "name": "P4F 19號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-10 19:08:44",
-        "cls": "P4F",
-        "num": 19
-      },
-      {
-        "rank": 7,
-        "class": "P4F",
-        "seat": 22,
-        "name": "P4F 22號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-10 21:08:10",
-        "cls": "P4F",
-        "num": 22
-      },
-      {
-        "rank": 8,
-        "class": "P4F",
-        "seat": 16,
-        "name": "P4F 16號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-11 22:04:09",
-        "cls": "P4F",
-        "num": 16
-      },
-      {
-        "rank": 9,
-        "class": "P4F",
-        "seat": 3,
-        "name": "P4F 03號",
-        "hw1": 100,
-        "hw2": 100,
-        "hw3": 100,
-        "hw4": 100,
-        "total": 400,
-        "stamps": 5,
-        "badges": 5,
-        "date": "2026-11-13 21:51:25",
-        "cls": "P4F",
-        "num": 3
-      },
-      {
-        "rank": 10,
-        "class": "P4F",
-        "seat": 14,
+        "num": 14,
         "name": "P4F 14號",
         "hw1": 100,
         "hw2": 100,
@@ -2172,125 +1876,194 @@ const DATA = {
         "total": 400,
         "stamps": 5,
         "badges": 5,
-        "date": "2026-11-13 23:19:36",
+        "date": "2026-11-16 22:07:25"
+      },
+      {
+        "rank": 4,
         "cls": "P4F",
-        "num": 14
+        "num": 9,
+        "name": "P4F 09號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-17 19:16:25"
+      },
+      {
+        "rank": 5,
+        "cls": "P4F",
+        "num": 19,
+        "name": "P4F 19號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-17 20:53:01"
+      },
+      {
+        "rank": 6,
+        "cls": "P4F",
+        "num": 22,
+        "name": "P4F 22號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-17 21:14:15"
+      },
+      {
+        "rank": 7,
+        "cls": "P4F",
+        "num": 31,
+        "name": "P4F 31號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-19 21:24:44"
+      },
+      {
+        "rank": 8,
+        "cls": "P4F",
+        "num": 11,
+        "name": "P4F 11號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-21 12:46:00"
+      },
+      {
+        "rank": 9,
+        "cls": "P4F",
+        "num": 29,
+        "name": "P4F 29號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-21 21:54:44"
+      },
+      {
+        "rank": 10,
+        "cls": "P4F",
+        "num": 1,
+        "name": "P4F 01號",
+        "hw1": 100,
+        "hw2": 100,
+        "hw3": 100,
+        "hw4": 100,
+        "total": 400,
+        "stamps": 5,
+        "badges": 5,
+        "date": "2026-11-21 22:17:17"
       }
     ]
   },
   "perfect_students": {
     "P4A": [
-      "P4A 01號",
       "P4A 02號",
-      "P4A 04號",
       "P4A 05號",
       "P4A 07號",
-      "P4A 08號",
-      "P4A 09號",
       "P4A 10號",
       "P4A 11號",
       "P4A 12號",
       "P4A 13號",
-      "P4A 15號",
       "P4A 17號",
       "P4A 18號",
       "P4A 19號",
-      "P4A 20號",
       "P4A 21號",
       "P4A 22號",
       "P4A 24號",
-      "P4A 26號",
       "P4A 27號",
       "P4A 28號",
-      "P4A 32號",
-      "P4A 33號",
-      "P4A 34號"
+      "P4A 32號"
     ],
     "P4B": [
+      "P4B 02號",
       "P4B 04號",
-      "P4B 06號",
-      "P4B 07號",
       "P4B 08號",
+      "P4B 11號",
       "P4B 13號",
-      "P4B 15號",
       "P4B 16號",
       "P4B 17號",
-      "P4B 18號",
+      "P4B 19號",
       "P4B 21號",
       "P4B 22號",
-      "P4B 24號",
       "P4B 26號",
       "P4B 28號",
-      "P4B 32號",
       "P4B 33號",
       "P4B 34號"
     ],
     "P4C": [
       "P4C 01號",
-      "P4C 02號",
-      "P4C 03號",
       "P4C 04號",
       "P4C 06號",
       "P4C 07號",
-      "P4C 09號",
       "P4C 10號",
-      "P4C 11號",
       "P4C 12號",
       "P4C 13號",
-      "P4C 16號",
-      "P4C 18號",
+      "P4C 14號",
+      "P4C 17號",
       "P4C 20號",
-      "P4C 21號",
       "P4C 24號",
       "P4C 25號",
       "P4C 26號",
-      "P4C 27號",
       "P4C 28號",
-      "P4C 29號",
       "P4C 31號",
-      "P4C 33號",
+      "P4C 32號",
+      "P4C 34號",
       "P4C 35號"
     ],
     "P4D": [
+      "P4D 04號",
       "P4D 06號",
       "P4D 08號",
       "P4D 10號",
       "P4D 11號",
       "P4D 12號",
-      "P4D 14號",
-      "P4D 15號",
-      "P4D 17號",
+      "P4D 16號",
       "P4D 19號",
       "P4D 20號",
       "P4D 27號",
       "P4D 28號",
-      "P4D 29號",
       "P4D 31號",
       "P4D 32號",
       "P4D 33號",
       "P4D 34號"
     ],
     "P4E": [
+      "P4E 03號",
       "P4E 04號",
-      "P4E 05號",
       "P4E 06號",
       "P4E 08號",
       "P4E 12號",
       "P4E 14號",
       "P4E 15號",
-      "P4E 16號",
       "P4E 18號",
-      "P4E 19號",
-      "P4E 20號",
-      "P4E 21號",
-      "P4E 22號",
       "P4E 23號",
       "P4E 24號",
-      "P4E 25號",
       "P4E 26號",
       "P4E 28號",
       "P4E 29號",
-      "P4E 30號",
       "P4E 32號",
       "P4E 34號"
     ],
@@ -2298,19 +2071,19 @@ const DATA = {
       "P4F 01號",
       "P4F 03號",
       "P4F 04號",
-      "P4F 07號",
       "P4F 09號",
       "P4F 10號",
       "P4F 11號",
-      "P4F 13號",
       "P4F 14號",
-      "P4F 16號",
+      "P4F 15號",
       "P4F 18號",
       "P4F 19號",
       "P4F 22號",
-      "P4F 23號",
       "P4F 24號",
-      "P4F 32號",
+      "P4F 28號",
+      "P4F 29號",
+      "P4F 30號",
+      "P4F 31號",
       "P4F 33號"
     ]
   },
@@ -6969,147 +6742,111 @@ const DATA = {
   "top12_errors": [
     {
       "rank": 1,
-      "char": "不",
-      "count": 52,
-      "hw": "功課2、功課4",
-      "first_code": "一",
-      "first_key": "M",
-      "last_code": "火",
-      "last_key": "F",
-      "cj_full": "一火 (MF)",
-      "secret": "標準速成碼 MF（一火）；全碼 MF（一火），取首碼「一」與尾碼「火」。"
+      "char": "動",
+      "count": 39,
+      "hw": "功課4",
+      "code": "HS",
+      "fullCode": "HGKS",
+      "hint": "標準速成碼 HS (竹尸)；全碼 HGKS (竹土大尸)，取首碼與尾碼。"
     },
     {
       "rank": 2,
-      "char": "之",
-      "count": 42,
-      "hw": "功課1、功課3",
-      "first_code": "戈",
-      "first_key": "I",
-      "last_code": "人",
-      "last_key": "O",
-      "cj_full": "戈弓人 (INO)",
-      "secret": "標準速成碼 IO（戈人）；全碼 INO（戈弓人），取首碼「戈」與尾碼「人」。"
+      "char": "也",
+      "count": 32,
+      "hw": "功課2",
+      "code": "PD",
+      "fullCode": "PD",
+      "hint": "標準速成碼 PD (心木)；全碼 PD (心木)，取首碼與尾碼。"
     },
     {
       "rank": 3,
-      "char": "以",
-      "count": 38,
-      "hw": "功課1、功課4",
-      "first_code": "女",
-      "first_key": "V",
-      "last_code": "人",
-      "last_key": "O",
-      "cj_full": "女戈人 (VIO)",
-      "secret": "標準速成碼 VO（女人）；全碼 VIO（女戈人），取首碼「女」與尾碼「人」。"
+      "char": "少",
+      "count": 32,
+      "hw": "功課4",
+      "code": "FH",
+      "fullCode": "FH",
+      "hint": "標準速成碼 FH (火竹)；全碼 FH (火竹)，取首碼與尾碼。"
     },
     {
       "rank": 4,
-      "char": "學",
-      "count": 36,
-      "hw": "功課1、功課3",
-      "first_code": "竹",
-      "first_key": "H",
-      "last_code": "木",
-      "last_key": "D",
-      "cj_full": "竹月弓木 (HBND)",
-      "secret": "標準速成碼 HD（竹木）；全碼 HBND（竹月弓木），取首碼「竹」與尾碼「木」。"
+      "char": "再",
+      "count": 30,
+      "hw": "功課4",
+      "code": "MB",
+      "fullCode": "MGB",
+      "hint": "標準速成碼 MB (一月)；全碼 MGB (一土月)，取首碼與尾碼。"
     },
     {
       "rank": 5,
-      "char": "年",
-      "count": 32,
-      "hw": "功課1、功課4",
-      "first_code": "人",
-      "first_key": "O",
-      "last_code": "手",
-      "last_key": "Q",
-      "cj_full": "人手 (OQ)",
-      "secret": "標準速成碼 OQ（人手）；全碼 OQ（人手），取首碼「人」與尾碼「手」。"
+      "char": "生",
+      "count": 28,
+      "hw": "功課4",
+      "code": "HM",
+      "fullCode": "HQM",
+      "hint": "標準速成碼 HM (竹一)；全碼 HQM (竹手一)，取首碼與尾碼。"
     },
     {
       "rank": 6,
-      "char": "也",
-      "count": 31,
-      "hw": "功課1、功課4",
-      "first_code": "心",
-      "first_key": "P",
-      "last_code": "木",
-      "last_key": "D",
-      "cj_full": "心木 (PD)",
-      "secret": "標準速成碼 PD（心木）；全碼 PD（心木），取首碼「心」與尾碼「木」。"
+      "char": "七",
+      "count": 26,
+      "hw": "功課1",
+      "code": "JU",
+      "fullCode": "JU",
+      "hint": "標準速成碼 JU (十山)；全碼 JU (十山)，取首碼與尾碼。"
     },
     {
       "rank": 7,
-      "char": "好",
-      "count": 30,
-      "hw": "功課1、功課3",
-      "first_code": "女",
-      "first_key": "V",
-      "last_code": "木",
-      "last_key": "D",
-      "cj_full": "女弓木 (VND)",
-      "secret": "標準速成碼 VD（女木）；全碼 VND（女弓木），取首碼「女」與尾碼「木」。"
+      "char": "鐵",
+      "count": 26,
+      "hw": "功課4",
+      "code": "CG",
+      "fullCode": "CJIG",
+      "hint": "標準速成碼 CG (金土)；全碼 CJIG (金十戈土)，取首碼與尾碼。"
     },
     {
       "rank": 8,
-      "char": "都",
-      "count": 28,
-      "hw": "功課1",
-      "first_code": "十",
-      "first_key": "J",
-      "last_code": "中",
-      "last_key": "L",
-      "cj_full": "十日弓中 (JANL)",
-      "secret": "標準速成碼 JL（十中）；全碼 JANL（十日弓中），取首碼「十」與尾碼「中」。"
+      "char": "清",
+      "count": 24,
+      "hw": "功課4",
+      "code": "EB",
+      "fullCode": "EQMB",
+      "hint": "標準速成碼 EB (水月)；全碼 EQMB (水手一月)，取首碼與尾碼。"
     },
     {
       "rank": 9,
-      "char": "而",
-      "count": 26,
-      "hw": "功課1、功課4",
-      "first_code": "一",
-      "first_key": "M",
-      "last_code": "中",
-      "last_key": "L",
-      "cj_full": "一月中中 (MBLL)",
-      "secret": "標準速成碼 ML（一中）；全碼 MBLL（一月中中），取首碼「一」與尾碼「中」。"
+      "char": "西",
+      "count": 24,
+      "hw": "功課4",
+      "code": "MW",
+      "fullCode": "MCW",
+      "hint": "標準速成碼 MW (一田)；全碼 MCW (一金田)，取首碼與尾碼。"
     },
     {
       "rank": 10,
-      "char": "對",
-      "count": 22,
-      "hw": "功課1、功課4",
-      "first_code": "廿",
-      "first_key": "T",
-      "last_code": "戈",
-      "last_key": "I",
-      "cj_full": "廿土木戈 (TGDI)",
-      "secret": "標準速成碼 TI（廿戈）；全碼 TGDI（廿土木戈），取首碼「廿」與尾碼「戈」。"
+      "char": "夥",
+      "count": 23,
+      "hw": "功課4",
+      "code": "WN",
+      "fullCode": "WDNIN",
+      "hint": "標準速成碼 WN (田弓)；全碼 WDNIN (田木弓戈弓)，取首碼與尾碼。"
     },
     {
       "rank": 11,
-      "char": "能",
-      "count": 21,
-      "hw": "功課1、功課4",
-      "first_code": "戈",
-      "first_key": "I",
-      "last_code": "心",
-      "last_key": "P",
-      "cj_full": "戈月心心 (IBPP)",
-      "secret": "標準速成碼 IP（戈心）；全碼 IBPP（戈月心心），取首碼「戈」與尾碼「心」。"
+      "char": "民",
+      "count": 23,
+      "hw": "功課1",
+      "code": "RP",
+      "fullCode": "RVP",
+      "hint": "標準速成碼 RP (口心)；全碼 RVP (口女心)，取首碼與尾碼。"
     },
     {
       "rank": 12,
-      "char": "於",
-      "count": 21,
-      "hw": "功課1、功課3",
-      "first_code": "卜",
-      "first_key": "Y",
-      "last_code": "卜",
-      "last_key": "Y",
-      "cj_full": "卜尸人卜 (YSOY)",
-      "secret": "標準速成碼 YY（卜卜）；全碼 YSOY（卜尸人卜），取首碼「卜」與尾碼「卜」。"
+      "char": "求",
+      "count": 23,
+      "hw": "功課4",
+      "code": "IE",
+      "fullCode": "IJE",
+      "hint": "標準速成碼 IE (戈水)；全碼 IJE (戈十水)，取首碼與尾碼。"
     }
   ]
 };
@@ -7373,24 +7110,24 @@ const MODE2_WEEKLY_BANKS = {
         "quickCode": "GA"
       },
       {
-  "char": "沒",
-  "codes": [
-    "水",
-    "水"
-  ],
-  "keys": [
-    "E",
-    "E"
-  ],
-  "first_code": "水",
-  "last_code": "水",
-  "first_key": "E",
-  "last_key": "E",
-  "full": "水水 (EE)",
-  "cj_full": "水弓水 (ENE)",
-  "secret": "【沒】速成取碼：首碼【水】(E) ＋ 尾碼【水】(E)",
-  "quickCode": "EE"
-},
+        "char": "沒",
+        "codes": [
+          "水",
+          "水"
+        ],
+        "keys": [
+          "E",
+          "E"
+        ],
+        "first_code": "水",
+        "last_code": "水",
+        "first_key": "E",
+        "last_key": "E",
+        "full": "水水 (EE)",
+        "cj_full": "水弓水 (ENE)",
+        "secret": "【沒】速成取碼：首碼【水】(E) ＋ 尾碼【水】(E)",
+        "quickCode": "EE"
+      },
       {
         "char": "受",
         "codes": [
@@ -8148,20 +7885,21 @@ const MODE2_WEEKLY_BANKS = {
         "char": "樣",
         "codes": [
           "木",
-          "人"
+          "水"
         ],
         "keys": [
           "D",
-          "O"
+          "E"
         ],
         "first_code": "木",
         "last_code": "人",
         "first_key": "D",
         "last_key": "O",
-        "full": "木人 (DO)",
+        "full": "木水 (DE)",
         "cj_full": "木廿土人 (DTGO)",
-        "secret": "【樣】速成取碼：首碼【木】(D) ＋ 尾碼【人】(O)",
-        "quickCode": "DO"
+        "secret": "樣：木水 (DE)",
+        "quickCode": "DO",
+        "fullCode": "DTGE"
       },
       {
         "char": "標",
@@ -8803,24 +8541,24 @@ const MODE2_WEEKLY_BANKS = {
         "quickCode": "JN"
       },
       {
-  "char": "陣",
-  "codes": [
-    "弓",
-    "十"
-  ],
-  "keys": [
-    "N",
-    "J"
-  ],
-  "first_code": "弓",
-  "last_code": "十",
-  "first_key": "N",
-  "last_key": "J",
-  "full": "弓十 (NJ)",
-  "cj_full": "弓中十田十 (NLJWJ)",
-  "secret": "【陣】速成取碼：首碼【弓】(N) ＋ 尾碼【十】(J)",
-  "quickCode": "NJ"
-},
+        "char": "陣",
+        "codes": [
+          "弓",
+          "十"
+        ],
+        "keys": [
+          "N",
+          "J"
+        ],
+        "first_code": "弓",
+        "last_code": "十",
+        "first_key": "N",
+        "last_key": "J",
+        "full": "弓十 (NJ)",
+        "cj_full": "弓中十田十 (NLJWJ)",
+        "secret": "【陣】速成取碼：首碼【弓】(N) ＋ 尾碼【十】(J)",
+        "quickCode": "NJ"
+      },
       {
         "char": "箭",
         "codes": [
@@ -9596,19 +9334,22 @@ const MODE2_WEEKLY_BANKS = {
       {
         "char": "工",
         "codes": [
+          "一",
           "一"
         ],
         "keys": [
+          "M",
           "M"
         ],
         "first_code": "一",
         "last_code": "一",
         "first_key": "M",
         "last_key": "M",
-        "full": "一 (M)",
+        "full": "一一 (MM)",
         "cj_full": "一 (M)",
-        "secret": "【工】單碼字：直取【一】(M)",
-        "quickCode": "M"
+        "secret": "工：一一 (MM)",
+        "quickCode": "M",
+        "fullCode": "MLM"
       },
       {
         "char": "畫",
@@ -10253,20 +9994,21 @@ const MODE2_WEEKLY_BANKS = {
         "char": "朮",
         "codes": [
           "戈",
-          "木"
+          "金"
         ],
         "keys": [
           "I",
-          "D"
+          "C"
         ],
         "first_code": "戈",
         "last_code": "木",
         "first_key": "I",
         "last_key": "D",
-        "full": "戈木 (ID)",
+        "full": "戈金 (IC)",
         "cj_full": "戈木 (ID)",
-        "secret": "【朮】速成取碼：首碼【戈】(I) ＋ 尾碼【木】(D)",
-        "quickCode": "ID"
+        "secret": "朮：戈金 (IC)",
+        "quickCode": "ID",
+        "fullCode": "IJC"
       },
       {
         "char": "術",
@@ -11205,24 +10947,24 @@ const MODE2_WEEKLY_BANKS = {
         "quickCode": "IM"
       },
       {
-  "char": "行",
-  "codes": [
-    "竹",
-    "弓"
-  ],
-  "keys": [
-    "H",
-    "N"
-  ],
-  "first_code": "竹",
-  "last_code": "弓",
-  "first_key": "H",
-  "last_key": "N",
-  "full": "竹弓 (HN)",
-  "cj_full": "竹人一一弓 (HOMMN)",
-  "secret": "【行】速成取碼：首碼【竹】(H) ＋ 尾碼【弓】(N)",
-  "quickCode": "HN"
-},
+        "char": "行",
+        "codes": [
+          "竹",
+          "弓"
+        ],
+        "keys": [
+          "H",
+          "N"
+        ],
+        "first_code": "竹",
+        "last_code": "弓",
+        "first_key": "H",
+        "last_key": "N",
+        "full": "竹弓 (HN)",
+        "cj_full": "竹人一一弓 (HOMMN)",
+        "secret": "【行】速成取碼：首碼【竹】(H) ＋ 尾碼【弓】(N)",
+        "quickCode": "HN"
+      },
       {
         "char": "微",
         "codes": [
@@ -14036,21 +13778,22 @@ const MODE2_WEEKLY_BANKS = {
       {
         "char": "師",
         "codes": [
-          "戈",
+          "竹",
           "月"
         ],
         "keys": [
-          "I",
+          "H",
           "B"
         ],
         "first_code": "戈",
         "last_code": "月",
         "first_key": "I",
         "last_key": "B",
-        "full": "戈月 (IB)",
+        "full": "竹月 (HB)",
         "cj_full": "戈竹一中月 (IHMLB)",
-        "secret": "【師】速成取碼：首碼【戈】(I) ＋ 尾碼【月】(B)",
-        "quickCode": "IB"
+        "secret": "師：竹月 (HB)",
+        "quickCode": "IB",
+        "fullCode": "HRMLB"
       },
       {
         "char": "永",
@@ -15027,24 +14770,24 @@ const MODE2_WEEKLY_BANKS = {
         "quickCode": "PT"
       },
       {
-  "char": "葉",
-  "codes": [
-    "廿",
-    "木"
-  ],
-  "keys": [
-    "T",
-    "D"
-  ],
-  "first_code": "廿",
-  "last_code": "木",
-  "first_key": "T",
-  "last_key": "D",
-  "full": "廿木 (TD)",
-  "cj_full": "廿心廿木 (TPTD)",
-  "secret": "【葉】速成取碼：首碼【廿】(T) ＋ 尾碼【木】(D)",
-  "quickCode": "TD"
-},
+        "char": "葉",
+        "codes": [
+          "廿",
+          "木"
+        ],
+        "keys": [
+          "T",
+          "D"
+        ],
+        "first_code": "廿",
+        "last_code": "木",
+        "first_key": "T",
+        "last_key": "D",
+        "full": "廿木 (TD)",
+        "cj_full": "廿心廿木 (TPTD)",
+        "secret": "【葉】速成取碼：首碼【廿】(T) ＋ 尾碼【木】(D)",
+        "quickCode": "TD"
+      },
       {
         "char": "泄",
         "codes": [
@@ -15483,24 +15226,24 @@ const MODE2_WEEKLY_BANKS = {
         "quickCode": "ON"
       },
       {
-  "char": "現",
-  "codes": [
-    "一",
-    "山"
-  ],
-  "keys": [
-    "M",
-    "U"
-  ],
-  "first_code": "一",
-  "last_code": "山",
-  "first_key": "M",
-  "last_key": "U",
-  "full": "一山 (MU)",
-  "cj_full": "一土月山山 (MGBUU)",
-  "secret": "【現】速成取碼：首碼【一】(M) ＋ 尾碼【山】(U)",
-  "quickCode": "MU"
-},
+        "char": "現",
+        "codes": [
+          "一",
+          "山"
+        ],
+        "keys": [
+          "M",
+          "U"
+        ],
+        "first_code": "一",
+        "last_code": "山",
+        "first_key": "M",
+        "last_key": "U",
+        "full": "一山 (MU)",
+        "cj_full": "一土月山山 (MGBUU)",
+        "secret": "【現】速成取碼：首碼【一】(M) ＋ 尾碼【山】(U)",
+        "quickCode": "MU"
+      },
       {
         "char": "隊",
         "codes": [
@@ -15799,24 +15542,24 @@ const MODE2_WEEKLY_BANKS = {
         "quickCode": "PT"
       },
       {
-  "char": "葉",
-  "codes": [
-    "廿",
-    "木"
-  ],
-  "keys": [
-    "T",
-    "D"
-  ],
-  "first_code": "廿",
-  "last_code": "木",
-  "first_key": "T",
-  "last_key": "D",
-  "full": "廿木 (TD)",
-  "cj_full": "廿心廿木 (TPTD)",
-  "secret": "【葉】速成取碼：首碼【廿】(T) ＋ 尾碼【木】(D)",
-  "quickCode": "TD"
-},
+        "char": "葉",
+        "codes": [
+          "廿",
+          "木"
+        ],
+        "keys": [
+          "T",
+          "D"
+        ],
+        "first_code": "廿",
+        "last_code": "木",
+        "first_key": "T",
+        "last_key": "D",
+        "full": "廿木 (TD)",
+        "cj_full": "廿心廿木 (TPTD)",
+        "secret": "【葉】速成取碼：首碼【廿】(T) ＋ 尾碼【木】(D)",
+        "quickCode": "TD"
+      },
       {
         "char": "泄",
         "codes": [
@@ -16859,20 +16602,21 @@ const MODE2_WEEKLY_BANKS = {
         "char": "賺",
         "codes": [
           "月",
-          "口"
+          "金"
         ],
         "keys": [
           "B",
-          "R"
+          "C"
         ],
         "first_code": "月",
         "last_code": "口",
         "first_key": "B",
         "last_key": "R",
-        "full": "月口 (BR)",
+        "full": "月金 (BC)",
         "cj_full": "月金人戈口 (BCOIR)",
-        "secret": "【賺】速成取碼：首碼【月】(B) ＋ 尾碼【口】(R)",
-        "quickCode": "BR"
+        "secret": "賺：月金 (BC)",
+        "quickCode": "BR",
+        "fullCode": "BCCMC"
       },
       {
         "char": "舀",
@@ -17802,20 +17546,21 @@ const MODE2_WEEKLY_BANKS = {
         "char": "稿",
         "codes": [
           "竹",
-          "木"
+          "月"
         ],
         "keys": [
           "H",
-          "D"
+          "B"
         ],
         "first_code": "竹",
         "last_code": "木",
         "first_key": "H",
         "last_key": "D",
-        "full": "竹木 (HD)",
+        "full": "竹月 (HB)",
         "cj_full": "竹木口月木 (HDRBD)",
-        "secret": "【稿】速成取碼：首碼【竹】(H) ＋ 尾碼【木】(D)",
-        "quickCode": "HD"
+        "secret": "稿：竹月 (HB)",
+        "quickCode": "HD",
+        "fullCode": "HDYRB"
       },
       {
         "char": "醇",
@@ -17896,21 +17641,22 @@ const MODE2_WEEKLY_BANKS = {
       {
         "char": "魑",
         "codes": [
-          "水",
+          "竹",
           "月"
         ],
         "keys": [
-          "E",
+          "H",
           "B"
         ],
         "first_code": "水",
         "last_code": "月",
         "first_key": "E",
         "last_key": "B",
-        "full": "水月 (EB)",
+        "full": "竹月 (HB)",
         "cj_full": "水卜山月 (EYUB)",
-        "secret": "【魑】速成取碼：首碼【水】(E) ＋ 尾碼【月】(B)",
-        "quickCode": "EB"
+        "secret": "魑：竹月 (HB)",
+        "quickCode": "EB",
+        "fullCode": "HIYUB"
       },
       {
         "char": "裊",
@@ -18761,24 +18507,24 @@ const MODE2_WEEKLY_BANKS = {
         "quickCode": "MS"
       },
       {
-  "char": "沒",
-  "codes": [
-    "水",
-    "水"
-  ],
-  "keys": [
-    "E",
-    "E"
-  ],
-  "first_code": "水",
-  "last_code": "水",
-  "first_key": "E",
-  "last_key": "E",
-  "full": "水水 (EE)",
-  "cj_full": "水弓水 (ENE)",
-  "secret": "【沒】速成取碼：首碼【水】(E) ＋ 尾碼【水】(E)",
-  "quickCode": "EE"
-},
+        "char": "沒",
+        "codes": [
+          "水",
+          "水"
+        ],
+        "keys": [
+          "E",
+          "E"
+        ],
+        "first_code": "水",
+        "last_code": "水",
+        "first_key": "E",
+        "last_key": "E",
+        "full": "水水 (EE)",
+        "cj_full": "水弓水 (ENE)",
+        "secret": "【沒】速成取碼：首碼【水】(E) ＋ 尾碼【水】(E)",
+        "quickCode": "EE"
+      },
       {
         "char": "目",
         "codes": [
@@ -18972,21 +18718,22 @@ const MODE2_WEEKLY_BANKS = {
       {
         "char": "夠",
         "codes": [
-          "心",
-          "弓"
+          "弓",
+          "口"
         ],
         "keys": [
-          "P",
-          "N"
+          "N",
+          "R"
         ],
         "first_code": "心",
         "last_code": "弓",
         "first_key": "P",
         "last_key": "N",
-        "full": "心弓 (PN)",
+        "full": "弓口 (NR)",
         "cj_full": "心口弓戈弓 (PRNIN)",
-        "secret": "【夠】速成取碼：首碼【心】(P) ＋ 尾碼【弓】(N)",
-        "quickCode": "PN"
+        "secret": "夠：弓口 (NR)",
+        "quickCode": "PN",
+        "fullCode": "NNPR"
       },
       {
         "char": "齡",
@@ -20275,20 +20022,21 @@ const MODE2_WEEKLY_BANKS = {
         "char": "氣",
         "codes": [
           "人",
-          "弓"
+          "木"
         ],
         "keys": [
           "O",
-          "N"
+          "D"
         ],
         "first_code": "人",
         "last_code": "弓",
         "first_key": "O",
         "last_key": "N",
-        "full": "人弓 (ON)",
+        "full": "人木 (OD)",
         "cj_full": "人弓 (ON)",
-        "secret": "【氣】速成取碼：首碼【人】(O) ＋ 尾碼【弓】(N)",
-        "quickCode": "ON"
+        "secret": "氣：人木 (OD)",
+        "quickCode": "ON",
+        "fullCode": "ONFD"
       },
       {
         "char": "哪",
@@ -21161,20 +20909,21 @@ const MODE2_WEEKLY_BANKS = {
         "char": "次",
         "codes": [
           "戈",
-          "弓"
+          "人"
         ],
         "keys": [
           "I",
-          "N"
+          "O"
         ],
         "first_code": "戈",
         "last_code": "弓",
         "first_key": "I",
         "last_key": "N",
-        "full": "戈弓 (IN)",
+        "full": "戈人 (IO)",
         "cj_full": "戈人弓 (ION)",
-        "secret": "【次】速成取碼：首碼【戈】(I) ＋ 尾碼【弓】(N)",
-        "quickCode": "IN"
+        "secret": "次：戈人 (IO)",
+        "quickCode": "IN",
+        "fullCode": "IMNO"
       },
       {
         "char": "方",
@@ -21292,20 +21041,21 @@ const MODE2_WEEKLY_BANKS = {
         "char": "甚",
         "codes": [
           "廿",
-          "尸"
+          "女"
         ],
         "keys": [
           "T",
-          "S"
+          "V"
         ],
         "first_code": "廿",
         "last_code": "尸",
         "first_key": "T",
         "last_key": "S",
-        "full": "廿尸 (TS)",
+        "full": "廿女 (TV)",
         "cj_full": "廿一一尸 (TMMS)",
-        "secret": "【甚】速成取碼：首碼【廿】(T) ＋ 尾碼【尸】(S)",
-        "quickCode": "TS"
+        "secret": "甚：廿女 (TV)",
+        "quickCode": "TS",
+        "fullCode": "TMMV"
       },
       {
         "char": "亂",
@@ -23330,24 +23080,24 @@ const MODE2_WEEKLY_BANKS = {
         "quickCode": "NO"
       },
       {
-  "char": "葉",
-  "codes": [
-    "廿",
-    "木"
-  ],
-  "keys": [
-    "T",
-    "D"
-  ],
-  "first_code": "廿",
-  "last_code": "木",
-  "first_key": "T",
-  "last_key": "D",
-  "full": "廿木 (TD)",
-  "cj_full": "廿心廿木 (TPTD)",
-  "secret": "【葉】速成取碼：首碼【廿】(T) ＋ 尾碼【木】(D)",
-  "quickCode": "TD"
-},
+        "char": "葉",
+        "codes": [
+          "廿",
+          "木"
+        ],
+        "keys": [
+          "T",
+          "D"
+        ],
+        "first_code": "廿",
+        "last_code": "木",
+        "first_key": "T",
+        "last_key": "D",
+        "full": "廿木 (TD)",
+        "cj_full": "廿心廿木 (TPTD)",
+        "secret": "【葉】速成取碼：首碼【廿】(T) ＋ 尾碼【木】(D)",
+        "quickCode": "TD"
+      },
       {
         "char": "搖",
         "codes": [
@@ -23501,43 +23251,43 @@ const MODE2_WEEKLY_BANKS = {
         "quickCode": "VP"
       },
       {
-  "char": "禮",
-  "codes": [
-    "戈",
-    "廿"
-  ],
-  "keys": [
-    "I",
-    "T"
-  ],
-  "first_code": "戈",
-  "last_code": "廿",
-  "first_key": "I",
-  "last_key": "T",
-  "full": "戈廿 (IT)",
-  "cj_full": "戈火廿田廿 (IFTWT)",
-  "secret": "【禮】速成取碼：首碼【戈】(I) ＋ 尾碼【廿】(T)",
-  "quickCode": "IT"
-},
+        "char": "禮",
+        "codes": [
+          "戈",
+          "廿"
+        ],
+        "keys": [
+          "I",
+          "T"
+        ],
+        "first_code": "戈",
+        "last_code": "廿",
+        "first_key": "I",
+        "last_key": "T",
+        "full": "戈廿 (IT)",
+        "cj_full": "戈火廿田廿 (IFTWT)",
+        "secret": "【禮】速成取碼：首碼【戈】(I) ＋ 尾碼【廿】(T)",
+        "quickCode": "IT"
+      },
       {
-  "char": "行",
-  "codes": [
-    "竹",
-    "弓"
-  ],
-  "keys": [
-    "H",
-    "N"
-  ],
-  "first_code": "竹",
-  "last_code": "弓",
-  "first_key": "H",
-  "last_key": "N",
-  "full": "竹弓 (HN)",
-  "cj_full": "竹人一一弓 (HOMMN)",
-  "secret": "【行】速成取碼：首碼【竹】(H) ＋ 尾碼【弓】(N)",
-  "quickCode": "HN"
-},
+        "char": "行",
+        "codes": [
+          "竹",
+          "弓"
+        ],
+        "keys": [
+          "H",
+          "N"
+        ],
+        "first_code": "竹",
+        "last_code": "弓",
+        "first_key": "H",
+        "last_key": "N",
+        "full": "竹弓 (HN)",
+        "cj_full": "竹人一一弓 (HOMMN)",
+        "secret": "【行】速成取碼：首碼【竹】(H) ＋ 尾碼【弓】(N)",
+        "quickCode": "HN"
+      },
       {
         "char": "深",
         "codes": [
@@ -25219,24 +24969,24 @@ const MODE2_WEEKLY_BANKS = {
     "title": "🔥 第 8 周 功課 3 (沒、京、少、新... 50字)",
     "words": [
       {
-  "char": "沒",
-  "codes": [
-    "水",
-    "水"
-  ],
-  "keys": [
-    "E",
-    "E"
-  ],
-  "first_code": "水",
-  "last_code": "水",
-  "first_key": "E",
-  "last_key": "E",
-  "full": "水水 (EE)",
-  "cj_full": "水弓水 (ENE)",
-  "secret": "【沒】速成取碼：首碼【水】(E) ＋ 尾碼【水】(E)",
-  "quickCode": "EE"
-},
+        "char": "沒",
+        "codes": [
+          "水",
+          "水"
+        ],
+        "keys": [
+          "E",
+          "E"
+        ],
+        "first_code": "水",
+        "last_code": "水",
+        "first_key": "E",
+        "last_key": "E",
+        "full": "水水 (EE)",
+        "cj_full": "水弓水 (ENE)",
+        "secret": "【沒】速成取碼：首碼【水】(E) ＋ 尾碼【水】(E)",
+        "quickCode": "EE"
+      },
       {
         "char": "京",
         "codes": [
@@ -25602,20 +25352,21 @@ const MODE2_WEEKLY_BANKS = {
         "char": "達",
         "codes": [
           "卜",
-          "大"
+          "手"
         ],
         "keys": [
           "Y",
-          "K"
+          "Q"
         ],
         "first_code": "卜",
         "last_code": "大",
         "first_key": "Y",
         "last_key": "K",
-        "full": "卜大 (YK)",
+        "full": "卜手 (YQ)",
         "cj_full": "卜土戈大 (YGIK)",
-        "secret": "【達】速成取碼：首碼【卜】(Y) ＋ 尾碼【大】(K)",
-        "quickCode": "YK"
+        "secret": "達：卜手 (YQ)",
+        "quickCode": "YK",
+        "fullCode": "YGTQ"
       },
       {
         "char": "區",
@@ -27133,951 +26884,951 @@ const MODE2_WEEKLY_BANKS = {
     "title": "第11周功課1",
     "dateRange": "09/11/2026 8:00 AM - 15/11/2026 11:30 PM",
     "words": [
-        {
-            "char": "的",
-            "codes": [
-                "竹",
-                "戈"
-            ],
-            "keys": [
-                "H",
-                "I"
-            ],
-            "first_code": "竹",
-            "last_code": "戈",
-            "first_key": "H",
-            "last_key": "I",
-            "full": "竹戈 (HI)",
-            "secret": "【的】速成取碼：首碼【竹】(H) ＋ 尾碼【戈】(I)",
-            "quickCode": "HI",
-            "cj_full": "竹日心戈 (HAPI)"
-        },
-        {
-            "char": "一",
-            "codes": [
-                "一"
-            ],
-            "keys": [
-                "M"
-            ],
-            "first_code": "一",
-            "last_code": "一",
-            "first_key": "M",
-            "last_key": "M",
-            "full": "一 (M)",
-            "secret": "【一】速成取碼：首碼【一】(M) ＋ 尾碼【一】(M)",
-            "quickCode": "M",
-            "cj_full": "一 (M)"
-        },
-        {
-            "char": "是",
-            "codes": [
-                "日",
-                "人"
-            ],
-            "keys": [
-                "A",
-                "O"
-            ],
-            "first_code": "日",
-            "last_code": "人",
-            "first_key": "A",
-            "last_key": "O",
-            "full": "日人 (AO)",
-            "secret": "【是】速成取碼：首碼【日】(A) ＋ 尾碼【人】(O)",
-            "quickCode": "AO",
-            "cj_full": "日一卜人 (AMYO)"
-        },
-        {
-            "char": "了",
-            "codes": [
-                "弓",
-                "弓"
-            ],
-            "keys": [
-                "N",
-                "N"
-            ],
-            "first_code": "弓",
-            "last_code": "弓",
-            "first_key": "N",
-            "last_key": "N",
-            "full": "弓弓 (NN)",
-            "secret": "【了】速成取碼：首碼【弓】(N) ＋ 尾碼【弓】(N)",
-            "quickCode": "NN",
-            "cj_full": "弓弓 (NN)"
-        },
-        {
-            "char": "我",
-            "codes": [
-                "竹",
-                "戈"
-            ],
-            "keys": [
-                "H",
-                "I"
-            ],
-            "first_code": "竹",
-            "last_code": "戈",
-            "first_key": "H",
-            "last_key": "I",
-            "full": "竹戈 (HI)",
-            "secret": "【我】速成取碼：首碼【竹】(H) ＋ 尾碼【戈】(I)",
-            "quickCode": "HI",
-            "cj_full": "竹手戈 (HQI)"
-        },
-        {
-            "char": "不",
-            "codes": [
-                "一",
-                "火"
-            ],
-            "keys": [
-                "M",
-                "F"
-            ],
-            "first_code": "一",
-            "last_code": "火",
-            "first_key": "M",
-            "last_key": "F",
-            "full": "一火 (MF)",
-            "secret": "【不】速成取碼：首碼【一】(M) ＋ 尾碼【火】(F)",
-            "quickCode": "MF",
-            "cj_full": "一火 (MF)"
-        },
-        {
-            "char": "人",
-            "codes": [
-                "人"
-            ],
-            "keys": [
-                "O"
-            ],
-            "first_code": "人",
-            "last_code": "人",
-            "first_key": "O",
-            "last_key": "O",
-            "full": "人 (O)",
-            "secret": "【人】速成取碼：首碼【人】(O) ＋ 尾碼【人】(O)",
-            "quickCode": "O",
-            "cj_full": "人 (O)"
-        },
-        {
-            "char": "在",
-            "codes": [
-                "大",
-                "土"
-            ],
-            "keys": [
-                "K",
-                "G"
-            ],
-            "first_code": "大",
-            "last_code": "土",
-            "first_key": "K",
-            "last_key": "G",
-            "full": "大土 (KG)",
-            "secret": "【在】速成取碼：首碼【大】(K) ＋ 尾碼【土】(G)",
-            "quickCode": "KG",
-            "cj_full": "大中土 (KLG)"
-        },
-        {
-            "char": "他",
-            "codes": [
-                "人",
-                "木"
-            ],
-            "keys": [
-                "O",
-                "D"
-            ],
-            "first_code": "人",
-            "last_code": "木",
-            "first_key": "O",
-            "last_key": "D",
-            "full": "人木 (OD)",
-            "secret": "【他】速成取碼：首碼【人】(O) ＋ 尾碼【木】(D)",
-            "quickCode": "OD",
-            "cj_full": "人心木 (OPD)"
-        },
-        {
-            "char": "有",
-            "codes": [
-                "大",
-                "月"
-            ],
-            "keys": [
-                "K",
-                "B"
-            ],
-            "first_code": "大",
-            "last_code": "月",
-            "first_key": "K",
-            "last_key": "B",
-            "full": "大月 (KB)",
-            "secret": "【有】速成取碼：首碼【大】(K) ＋ 尾碼【月】(B)",
-            "quickCode": "KB",
-            "cj_full": "大月 (KB)"
-        },
-        {
-            "char": "這",
-            "codes": [
-                "卜",
-                "口"
-            ],
-            "keys": [
-                "Y",
-                "R"
-            ],
-            "first_code": "卜",
-            "last_code": "口",
-            "first_key": "Y",
-            "last_key": "R",
-            "full": "卜口 (YR)",
-            "secret": "【這】速成取碼：首碼【卜】(Y) ＋ 尾碼【口】(R)",
-            "quickCode": "YR",
-            "cj_full": "卜卜一口 (YYMR)"
-        },
-        {
-            "char": "個",
-            "codes": [
-                "人",
-                "口"
-            ],
-            "keys": [
-                "O",
-                "R"
-            ],
-            "first_code": "人",
-            "last_code": "口",
-            "first_key": "O",
-            "last_key": "R",
-            "full": "人口 (OR)",
-            "secret": "【個】速成取碼：首碼【人】(O) ＋ 尾碼【口】(R)",
-            "quickCode": "OR",
-            "cj_full": "人田十口 (OWJR)"
-        },
-        {
-            "char": "上",
-            "codes": [
-                "卜",
-                "一"
-            ],
-            "keys": [
-                "Y",
-                "M"
-            ],
-            "first_code": "卜",
-            "last_code": "一",
-            "first_key": "Y",
-            "last_key": "M",
-            "full": "卜一 (YM)",
-            "secret": "【上】速成取碼：首碼【卜】(Y) ＋ 尾碼【一】(M)",
-            "quickCode": "YM",
-            "cj_full": "卜一 (YM)"
-        },
-        {
-            "char": "們",
-            "codes": [
-                "人",
-                "弓"
-            ],
-            "keys": [
-                "O",
-                "N"
-            ],
-            "first_code": "人",
-            "last_code": "弓",
-            "first_key": "O",
-            "last_key": "N",
-            "full": "人弓 (ON)",
-            "secret": "【們】速成取碼：首碼【人】(O) ＋ 尾碼【弓】(N)",
-            "quickCode": "ON",
-            "cj_full": "人日弓 (OAN)"
-        },
-        {
-            "char": "來",
-            "codes": [
-                "木",
-                "人"
-            ],
-            "keys": [
-                "D",
-                "O"
-            ],
-            "first_code": "木",
-            "last_code": "人",
-            "first_key": "D",
-            "last_key": "O",
-            "full": "木人 (DO)",
-            "secret": "【來】速成取碼：首碼【木】(D) ＋ 尾碼【人】(O)",
-            "quickCode": "DO",
-            "cj_full": "木人人 (DOO)"
-        },
-        {
-            "char": "到",
-            "codes": [
-                "一",
-                "弓"
-            ],
-            "keys": [
-                "M",
-                "N"
-            ],
-            "first_code": "一",
-            "last_code": "弓",
-            "first_key": "M",
-            "last_key": "N",
-            "full": "一弓 (MN)",
-            "secret": "【到】速成取碼：首碼【一】(M) ＋ 尾碼【弓】(N)",
-            "quickCode": "MN",
-            "cj_full": "一土中弓 (MGLN)"
-        },
-        {
-            "char": "時",
-            "codes": [
-                "日",
-                "戈"
-            ],
-            "keys": [
-                "A",
-                "I"
-            ],
-            "first_code": "日",
-            "last_code": "戈",
-            "first_key": "A",
-            "last_key": "I",
-            "full": "日戈 (AI)",
-            "secret": "【時】速成取碼：首碼【日】(A) ＋ 尾碼【戈】(I)",
-            "quickCode": "AI",
-            "cj_full": "日土木戈 (AGDI)"
-        },
-        {
-            "char": "大",
-            "codes": [
-                "大"
-            ],
-            "keys": [
-                "K"
-            ],
-            "first_code": "大",
-            "last_code": "大",
-            "first_key": "K",
-            "last_key": "K",
-            "full": "大 (K)",
-            "secret": "【大】速成取碼：首碼【大】(K) ＋ 尾碼【大】(K)",
-            "quickCode": "K",
-            "cj_full": "大 (K)"
-        },
-        {
-            "char": "地",
-            "codes": [
-                "土",
-                "木"
-            ],
-            "keys": [
-                "G",
-                "D"
-            ],
-            "first_code": "土",
-            "last_code": "木",
-            "first_key": "G",
-            "last_key": "D",
-            "full": "土木 (GD)",
-            "secret": "【地】速成取碼：首碼【土】(G) ＋ 尾碼【木】(D)",
-            "quickCode": "GD",
-            "cj_full": "土心木 (GPD)"
-        },
-        {
-            "char": "為",
-            "codes": [
-                "戈",
-                "火"
-            ],
-            "keys": [
-                "I",
-                "F"
-            ],
-            "first_code": "戈",
-            "last_code": "火",
-            "first_key": "I",
-            "last_key": "F",
-            "full": "戈火 (IF)",
-            "secret": "【為】速成取碼：首碼【戈】(I) ＋ 尾碼【火】(F)",
-            "quickCode": "IF",
-            "cj_full": "戈大弓火 (IKNF)"
-        },
-        {
-            "char": "子",
-            "codes": [
-                "弓",
-                "木"
-            ],
-            "keys": [
-                "N",
-                "D"
-            ],
-            "first_code": "弓",
-            "last_code": "木",
-            "first_key": "N",
-            "last_key": "D",
-            "full": "弓木 (ND)",
-            "secret": "【子】速成取碼：首碼【弓】(N) ＋ 尾碼【木】(D)",
-            "quickCode": "ND",
-            "cj_full": "弓木 (ND)"
-        },
-        {
-            "char": "中",
-            "codes": [
-                "中"
-            ],
-            "keys": [
-                "L"
-            ],
-            "first_code": "中",
-            "last_code": "中",
-            "first_key": "L",
-            "last_key": "L",
-            "full": "中 (L)",
-            "secret": "【中】速成取碼：首碼【中】(L) ＋ 尾碼【中】(L)",
-            "quickCode": "L",
-            "cj_full": "中 (L)"
-        },
-        {
-            "char": "你",
-            "codes": [
-                "人",
-                "火"
-            ],
-            "keys": [
-                "O",
-                "F"
-            ],
-            "first_code": "人",
-            "last_code": "火",
-            "first_key": "O",
-            "last_key": "F",
-            "full": "人火 (OF)",
-            "secret": "【你】速成取碼：首碼【人】(O) ＋ 尾碼【火】(F)",
-            "quickCode": "OF",
-            "cj_full": "人弓火 (ONF)"
-        },
-        {
-            "char": "說",
-            "codes": [
-                "卜",
-                "山"
-            ],
-            "keys": [
-                "Y",
-                "U"
-            ],
-            "first_code": "卜",
-            "last_code": "山",
-            "first_key": "Y",
-            "last_key": "U",
-            "full": "卜山 (YU)",
-            "secret": "【說】速成取碼：首碼【卜】(Y) ＋ 尾碼【山】(U)",
-            "quickCode": "YU",
-            "cj_full": "卜口金口山 (YRCRU)"
-        },
-        {
-            "char": "生",
-            "codes": [
-                "竹",
-                "一"
-            ],
-            "keys": [
-                "H",
-                "M"
-            ],
-            "first_code": "竹",
-            "last_code": "一",
-            "first_key": "H",
-            "last_key": "M",
-            "full": "竹一 (HM)",
-            "secret": "【生】速成取碼：首碼【竹】(H) ＋ 尾碼【一】(M)",
-            "quickCode": "HM",
-            "cj_full": "竹手一 (HQM)"
-        },
-        {
-            "char": "國",
-            "codes": [
-                "田",
-                "一"
-            ],
-            "keys": [
-                "W",
-                "M"
-            ],
-            "first_code": "田",
-            "last_code": "一",
-            "first_key": "W",
-            "last_key": "M",
-            "full": "田一 (WM)",
-            "secret": "【國】速成取碼：首碼【田】(W) ＋ 尾碼【一】(M)",
-            "quickCode": "WM",
-            "cj_full": "田戈口一 (WIRM)"
-        },
-        {
-            "char": "年",
-            "codes": [
-                "人",
-                "手"
-            ],
-            "keys": [
-                "O",
-                "Q"
-            ],
-            "first_code": "人",
-            "last_code": "手",
-            "first_key": "O",
-            "last_key": "Q",
-            "full": "人手 (OQ)",
-            "secret": "【年】速成取碼：首碼【人】(O) ＋ 尾碼【手】(Q)",
-            "quickCode": "OQ",
-            "cj_full": "人手 (OQ)"
-        },
-        {
-            "char": "著",
-            "codes": [
-                "廿",
-                "日"
-            ],
-            "keys": [
-                "T",
-                "A"
-            ],
-            "first_code": "廿",
-            "last_code": "日",
-            "first_key": "T",
-            "last_key": "A",
-            "full": "廿日 (TA)",
-            "secret": "【著】速成取碼：首碼【廿】(T) ＋ 尾碼【日】(A)",
-            "quickCode": "TA",
-            "cj_full": "廿十大日 (TJKA)"
-        },
-        {
-            "char": "就",
-            "codes": [
-                "卜",
-                "山"
-            ],
-            "keys": [
-                "Y",
-                "U"
-            ],
-            "first_code": "卜",
-            "last_code": "山",
-            "first_key": "Y",
-            "last_key": "U",
-            "full": "卜山 (YU)",
-            "secret": "【就】速成取碼：首碼【卜】(Y) ＋ 尾碼【山】(U)",
-            "quickCode": "YU",
-            "cj_full": "卜火戈大山 (YFIKU)"
-        },
-        {
-            "char": "那",
-            "codes": [
-                "尸",
-                "中"
-            ],
-            "keys": [
-                "S",
-                "L"
-            ],
-            "first_code": "尸",
-            "last_code": "中",
-            "first_key": "S",
-            "last_key": "L",
-            "full": "尸中 (SL)",
-            "secret": "【那】速成取碼：首碼【尸】(S) ＋ 尾碼【中】(L)",
-            "quickCode": "SL",
-            "cj_full": "尸手弓中 (SQNL)"
-        },
-        {
-            "char": "和",
-            "codes": [
-                "竹",
-                "口"
-            ],
-            "keys": [
-                "H",
-                "R"
-            ],
-            "first_code": "竹",
-            "last_code": "口",
-            "first_key": "H",
-            "last_key": "R",
-            "full": "竹口 (HR)",
-            "secret": "【和】速成取碼：首碼【竹】(H) ＋ 尾碼【口】(R)",
-            "quickCode": "HR",
-            "cj_full": "竹木口 (HDR)"
-        },
-        {
-            "char": "要",
-            "codes": [
-                "一",
-                "女"
-            ],
-            "keys": [
-                "M",
-                "V"
-            ],
-            "first_code": "一",
-            "last_code": "女",
-            "first_key": "M",
-            "last_key": "V",
-            "full": "一女 (MV)",
-            "secret": "【要】速成取碼：首碼【一】(M) ＋ 尾碼【女】(V)",
-            "quickCode": "MV",
-            "cj_full": "一田女 (MWV)"
-        },
-        {
-            "char": "她",
-            "codes": [
-                "女",
-                "木"
-            ],
-            "keys": [
-                "V",
-                "D"
-            ],
-            "first_code": "女",
-            "last_code": "木",
-            "first_key": "V",
-            "last_key": "D",
-            "full": "女木 (VD)",
-            "secret": "【她】速成取碼：首碼【女】(V) ＋ 尾碼【木】(D)",
-            "quickCode": "VD",
-            "cj_full": "女心木 (VPD)"
-        },
-        {
-            "char": "出",
-            "codes": [
-                "山",
-                "山"
-            ],
-            "keys": [
-                "U",
-                "U"
-            ],
-            "first_code": "山",
-            "last_code": "山",
-            "first_key": "U",
-            "last_key": "U",
-            "full": "山山 (UU)",
-            "secret": "【出】速成取碼：首碼【山】(U) ＋ 尾碼【山】(U)",
-            "quickCode": "UU",
-            "cj_full": "山山 (UU)"
-        },
-        {
-            "char": "也",
-            "codes": [
-                "心",
-                "木"
-            ],
-            "keys": [
-                "P",
-                "D"
-            ],
-            "first_code": "心",
-            "last_code": "木",
-            "first_key": "P",
-            "last_key": "D",
-            "full": "心木 (PD)",
-            "secret": "【也】速成取碼：首碼【心】(P) ＋ 尾碼【木】(D)",
-            "quickCode": "PD",
-            "cj_full": "心木 (PD)"
-        },
-        {
-            "char": "得",
-            "codes": [
-                "竹",
-                "戈"
-            ],
-            "keys": [
-                "H",
-                "I"
-            ],
-            "first_code": "竹",
-            "last_code": "戈",
-            "first_key": "H",
-            "last_key": "I",
-            "full": "竹戈 (HI)",
-            "secret": "【得】速成取碼：首碼【竹】(H) ＋ 尾碼【戈】(I)",
-            "quickCode": "HI",
-            "cj_full": "竹人日一戈 (HOAMI)"
-        },
-        {
-            "char": "里",
-            "codes": [
-                "田",
-                "土"
-            ],
-            "keys": [
-                "W",
-                "G"
-            ],
-            "first_code": "田",
-            "last_code": "土",
-            "first_key": "W",
-            "last_key": "G",
-            "full": "田土 (WG)",
-            "secret": "【里】速成取碼：首碼【田】(W) ＋ 尾碼【土】(G)",
-            "quickCode": "WG",
-            "cj_full": "田土 (WG)"
-        },
-        {
-            "char": "後",
-            "codes": [
-                "竹",
-                "水"
-            ],
-            "keys": [
-                "H",
-                "E"
-            ],
-            "first_code": "竹",
-            "last_code": "水",
-            "first_key": "H",
-            "last_key": "E",
-            "full": "竹水 (HE)",
-            "secret": "【後】速成取碼：首碼【竹】(H) ＋ 尾碼【水】(E)",
-            "quickCode": "HE",
-            "cj_full": "竹人女戈水 (HOVIE)"
-        },
-        {
-            "char": "自",
-            "codes": [
-                "竹",
-                "山"
-            ],
-            "keys": [
-                "H",
-                "U"
-            ],
-            "first_code": "竹",
-            "last_code": "山",
-            "first_key": "H",
-            "last_key": "U",
-            "full": "竹山 (HU)",
-            "secret": "【自】速成取碼：首碼【竹】(H) ＋ 尾碼【山】(U)",
-            "quickCode": "HU",
-            "cj_full": "竹月山 (HBU)"
-        },
-        {
-            "char": "以",
-            "codes": [
-                "女",
-                "人"
-            ],
-            "keys": [
-                "V",
-                "O"
-            ],
-            "first_code": "女",
-            "last_code": "人",
-            "first_key": "V",
-            "last_key": "O",
-            "full": "女人 (VO)",
-            "secret": "【以】速成取碼：首碼【女】(V) ＋ 尾碼【人】(O)",
-            "quickCode": "VO",
-            "cj_full": "女戈人 (VIO)"
-        },
-        {
-            "char": "會",
-            "codes": [
-                "人",
-                "日"
-            ],
-            "keys": [
-                "O",
-                "A"
-            ],
-            "first_code": "人",
-            "last_code": "日",
-            "first_key": "O",
-            "last_key": "A",
-            "full": "人日 (OA)",
-            "secret": "【會】速成取碼：首碼【人】(O) ＋ 尾碼【日】(A)",
-            "quickCode": "OA",
-            "cj_full": "人一田日 (OMWA)"
-        },
-        {
-            "char": "家",
-            "codes": [
-                "十",
-                "人"
-            ],
-            "keys": [
-                "J",
-                "O"
-            ],
-            "first_code": "十",
-            "last_code": "人",
-            "first_key": "J",
-            "last_key": "O",
-            "full": "十人 (JO)",
-            "secret": "【家】速成取碼：首碼【十】(J) ＋ 尾碼【人】(O)",
-            "quickCode": "JO",
-            "cj_full": "十一尸人 (JMSO)"
-        },
-        {
-            "char": "可",
-            "codes": [
-                "一",
-                "口"
-            ],
-            "keys": [
-                "M",
-                "R"
-            ],
-            "first_code": "一",
-            "last_code": "口",
-            "first_key": "M",
-            "last_key": "R",
-            "full": "一口 (MR)",
-            "secret": "【可】速成取碼：首碼【一】(M) ＋ 尾碼【口】(R)",
-            "quickCode": "MR",
-            "cj_full": "一弓口 (MNR)"
-        },
-        {
-            "char": "下",
-            "codes": [
-                "一",
-                "卜"
-            ],
-            "keys": [
-                "M",
-                "Y"
-            ],
-            "first_code": "一",
-            "last_code": "卜",
-            "first_key": "M",
-            "last_key": "Y",
-            "full": "一卜 (MY)",
-            "secret": "【下】速成取碼：首碼【一】(M) ＋ 尾碼【卜】(Y)",
-            "quickCode": "MY",
-            "cj_full": "一卜 (MY)"
-        },
-        {
-            "char": "而",
-            "codes": [
-                "一",
-                "中"
-            ],
-            "keys": [
-                "M",
-                "L"
-            ],
-            "first_code": "一",
-            "last_code": "中",
-            "first_key": "M",
-            "last_key": "L",
-            "full": "一中 (ML)",
-            "secret": "【而】速成取碼：首碼【一】(M) ＋ 尾碼【中】(L)",
-            "quickCode": "ML",
-            "cj_full": "一月中中 (MBLL)"
-        },
-        {
-            "char": "過",
-            "codes": [
-                "卜",
-                "口"
-            ],
-            "keys": [
-                "Y",
-                "R"
-            ],
-            "first_code": "卜",
-            "last_code": "口",
-            "first_key": "Y",
-            "last_key": "R",
-            "full": "卜口 (YR)",
-            "secret": "【過】速成取碼：首碼【卜】(Y) ＋ 尾碼【口】(R)",
-            "quickCode": "YR",
-            "cj_full": "卜月月口 (YBBR)"
-        },
-        {
-            "char": "天",
-            "codes": [
-                "一",
-                "大"
-            ],
-            "keys": [
-                "M",
-                "K"
-            ],
-            "first_code": "一",
-            "last_code": "大",
-            "first_key": "M",
-            "last_key": "K",
-            "full": "一大 (MK)",
-            "secret": "【天】速成取碼：首碼【一】(M) ＋ 尾碼【大】(K)",
-            "quickCode": "MK",
-            "cj_full": "一大 (MK)"
-        },
-        {
-            "char": "去",
-            "codes": [
-                "土",
-                "戈"
-            ],
-            "keys": [
-                "G",
-                "I"
-            ],
-            "first_code": "土",
-            "last_code": "戈",
-            "first_key": "G",
-            "last_key": "I",
-            "full": "土戈 (GI)",
-            "secret": "【去】速成取碼：首碼【土】(G) ＋ 尾碼【戈】(I)",
-            "quickCode": "GI",
-            "cj_full": "土戈 (GI)"
-        },
-        {
-            "char": "能",
-            "codes": [
-                "戈",
-                "心"
-            ],
-            "keys": [
-                "I",
-                "P"
-            ],
-            "first_code": "戈",
-            "last_code": "心",
-            "first_key": "I",
-            "last_key": "P",
-            "full": "戈心 (IP)",
-            "secret": "【能】速成取碼：首碼【戈】(I) ＋ 尾碼【心】(P)",
-            "quickCode": "IP",
-            "cj_full": "戈月心心 (IBPP)"
-        },
-        {
-            "char": "對",
-            "codes": [
-                "廿",
-                "戈"
-            ],
-            "keys": [
-                "T",
-                "I"
-            ],
-            "first_code": "廿",
-            "last_code": "戈",
-            "first_key": "T",
-            "last_key": "I",
-            "full": "廿戈 (TI)",
-            "secret": "【對】速成取碼：首碼【廿】(T) ＋ 尾碼【戈】(I)",
-            "quickCode": "TI",
-            "cj_full": "廿土木戈 (TGDI)"
-        }
+      {
+        "char": "的",
+        "codes": [
+          "竹",
+          "戈"
+        ],
+        "keys": [
+          "H",
+          "I"
+        ],
+        "first_code": "竹",
+        "last_code": "戈",
+        "first_key": "H",
+        "last_key": "I",
+        "full": "竹戈 (HI)",
+        "secret": "【的】速成取碼：首碼【竹】(H) ＋ 尾碼【戈】(I)",
+        "quickCode": "HI",
+        "cj_full": "竹日心戈 (HAPI)"
+      },
+      {
+        "char": "一",
+        "codes": [
+          "一"
+        ],
+        "keys": [
+          "M"
+        ],
+        "first_code": "一",
+        "last_code": "一",
+        "first_key": "M",
+        "last_key": "M",
+        "full": "一 (M)",
+        "secret": "【一】速成取碼：首碼【一】(M) ＋ 尾碼【一】(M)",
+        "quickCode": "M",
+        "cj_full": "一 (M)"
+      },
+      {
+        "char": "是",
+        "codes": [
+          "日",
+          "人"
+        ],
+        "keys": [
+          "A",
+          "O"
+        ],
+        "first_code": "日",
+        "last_code": "人",
+        "first_key": "A",
+        "last_key": "O",
+        "full": "日人 (AO)",
+        "secret": "【是】速成取碼：首碼【日】(A) ＋ 尾碼【人】(O)",
+        "quickCode": "AO",
+        "cj_full": "日一卜人 (AMYO)"
+      },
+      {
+        "char": "了",
+        "codes": [
+          "弓",
+          "弓"
+        ],
+        "keys": [
+          "N",
+          "N"
+        ],
+        "first_code": "弓",
+        "last_code": "弓",
+        "first_key": "N",
+        "last_key": "N",
+        "full": "弓弓 (NN)",
+        "secret": "【了】速成取碼：首碼【弓】(N) ＋ 尾碼【弓】(N)",
+        "quickCode": "NN",
+        "cj_full": "弓弓 (NN)"
+      },
+      {
+        "char": "我",
+        "codes": [
+          "竹",
+          "戈"
+        ],
+        "keys": [
+          "H",
+          "I"
+        ],
+        "first_code": "竹",
+        "last_code": "戈",
+        "first_key": "H",
+        "last_key": "I",
+        "full": "竹戈 (HI)",
+        "secret": "【我】速成取碼：首碼【竹】(H) ＋ 尾碼【戈】(I)",
+        "quickCode": "HI",
+        "cj_full": "竹手戈 (HQI)"
+      },
+      {
+        "char": "不",
+        "codes": [
+          "一",
+          "火"
+        ],
+        "keys": [
+          "M",
+          "F"
+        ],
+        "first_code": "一",
+        "last_code": "火",
+        "first_key": "M",
+        "last_key": "F",
+        "full": "一火 (MF)",
+        "secret": "【不】速成取碼：首碼【一】(M) ＋ 尾碼【火】(F)",
+        "quickCode": "MF",
+        "cj_full": "一火 (MF)"
+      },
+      {
+        "char": "人",
+        "codes": [
+          "人"
+        ],
+        "keys": [
+          "O"
+        ],
+        "first_code": "人",
+        "last_code": "人",
+        "first_key": "O",
+        "last_key": "O",
+        "full": "人 (O)",
+        "secret": "【人】速成取碼：首碼【人】(O) ＋ 尾碼【人】(O)",
+        "quickCode": "O",
+        "cj_full": "人 (O)"
+      },
+      {
+        "char": "在",
+        "codes": [
+          "大",
+          "土"
+        ],
+        "keys": [
+          "K",
+          "G"
+        ],
+        "first_code": "大",
+        "last_code": "土",
+        "first_key": "K",
+        "last_key": "G",
+        "full": "大土 (KG)",
+        "secret": "【在】速成取碼：首碼【大】(K) ＋ 尾碼【土】(G)",
+        "quickCode": "KG",
+        "cj_full": "大中土 (KLG)"
+      },
+      {
+        "char": "他",
+        "codes": [
+          "人",
+          "木"
+        ],
+        "keys": [
+          "O",
+          "D"
+        ],
+        "first_code": "人",
+        "last_code": "木",
+        "first_key": "O",
+        "last_key": "D",
+        "full": "人木 (OD)",
+        "secret": "【他】速成取碼：首碼【人】(O) ＋ 尾碼【木】(D)",
+        "quickCode": "OD",
+        "cj_full": "人心木 (OPD)"
+      },
+      {
+        "char": "有",
+        "codes": [
+          "大",
+          "月"
+        ],
+        "keys": [
+          "K",
+          "B"
+        ],
+        "first_code": "大",
+        "last_code": "月",
+        "first_key": "K",
+        "last_key": "B",
+        "full": "大月 (KB)",
+        "secret": "【有】速成取碼：首碼【大】(K) ＋ 尾碼【月】(B)",
+        "quickCode": "KB",
+        "cj_full": "大月 (KB)"
+      },
+      {
+        "char": "這",
+        "codes": [
+          "卜",
+          "口"
+        ],
+        "keys": [
+          "Y",
+          "R"
+        ],
+        "first_code": "卜",
+        "last_code": "口",
+        "first_key": "Y",
+        "last_key": "R",
+        "full": "卜口 (YR)",
+        "secret": "【這】速成取碼：首碼【卜】(Y) ＋ 尾碼【口】(R)",
+        "quickCode": "YR",
+        "cj_full": "卜卜一口 (YYMR)"
+      },
+      {
+        "char": "個",
+        "codes": [
+          "人",
+          "口"
+        ],
+        "keys": [
+          "O",
+          "R"
+        ],
+        "first_code": "人",
+        "last_code": "口",
+        "first_key": "O",
+        "last_key": "R",
+        "full": "人口 (OR)",
+        "secret": "【個】速成取碼：首碼【人】(O) ＋ 尾碼【口】(R)",
+        "quickCode": "OR",
+        "cj_full": "人田十口 (OWJR)"
+      },
+      {
+        "char": "上",
+        "codes": [
+          "卜",
+          "一"
+        ],
+        "keys": [
+          "Y",
+          "M"
+        ],
+        "first_code": "卜",
+        "last_code": "一",
+        "first_key": "Y",
+        "last_key": "M",
+        "full": "卜一 (YM)",
+        "secret": "【上】速成取碼：首碼【卜】(Y) ＋ 尾碼【一】(M)",
+        "quickCode": "YM",
+        "cj_full": "卜一 (YM)"
+      },
+      {
+        "char": "們",
+        "codes": [
+          "人",
+          "弓"
+        ],
+        "keys": [
+          "O",
+          "N"
+        ],
+        "first_code": "人",
+        "last_code": "弓",
+        "first_key": "O",
+        "last_key": "N",
+        "full": "人弓 (ON)",
+        "secret": "【們】速成取碼：首碼【人】(O) ＋ 尾碼【弓】(N)",
+        "quickCode": "ON",
+        "cj_full": "人日弓 (OAN)"
+      },
+      {
+        "char": "來",
+        "codes": [
+          "木",
+          "人"
+        ],
+        "keys": [
+          "D",
+          "O"
+        ],
+        "first_code": "木",
+        "last_code": "人",
+        "first_key": "D",
+        "last_key": "O",
+        "full": "木人 (DO)",
+        "secret": "【來】速成取碼：首碼【木】(D) ＋ 尾碼【人】(O)",
+        "quickCode": "DO",
+        "cj_full": "木人人 (DOO)"
+      },
+      {
+        "char": "到",
+        "codes": [
+          "一",
+          "弓"
+        ],
+        "keys": [
+          "M",
+          "N"
+        ],
+        "first_code": "一",
+        "last_code": "弓",
+        "first_key": "M",
+        "last_key": "N",
+        "full": "一弓 (MN)",
+        "secret": "【到】速成取碼：首碼【一】(M) ＋ 尾碼【弓】(N)",
+        "quickCode": "MN",
+        "cj_full": "一土中弓 (MGLN)"
+      },
+      {
+        "char": "時",
+        "codes": [
+          "日",
+          "戈"
+        ],
+        "keys": [
+          "A",
+          "I"
+        ],
+        "first_code": "日",
+        "last_code": "戈",
+        "first_key": "A",
+        "last_key": "I",
+        "full": "日戈 (AI)",
+        "secret": "【時】速成取碼：首碼【日】(A) ＋ 尾碼【戈】(I)",
+        "quickCode": "AI",
+        "cj_full": "日土木戈 (AGDI)"
+      },
+      {
+        "char": "大",
+        "codes": [
+          "大"
+        ],
+        "keys": [
+          "K"
+        ],
+        "first_code": "大",
+        "last_code": "大",
+        "first_key": "K",
+        "last_key": "K",
+        "full": "大 (K)",
+        "secret": "【大】速成取碼：首碼【大】(K) ＋ 尾碼【大】(K)",
+        "quickCode": "K",
+        "cj_full": "大 (K)"
+      },
+      {
+        "char": "地",
+        "codes": [
+          "土",
+          "木"
+        ],
+        "keys": [
+          "G",
+          "D"
+        ],
+        "first_code": "土",
+        "last_code": "木",
+        "first_key": "G",
+        "last_key": "D",
+        "full": "土木 (GD)",
+        "secret": "【地】速成取碼：首碼【土】(G) ＋ 尾碼【木】(D)",
+        "quickCode": "GD",
+        "cj_full": "土心木 (GPD)"
+      },
+      {
+        "char": "為",
+        "codes": [
+          "戈",
+          "火"
+        ],
+        "keys": [
+          "I",
+          "F"
+        ],
+        "first_code": "戈",
+        "last_code": "火",
+        "first_key": "I",
+        "last_key": "F",
+        "full": "戈火 (IF)",
+        "secret": "【為】速成取碼：首碼【戈】(I) ＋ 尾碼【火】(F)",
+        "quickCode": "IF",
+        "cj_full": "戈大弓火 (IKNF)"
+      },
+      {
+        "char": "子",
+        "codes": [
+          "弓",
+          "木"
+        ],
+        "keys": [
+          "N",
+          "D"
+        ],
+        "first_code": "弓",
+        "last_code": "木",
+        "first_key": "N",
+        "last_key": "D",
+        "full": "弓木 (ND)",
+        "secret": "【子】速成取碼：首碼【弓】(N) ＋ 尾碼【木】(D)",
+        "quickCode": "ND",
+        "cj_full": "弓木 (ND)"
+      },
+      {
+        "char": "中",
+        "codes": [
+          "中"
+        ],
+        "keys": [
+          "L"
+        ],
+        "first_code": "中",
+        "last_code": "中",
+        "first_key": "L",
+        "last_key": "L",
+        "full": "中 (L)",
+        "secret": "【中】速成取碼：首碼【中】(L) ＋ 尾碼【中】(L)",
+        "quickCode": "L",
+        "cj_full": "中 (L)"
+      },
+      {
+        "char": "你",
+        "codes": [
+          "人",
+          "火"
+        ],
+        "keys": [
+          "O",
+          "F"
+        ],
+        "first_code": "人",
+        "last_code": "火",
+        "first_key": "O",
+        "last_key": "F",
+        "full": "人火 (OF)",
+        "secret": "【你】速成取碼：首碼【人】(O) ＋ 尾碼【火】(F)",
+        "quickCode": "OF",
+        "cj_full": "人弓火 (ONF)"
+      },
+      {
+        "char": "說",
+        "codes": [
+          "卜",
+          "山"
+        ],
+        "keys": [
+          "Y",
+          "U"
+        ],
+        "first_code": "卜",
+        "last_code": "山",
+        "first_key": "Y",
+        "last_key": "U",
+        "full": "卜山 (YU)",
+        "secret": "【說】速成取碼：首碼【卜】(Y) ＋ 尾碼【山】(U)",
+        "quickCode": "YU",
+        "cj_full": "卜口金口山 (YRCRU)"
+      },
+      {
+        "char": "生",
+        "codes": [
+          "竹",
+          "一"
+        ],
+        "keys": [
+          "H",
+          "M"
+        ],
+        "first_code": "竹",
+        "last_code": "一",
+        "first_key": "H",
+        "last_key": "M",
+        "full": "竹一 (HM)",
+        "secret": "【生】速成取碼：首碼【竹】(H) ＋ 尾碼【一】(M)",
+        "quickCode": "HM",
+        "cj_full": "竹手一 (HQM)"
+      },
+      {
+        "char": "國",
+        "codes": [
+          "田",
+          "一"
+        ],
+        "keys": [
+          "W",
+          "M"
+        ],
+        "first_code": "田",
+        "last_code": "一",
+        "first_key": "W",
+        "last_key": "M",
+        "full": "田一 (WM)",
+        "secret": "【國】速成取碼：首碼【田】(W) ＋ 尾碼【一】(M)",
+        "quickCode": "WM",
+        "cj_full": "田戈口一 (WIRM)"
+      },
+      {
+        "char": "年",
+        "codes": [
+          "人",
+          "手"
+        ],
+        "keys": [
+          "O",
+          "Q"
+        ],
+        "first_code": "人",
+        "last_code": "手",
+        "first_key": "O",
+        "last_key": "Q",
+        "full": "人手 (OQ)",
+        "secret": "【年】速成取碼：首碼【人】(O) ＋ 尾碼【手】(Q)",
+        "quickCode": "OQ",
+        "cj_full": "人手 (OQ)"
+      },
+      {
+        "char": "著",
+        "codes": [
+          "廿",
+          "日"
+        ],
+        "keys": [
+          "T",
+          "A"
+        ],
+        "first_code": "廿",
+        "last_code": "日",
+        "first_key": "T",
+        "last_key": "A",
+        "full": "廿日 (TA)",
+        "secret": "【著】速成取碼：首碼【廿】(T) ＋ 尾碼【日】(A)",
+        "quickCode": "TA",
+        "cj_full": "廿十大日 (TJKA)"
+      },
+      {
+        "char": "就",
+        "codes": [
+          "卜",
+          "山"
+        ],
+        "keys": [
+          "Y",
+          "U"
+        ],
+        "first_code": "卜",
+        "last_code": "山",
+        "first_key": "Y",
+        "last_key": "U",
+        "full": "卜山 (YU)",
+        "secret": "【就】速成取碼：首碼【卜】(Y) ＋ 尾碼【山】(U)",
+        "quickCode": "YU",
+        "cj_full": "卜火戈大山 (YFIKU)"
+      },
+      {
+        "char": "那",
+        "codes": [
+          "尸",
+          "中"
+        ],
+        "keys": [
+          "S",
+          "L"
+        ],
+        "first_code": "尸",
+        "last_code": "中",
+        "first_key": "S",
+        "last_key": "L",
+        "full": "尸中 (SL)",
+        "secret": "【那】速成取碼：首碼【尸】(S) ＋ 尾碼【中】(L)",
+        "quickCode": "SL",
+        "cj_full": "尸手弓中 (SQNL)"
+      },
+      {
+        "char": "和",
+        "codes": [
+          "竹",
+          "口"
+        ],
+        "keys": [
+          "H",
+          "R"
+        ],
+        "first_code": "竹",
+        "last_code": "口",
+        "first_key": "H",
+        "last_key": "R",
+        "full": "竹口 (HR)",
+        "secret": "【和】速成取碼：首碼【竹】(H) ＋ 尾碼【口】(R)",
+        "quickCode": "HR",
+        "cj_full": "竹木口 (HDR)"
+      },
+      {
+        "char": "要",
+        "codes": [
+          "一",
+          "女"
+        ],
+        "keys": [
+          "M",
+          "V"
+        ],
+        "first_code": "一",
+        "last_code": "女",
+        "first_key": "M",
+        "last_key": "V",
+        "full": "一女 (MV)",
+        "secret": "【要】速成取碼：首碼【一】(M) ＋ 尾碼【女】(V)",
+        "quickCode": "MV",
+        "cj_full": "一田女 (MWV)"
+      },
+      {
+        "char": "她",
+        "codes": [
+          "女",
+          "木"
+        ],
+        "keys": [
+          "V",
+          "D"
+        ],
+        "first_code": "女",
+        "last_code": "木",
+        "first_key": "V",
+        "last_key": "D",
+        "full": "女木 (VD)",
+        "secret": "【她】速成取碼：首碼【女】(V) ＋ 尾碼【木】(D)",
+        "quickCode": "VD",
+        "cj_full": "女心木 (VPD)"
+      },
+      {
+        "char": "出",
+        "codes": [
+          "山",
+          "山"
+        ],
+        "keys": [
+          "U",
+          "U"
+        ],
+        "first_code": "山",
+        "last_code": "山",
+        "first_key": "U",
+        "last_key": "U",
+        "full": "山山 (UU)",
+        "secret": "【出】速成取碼：首碼【山】(U) ＋ 尾碼【山】(U)",
+        "quickCode": "UU",
+        "cj_full": "山山 (UU)"
+      },
+      {
+        "char": "也",
+        "codes": [
+          "心",
+          "木"
+        ],
+        "keys": [
+          "P",
+          "D"
+        ],
+        "first_code": "心",
+        "last_code": "木",
+        "first_key": "P",
+        "last_key": "D",
+        "full": "心木 (PD)",
+        "secret": "【也】速成取碼：首碼【心】(P) ＋ 尾碼【木】(D)",
+        "quickCode": "PD",
+        "cj_full": "心木 (PD)"
+      },
+      {
+        "char": "得",
+        "codes": [
+          "竹",
+          "戈"
+        ],
+        "keys": [
+          "H",
+          "I"
+        ],
+        "first_code": "竹",
+        "last_code": "戈",
+        "first_key": "H",
+        "last_key": "I",
+        "full": "竹戈 (HI)",
+        "secret": "【得】速成取碼：首碼【竹】(H) ＋ 尾碼【戈】(I)",
+        "quickCode": "HI",
+        "cj_full": "竹人日一戈 (HOAMI)"
+      },
+      {
+        "char": "里",
+        "codes": [
+          "田",
+          "土"
+        ],
+        "keys": [
+          "W",
+          "G"
+        ],
+        "first_code": "田",
+        "last_code": "土",
+        "first_key": "W",
+        "last_key": "G",
+        "full": "田土 (WG)",
+        "secret": "【里】速成取碼：首碼【田】(W) ＋ 尾碼【土】(G)",
+        "quickCode": "WG",
+        "cj_full": "田土 (WG)"
+      },
+      {
+        "char": "後",
+        "codes": [
+          "竹",
+          "水"
+        ],
+        "keys": [
+          "H",
+          "E"
+        ],
+        "first_code": "竹",
+        "last_code": "水",
+        "first_key": "H",
+        "last_key": "E",
+        "full": "竹水 (HE)",
+        "secret": "【後】速成取碼：首碼【竹】(H) ＋ 尾碼【水】(E)",
+        "quickCode": "HE",
+        "cj_full": "竹人女戈水 (HOVIE)"
+      },
+      {
+        "char": "自",
+        "codes": [
+          "竹",
+          "山"
+        ],
+        "keys": [
+          "H",
+          "U"
+        ],
+        "first_code": "竹",
+        "last_code": "山",
+        "first_key": "H",
+        "last_key": "U",
+        "full": "竹山 (HU)",
+        "secret": "【自】速成取碼：首碼【竹】(H) ＋ 尾碼【山】(U)",
+        "quickCode": "HU",
+        "cj_full": "竹月山 (HBU)"
+      },
+      {
+        "char": "以",
+        "codes": [
+          "女",
+          "人"
+        ],
+        "keys": [
+          "V",
+          "O"
+        ],
+        "first_code": "女",
+        "last_code": "人",
+        "first_key": "V",
+        "last_key": "O",
+        "full": "女人 (VO)",
+        "secret": "【以】速成取碼：首碼【女】(V) ＋ 尾碼【人】(O)",
+        "quickCode": "VO",
+        "cj_full": "女戈人 (VIO)"
+      },
+      {
+        "char": "會",
+        "codes": [
+          "人",
+          "日"
+        ],
+        "keys": [
+          "O",
+          "A"
+        ],
+        "first_code": "人",
+        "last_code": "日",
+        "first_key": "O",
+        "last_key": "A",
+        "full": "人日 (OA)",
+        "secret": "【會】速成取碼：首碼【人】(O) ＋ 尾碼【日】(A)",
+        "quickCode": "OA",
+        "cj_full": "人一田日 (OMWA)"
+      },
+      {
+        "char": "家",
+        "codes": [
+          "十",
+          "人"
+        ],
+        "keys": [
+          "J",
+          "O"
+        ],
+        "first_code": "十",
+        "last_code": "人",
+        "first_key": "J",
+        "last_key": "O",
+        "full": "十人 (JO)",
+        "secret": "【家】速成取碼：首碼【十】(J) ＋ 尾碼【人】(O)",
+        "quickCode": "JO",
+        "cj_full": "十一尸人 (JMSO)"
+      },
+      {
+        "char": "可",
+        "codes": [
+          "一",
+          "口"
+        ],
+        "keys": [
+          "M",
+          "R"
+        ],
+        "first_code": "一",
+        "last_code": "口",
+        "first_key": "M",
+        "last_key": "R",
+        "full": "一口 (MR)",
+        "secret": "【可】速成取碼：首碼【一】(M) ＋ 尾碼【口】(R)",
+        "quickCode": "MR",
+        "cj_full": "一弓口 (MNR)"
+      },
+      {
+        "char": "下",
+        "codes": [
+          "一",
+          "卜"
+        ],
+        "keys": [
+          "M",
+          "Y"
+        ],
+        "first_code": "一",
+        "last_code": "卜",
+        "first_key": "M",
+        "last_key": "Y",
+        "full": "一卜 (MY)",
+        "secret": "【下】速成取碼：首碼【一】(M) ＋ 尾碼【卜】(Y)",
+        "quickCode": "MY",
+        "cj_full": "一卜 (MY)"
+      },
+      {
+        "char": "而",
+        "codes": [
+          "一",
+          "中"
+        ],
+        "keys": [
+          "M",
+          "L"
+        ],
+        "first_code": "一",
+        "last_code": "中",
+        "first_key": "M",
+        "last_key": "L",
+        "full": "一中 (ML)",
+        "secret": "【而】速成取碼：首碼【一】(M) ＋ 尾碼【中】(L)",
+        "quickCode": "ML",
+        "cj_full": "一月中中 (MBLL)"
+      },
+      {
+        "char": "過",
+        "codes": [
+          "卜",
+          "口"
+        ],
+        "keys": [
+          "Y",
+          "R"
+        ],
+        "first_code": "卜",
+        "last_code": "口",
+        "first_key": "Y",
+        "last_key": "R",
+        "full": "卜口 (YR)",
+        "secret": "【過】速成取碼：首碼【卜】(Y) ＋ 尾碼【口】(R)",
+        "quickCode": "YR",
+        "cj_full": "卜月月口 (YBBR)"
+      },
+      {
+        "char": "天",
+        "codes": [
+          "一",
+          "大"
+        ],
+        "keys": [
+          "M",
+          "K"
+        ],
+        "first_code": "一",
+        "last_code": "大",
+        "first_key": "M",
+        "last_key": "K",
+        "full": "一大 (MK)",
+        "secret": "【天】速成取碼：首碼【一】(M) ＋ 尾碼【大】(K)",
+        "quickCode": "MK",
+        "cj_full": "一大 (MK)"
+      },
+      {
+        "char": "去",
+        "codes": [
+          "土",
+          "戈"
+        ],
+        "keys": [
+          "G",
+          "I"
+        ],
+        "first_code": "土",
+        "last_code": "戈",
+        "first_key": "G",
+        "last_key": "I",
+        "full": "土戈 (GI)",
+        "secret": "【去】速成取碼：首碼【土】(G) ＋ 尾碼【戈】(I)",
+        "quickCode": "GI",
+        "cj_full": "土戈 (GI)"
+      },
+      {
+        "char": "能",
+        "codes": [
+          "戈",
+          "心"
+        ],
+        "keys": [
+          "I",
+          "P"
+        ],
+        "first_code": "戈",
+        "last_code": "心",
+        "first_key": "I",
+        "last_key": "P",
+        "full": "戈心 (IP)",
+        "secret": "【能】速成取碼：首碼【戈】(I) ＋ 尾碼【心】(P)",
+        "quickCode": "IP",
+        "cj_full": "戈月心心 (IBPP)"
+      },
+      {
+        "char": "對",
+        "codes": [
+          "廿",
+          "戈"
+        ],
+        "keys": [
+          "T",
+          "I"
+        ],
+        "first_code": "廿",
+        "last_code": "戈",
+        "first_key": "T",
+        "last_key": "I",
+        "full": "廿戈 (TI)",
+        "secret": "【對】速成取碼：首碼【廿】(T) ＋ 尾碼【戈】(I)",
+        "quickCode": "TI",
+        "cj_full": "廿土木戈 (TGDI)"
+      }
     ]
-},
-    "w11_hw2": {
+  },
+  "w11_hw2": {
     "key": "w11_hw2",
     "week": "w11",
     "weekName": "第11周",
@@ -28085,951 +27836,951 @@ const MODE2_WEEKLY_BANKS = {
     "title": "第11周功課2",
     "dateRange": "09/11/2026 8:00 AM - 15/11/2026 11:30 PM",
     "words": [
-        {
-            "char": "小",
-            "codes": [
-                "弓",
-                "金"
-            ],
-            "keys": [
-                "N",
-                "C"
-            ],
-            "first_code": "弓",
-            "last_code": "金",
-            "first_key": "N",
-            "last_key": "C",
-            "full": "弓金 (NC)",
-            "secret": "【小】速成取碼：首碼【弓】(N) ＋ 尾碼【金】(C)",
-            "quickCode": "NC",
-            "cj_full": "弓金 (NC)"
-        },
-        {
-            "char": "多",
-            "codes": [
-                "弓",
-                "戈"
-            ],
-            "keys": [
-                "N",
-                "I"
-            ],
-            "first_code": "弓",
-            "last_code": "戈",
-            "first_key": "N",
-            "last_key": "I",
-            "full": "弓戈 (NI)",
-            "secret": "【多】速成取碼：首碼【弓】(N) ＋ 尾碼【戈】(I)",
-            "quickCode": "NI",
-            "cj_full": "弓戈弓戈 (NINI)"
-        },
-        {
-            "char": "然",
-            "codes": [
-                "月",
-                "火"
-            ],
-            "keys": [
-                "B",
-                "F"
-            ],
-            "first_code": "月",
-            "last_code": "火",
-            "first_key": "B",
-            "last_key": "F",
-            "full": "月火 (BF)",
-            "secret": "【然】速成取碼：首碼【月】(B) ＋ 尾碼【火】(F)",
-            "quickCode": "BF",
-            "cj_full": "月大火 (BKF)"
-        },
-        {
-  "char": "於",
-  "codes": [
-    "卜",
-    "卜"
-  ],
-  "keys": [
-    "Y",
-    "Y"
-  ],
-  "first_code": "卜",
-  "last_code": "卜",
-  "first_key": "Y",
-  "last_key": "Y",
-  "full": "卜卜 (YY)",
-  "cj_full": "卜尸人卜 (YSOY)",
-  "secret": "【於】速成取碼：首碼【卜】(Y) ＋ 尾碼【卜】(Y)",
-  "quickCode": "YY"
-},
-        {
-            "char": "心",
-            "codes": [
-                "心"
-            ],
-            "keys": [
-                "P"
-            ],
-            "first_code": "心",
-            "last_code": "心",
-            "first_key": "P",
-            "last_key": "P",
-            "full": "心 (P)",
-            "secret": "【心】速成取碼：首碼【心】(P) ＋ 尾碼【心】(P)",
-            "quickCode": "P",
-            "cj_full": "心 (P)"
-        },
-        {
-            "char": "學",
-            "codes": [
-                "竹",
-                "木"
-            ],
-            "keys": [
-                "H",
-                "D"
-            ],
-            "first_code": "竹",
-            "last_code": "木",
-            "first_key": "H",
-            "last_key": "D",
-            "full": "竹木 (HD)",
-            "secret": "【學】速成取碼：首碼【竹】(H) ＋ 尾碼【木】(D)",
-            "quickCode": "HD",
-            "cj_full": "竹月弓木 (HBND)"
-        },
-        {
-            "char": "麼",
-            "codes": [
-                "戈",
-                "戈"
-            ],
-            "keys": [
-                "I",
-                "I"
-            ],
-            "first_code": "戈",
-            "last_code": "戈",
-            "first_key": "I",
-            "last_key": "I",
-            "full": "戈戈 (II)",
-            "secret": "【麼】速成取碼：首碼【戈】(I) ＋ 尾碼【戈】(I)",
-            "quickCode": "II",
-            "cj_full": "戈金女戈 (ICVI)"
-        },
-        {
-            "char": "之",
-            "codes": [
-                "戈",
-                "人"
-            ],
-            "keys": [
-                "I",
-                "O"
-            ],
-            "first_code": "戈",
-            "last_code": "人",
-            "first_key": "I",
-            "last_key": "O",
-            "full": "戈人 (IO)",
-            "secret": "【之】速成取碼：首碼【戈】(I) ＋ 尾碼【人】(O)",
-            "quickCode": "IO",
-            "cj_full": "戈弓人 (INO)"
-        },
-        {
-            "char": "都",
-            "codes": [
-                "十",
-                "中"
-            ],
-            "keys": [
-                "J",
-                "L"
-            ],
-            "first_code": "十",
-            "last_code": "中",
-            "first_key": "J",
-            "last_key": "L",
-            "full": "十中 (JL)",
-            "secret": "【都】速成取碼：首碼【十】(J) ＋ 尾碼【中】(L)",
-            "quickCode": "JL",
-            "cj_full": "十日弓中 (JANL)"
-        },
-        {
-            "char": "好",
-            "codes": [
-                "女",
-                "木"
-            ],
-            "keys": [
-                "V",
-                "D"
-            ],
-            "first_code": "女",
-            "last_code": "木",
-            "first_key": "V",
-            "last_key": "D",
-            "full": "女木 (VD)",
-            "secret": "【好】速成取碼：首碼【女】(V) ＋ 尾碼【木】(D)",
-            "quickCode": "VD",
-            "cj_full": "女弓木 (VND)"
-        },
-        {
-            "char": "看",
-            "codes": [
-                "竹",
-                "山"
-            ],
-            "keys": [
-                "H",
-                "U"
-            ],
-            "first_code": "竹",
-            "last_code": "山",
-            "first_key": "H",
-            "last_key": "U",
-            "full": "竹山 (HU)",
-            "secret": "【看】速成取碼：首碼【竹】(H) ＋ 尾碼【山】(U)",
-            "quickCode": "HU",
-            "cj_full": "竹手月山 (HQBU)"
-        },
-        {
-            "char": "起",
-            "codes": [
-                "土",
-                "山"
-            ],
-            "keys": [
-                "G",
-                "U"
-            ],
-            "first_code": "土",
-            "last_code": "山",
-            "first_key": "G",
-            "last_key": "U",
-            "full": "土山 (GU)",
-            "secret": "【起】速成取碼：首碼【土】(G) ＋ 尾碼【山】(U)",
-            "quickCode": "GU",
-            "cj_full": "土人口山 (GORU)"
-        },
-        {
-            "char": "發",
-            "codes": [
-                "弓",
-                "水"
-            ],
-            "keys": [
-                "N",
-                "E"
-            ],
-            "first_code": "弓",
-            "last_code": "水",
-            "first_key": "N",
-            "last_key": "E",
-            "full": "弓水 (NE)",
-            "secret": "【發】速成取碼：首碼【弓】(N) ＋ 尾碼【水】(E)",
-            "quickCode": "NE",
-            "cj_full": "弓人弓竹水 (NONHE)"
-        },
-        {
-            "char": "當",
-            "codes": [
-                "火",
-                "田"
-            ],
-            "keys": [
-                "F",
-                "W"
-            ],
-            "first_code": "火",
-            "last_code": "田",
-            "first_key": "F",
-            "last_key": "W",
-            "full": "火田 (FW)",
-            "secret": "【當】速成取碼：首碼【火】(F) ＋ 尾碼【田】(W)",
-            "quickCode": "FW",
-            "cj_full": "火月口田 (FBRW)"
-        },
-        {
-  "char": "沒",
-  "codes": [
-    "水",
-    "水"
-  ],
-  "keys": [
-    "E",
-    "E"
-  ],
-  "first_code": "水",
-  "last_code": "水",
-  "first_key": "E",
-  "last_key": "E",
-  "full": "水水 (EE)",
-  "cj_full": "水弓水 (ENE)",
-  "secret": "【沒】速成取碼：首碼【水】(E) ＋ 尾碼【水】(E)",
-  "quickCode": "EE"
-},
-        {
-            "char": "成",
-            "codes": [
-                "戈",
-                "尸"
-            ],
-            "keys": [
-                "I",
-                "S"
-            ],
-            "first_code": "戈",
-            "last_code": "尸",
-            "first_key": "I",
-            "last_key": "S",
-            "full": "戈尸 (IS)",
-            "secret": "【成】速成取碼：首碼【戈】(I) ＋ 尾碼【尸】(S)",
-            "quickCode": "IS",
-            "cj_full": "戈竹尸 (IHS)"
-        },
-        {
-            "char": "只",
-            "codes": [
-                "口",
-                "金"
-            ],
-            "keys": [
-                "R",
-                "C"
-            ],
-            "first_code": "口",
-            "last_code": "金",
-            "first_key": "R",
-            "last_key": "C",
-            "full": "口金 (RC)",
-            "secret": "【只】速成取碼：首碼【口】(R) ＋ 尾碼【金】(C)",
-            "quickCode": "RC",
-            "cj_full": "口金 (RC)"
-        },
-        {
-            "char": "如",
-            "codes": [
-                "女",
-                "口"
-            ],
-            "keys": [
-                "V",
-                "R"
-            ],
-            "first_code": "女",
-            "last_code": "口",
-            "first_key": "V",
-            "last_key": "R",
-            "full": "女口 (VR)",
-            "secret": "【如】速成取碼：首碼【女】(V) ＋ 尾碼【口】(R)",
-            "quickCode": "VR",
-            "cj_full": "女口 (VR)"
-        },
-        {
-            "char": "事",
-            "codes": [
-                "十",
-                "弓"
-            ],
-            "keys": [
-                "J",
-                "N"
-            ],
-            "first_code": "十",
-            "last_code": "弓",
-            "first_key": "J",
-            "last_key": "N",
-            "full": "十弓 (JN)",
-            "secret": "【事】速成取碼：首碼【十】(J) ＋ 尾碼【弓】(N)",
-            "quickCode": "JN",
-            "cj_full": "十中中弓 (JLLN)"
-        },
-        {
-            "char": "把",
-            "codes": [
-                "手",
-                "山"
-            ],
-            "keys": [
-                "Q",
-                "U"
-            ],
-            "first_code": "手",
-            "last_code": "山",
-            "first_key": "Q",
-            "last_key": "U",
-            "full": "手山 (QU)",
-            "secret": "【把】速成取碼：首碼【手】(Q) ＋ 尾碼【山】(U)",
-            "quickCode": "QU",
-            "cj_full": "手日山 (QAU)"
-        },
-        {
-            "char": "還",
-            "codes": [
-                "卜",
-                "女"
-            ],
-            "keys": [
-                "Y",
-                "V"
-            ],
-            "first_code": "卜",
-            "last_code": "女",
-            "first_key": "Y",
-            "last_key": "V",
-            "full": "卜女 (YV)",
-            "secret": "【還】速成取碼：首碼【卜】(Y) ＋ 尾碼【女】(V)",
-            "quickCode": "YV",
-            "cj_full": "卜田中女 (YWLV)"
-        },
-        {
-            "char": "用",
-            "codes": [
-                "月",
-                "手"
-            ],
-            "keys": [
-                "B",
-                "Q"
-            ],
-            "first_code": "月",
-            "last_code": "手",
-            "first_key": "B",
-            "last_key": "Q",
-            "full": "月手 (BQ)",
-            "secret": "【用】速成取碼：首碼【月】(B) ＋ 尾碼【手】(Q)",
-            "quickCode": "BQ",
-            "cj_full": "月手 (BQ)"
-        },
-        {
-            "char": "第",
-            "codes": [
-                "竹",
-                "竹"
-            ],
-            "keys": [
-                "H",
-                "H"
-            ],
-            "first_code": "竹",
-            "last_code": "竹",
-            "first_key": "H",
-            "last_key": "H",
-            "full": "竹竹 (HH)",
-            "secret": "【第】速成取碼：首碼【竹】(H) ＋ 尾碼【竹】(H)",
-            "quickCode": "HH",
-            "cj_full": "竹弓中竹 (HNLH)"
-        },
-        {
-            "char": "樣",
-            "codes": [
-                "木",
-                "水"
-            ],
-            "keys": [
-                "D",
-                "E"
-            ],
-            "first_code": "木",
-            "last_code": "水",
-            "first_key": "D",
-            "last_key": "E",
-            "full": "木水 (DE)",
-            "secret": "【樣】速成取碼：首碼【木】(D) ＋ 尾碼【水】(E)",
-            "quickCode": "DE",
-            "cj_full": "木廿土水 (DTGE)"
-        },
-        {
-            "char": "道",
-            "codes": [
-                "卜",
-                "山"
-            ],
-            "keys": [
-                "Y",
-                "U"
-            ],
-            "first_code": "卜",
-            "last_code": "山",
-            "first_key": "Y",
-            "last_key": "U",
-            "full": "卜山 (YU)",
-            "secret": "【道】速成取碼：首碼【卜】(Y) ＋ 尾碼【山】(U)",
-            "quickCode": "YU",
-            "cj_full": "卜廿竹山 (YTHU)"
-        },
-        {
-            "char": "想",
-            "codes": [
-                "木",
-                "心"
-            ],
-            "keys": [
-                "D",
-                "P"
-            ],
-            "first_code": "木",
-            "last_code": "心",
-            "first_key": "D",
-            "last_key": "P",
-            "full": "木心 (DP)",
-            "secret": "【想】速成取碼：首碼【木】(D) ＋ 尾碼【心】(P)",
-            "quickCode": "DP",
-            "cj_full": "木山心 (DUP)"
-        },
-        {
-            "char": "作",
-            "codes": [
-                "人",
-                "尸"
-            ],
-            "keys": [
-                "O",
-                "S"
-            ],
-            "first_code": "人",
-            "last_code": "尸",
-            "first_key": "O",
-            "last_key": "S",
-            "full": "人尸 (OS)",
-            "secret": "【作】速成取碼：首碼【人】(O) ＋ 尾碼【尸】(S)",
-            "quickCode": "OS",
-            "cj_full": "人竹尸 (OHS)"
-        },
-        {
-            "char": "種",
-            "codes": [
-                "竹",
-                "土"
-            ],
-            "keys": [
-                "H",
-                "G"
-            ],
-            "first_code": "竹",
-            "last_code": "土",
-            "first_key": "H",
-            "last_key": "G",
-            "full": "竹土 (HG)",
-            "secret": "【種】速成取碼：首碼【竹】(H) ＋ 尾碼【土】(G)",
-            "quickCode": "HG",
-            "cj_full": "竹木竹十土 (HDHJG)"
-        },
-        {
-  "char": "開",
-  "codes": [
-    "日",
-    "廿"
-  ],
-  "keys": [
-    "A",
-    "T"
-  ],
-  "first_code": "日",
-  "last_code": "廿",
-  "first_key": "A",
-  "last_key": "T",
-  "full": "日廿 (AT)",
-  "cj_full": "日弓一廿 (ANMT)",
-  "secret": "【開】速成取碼：首碼【日】(A) ＋ 尾碼【廿】(T)",
-  "quickCode": "AT"
-},
-        {
-            "char": "美",
-            "codes": [
-                "廿",
-                "大"
-            ],
-            "keys": [
-                "T",
-                "K"
-            ],
-            "first_code": "廿",
-            "last_code": "大",
-            "first_key": "T",
-            "last_key": "K",
-            "full": "廿大 (TK)",
-            "secret": "【美】速成取碼：首碼【廿】(T) ＋ 尾碼【大】(K)",
-            "quickCode": "TK",
-            "cj_full": "廿土大 (TGK)"
-        },
-        {
-            "char": "總",
-            "codes": [
-                "女",
-                "心"
-            ],
-            "keys": [
-                "V",
-                "P"
-            ],
-            "first_code": "女",
-            "last_code": "心",
-            "first_key": "V",
-            "last_key": "P",
-            "full": "女心 (VP)",
-            "secret": "【總】速成取碼：首碼【女】(V) ＋ 尾碼【心】(P)",
-            "quickCode": "VP",
-            "cj_full": "女火竹田心 (VFHWP)"
-        },
-        {
-            "char": "從",
-            "codes": [
-                "竹",
-                "人"
-            ],
-            "keys": [
-                "H",
-                "O"
-            ],
-            "first_code": "竹",
-            "last_code": "人",
-            "first_key": "H",
-            "last_key": "O",
-            "full": "竹人 (HO)",
-            "secret": "【從】速成取碼：首碼【竹】(H) ＋ 尾碼【人】(O)",
-            "quickCode": "HO",
-            "cj_full": "竹人人人人 (HOOOO)"
-        },
-        {
-            "char": "無",
-            "codes": [
-                "人",
-                "火"
-            ],
-            "keys": [
-                "O",
-                "F"
-            ],
-            "first_code": "人",
-            "last_code": "火",
-            "first_key": "O",
-            "last_key": "F",
-            "full": "人火 (OF)",
-            "secret": "【無】速成取碼：首碼【人】(O) ＋ 尾碼【火】(F)",
-            "quickCode": "OF",
-            "cj_full": "人廿火 (OTF)"
-        },
-        {
-            "char": "情",
-            "codes": [
-                "心",
-                "月"
-            ],
-            "keys": [
-                "P",
-                "B"
-            ],
-            "first_code": "心",
-            "last_code": "月",
-            "first_key": "P",
-            "last_key": "B",
-            "full": "心月 (PB)",
-            "secret": "【情】速成取碼：首碼【心】(P) ＋ 尾碼【月】(B)",
-            "quickCode": "PB",
-            "cj_full": "心手一月 (PQMB)"
-        },
-        {
-            "char": "己",
-            "codes": [
-                "尸",
-                "山"
-            ],
-            "keys": [
-                "S",
-                "U"
-            ],
-            "first_code": "尸",
-            "last_code": "山",
-            "first_key": "S",
-            "last_key": "U",
-            "full": "尸山 (SU)",
-            "secret": "【己】速成取碼：首碼【尸】(S) ＋ 尾碼【山】(U)",
-            "quickCode": "SU",
-            "cj_full": "尸山 (SU)"
-        },
-        {
-            "char": "面",
-            "codes": [
-                "一",
-                "中"
-            ],
-            "keys": [
-                "M",
-                "L"
-            ],
-            "first_code": "一",
-            "last_code": "中",
-            "first_key": "M",
-            "last_key": "L",
-            "full": "一中 (ML)",
-            "secret": "【面】速成取碼：首碼【一】(M) ＋ 尾碼【中】(L)",
-            "quickCode": "ML",
-            "cj_full": "一田卜中 (MWYL)"
-        },
-        {
-            "char": "最",
-            "codes": [
-                "日",
-                "水"
-            ],
-            "keys": [
-                "A",
-                "E"
-            ],
-            "first_code": "日",
-            "last_code": "水",
-            "first_key": "A",
-            "last_key": "E",
-            "full": "日水 (AE)",
-            "secret": "【最】速成取碼：首碼【日】(A) ＋ 尾碼【水】(E)",
-            "quickCode": "AE",
-            "cj_full": "日尸十水 (ASJE)"
-        },
-        {
-            "char": "女",
-            "codes": [
-                "女"
-            ],
-            "keys": [
-                "V"
-            ],
-            "first_code": "女",
-            "last_code": "女",
-            "first_key": "V",
-            "last_key": "V",
-            "full": "女 (V)",
-            "secret": "【女】速成取碼：首碼【女】(V) ＋ 尾碼【女】(V)",
-            "quickCode": "V",
-            "cj_full": "女 (V)"
-        },
-        {
-            "char": "但",
-            "codes": [
-                "人",
-                "一"
-            ],
-            "keys": [
-                "O",
-                "M"
-            ],
-            "first_code": "人",
-            "last_code": "一",
-            "first_key": "O",
-            "last_key": "M",
-            "full": "人一 (OM)",
-            "secret": "【但】速成取碼：首碼【人】(O) ＋ 尾碼【一】(M)",
-            "quickCode": "OM",
-            "cj_full": "人日一 (OAM)"
-        },
-        {
-  "char": "現",
-  "codes": [
-    "一",
-    "山"
-  ],
-  "keys": [
-    "M",
-    "U"
-  ],
-  "first_code": "一",
-  "last_code": "山",
-  "first_key": "M",
-  "last_key": "U",
-  "full": "一山 (MU)",
-  "cj_full": "一土月山山 (MGBUU)",
-  "secret": "【現】速成取碼：首碼【一】(M) ＋ 尾碼【山】(U)",
-  "quickCode": "MU"
-},
-        {
-            "char": "前",
-            "codes": [
-                "廿",
-                "弓"
-            ],
-            "keys": [
-                "T",
-                "N"
-            ],
-            "first_code": "廿",
-            "last_code": "弓",
-            "first_key": "T",
-            "last_key": "N",
-            "full": "廿弓 (TN)",
-            "secret": "【前】速成取碼：首碼【廿】(T) ＋ 尾碼【弓】(N)",
-            "quickCode": "TN",
-            "cj_full": "廿月中弓 (TBLN)"
-        },
-        {
-            "char": "些",
-            "codes": [
-                "卜",
-                "一"
-            ],
-            "keys": [
-                "Y",
-                "M"
-            ],
-            "first_code": "卜",
-            "last_code": "一",
-            "first_key": "Y",
-            "last_key": "M",
-            "full": "卜一 (YM)",
-            "secret": "【些】速成取碼：首碼【卜】(Y) ＋ 尾碼【一】(M)",
-            "quickCode": "YM",
-            "cj_full": "卜心一一 (YPMM)"
-        },
-        {
-            "char": "所",
-            "codes": [
-                "竹",
-                "中"
-            ],
-            "keys": [
-                "H",
-                "L"
-            ],
-            "first_code": "竹",
-            "last_code": "中",
-            "first_key": "H",
-            "last_key": "L",
-            "full": "竹中 (HL)",
-            "secret": "【所】速成取碼：首碼【竹】(H) ＋ 尾碼【中】(L)",
-            "quickCode": "HL",
-            "cj_full": "竹尸竹一中 (HSHML)"
-        },
-        {
-            "char": "同",
-            "codes": [
-                "月",
-                "口"
-            ],
-            "keys": [
-                "B",
-                "R"
-            ],
-            "first_code": "月",
-            "last_code": "口",
-            "first_key": "B",
-            "last_key": "R",
-            "full": "月口 (BR)",
-            "secret": "【同】速成取碼：首碼【月】(B) ＋ 尾碼【口】(R)",
-            "quickCode": "BR",
-            "cj_full": "月一口 (BMR)"
-        },
-        {
-            "char": "日",
-            "codes": [
-                "日"
-            ],
-            "keys": [
-                "A"
-            ],
-            "first_code": "日",
-            "last_code": "日",
-            "first_key": "A",
-            "last_key": "A",
-            "full": "日 (A)",
-            "secret": "【日】速成取碼：首碼【日】(A) ＋ 尾碼【日】(A)",
-            "quickCode": "A",
-            "cj_full": "日 (A)"
-        },
-        {
-            "char": "手",
-            "codes": [
-                "手"
-            ],
-            "keys": [
-                "Q"
-            ],
-            "first_code": "手",
-            "last_code": "手",
-            "first_key": "Q",
-            "last_key": "Q",
-            "full": "手 (Q)",
-            "secret": "【手】速成取碼：首碼【手】(Q) ＋ 尾碼【手】(Q)",
-            "quickCode": "Q",
-            "cj_full": "手 (Q)"
-        },
-        {
-            "char": "又",
-            "codes": [
-                "弓",
-                "大"
-            ],
-            "keys": [
-                "N",
-                "K"
-            ],
-            "first_code": "弓",
-            "last_code": "大",
-            "first_key": "N",
-            "last_key": "K",
-            "full": "弓大 (NK)",
-            "secret": "【又】速成取碼：首碼【弓】(N) ＋ 尾碼【大】(K)",
-            "quickCode": "NK",
-            "cj_full": "弓大 (NK)"
-        },
-        {
-  "char": "行",
-  "codes": [
-    "竹",
-    "弓"
-  ],
-  "keys": [
-    "H",
-    "N"
-  ],
-  "first_code": "竹",
-  "last_code": "弓",
-  "first_key": "H",
-  "last_key": "N",
-  "full": "竹弓 (HN)",
-  "cj_full": "竹人一一弓 (HOMMN)",
-  "secret": "【行】速成取碼：首碼【竹】(H) ＋ 尾碼【弓】(N)",
-  "quickCode": "HN"
-},
-        {
-            "char": "意",
-            "codes": [
-                "卜",
-                "心"
-            ],
-            "keys": [
-                "Y",
-                "P"
-            ],
-            "first_code": "卜",
-            "last_code": "心",
-            "first_key": "Y",
-            "last_key": "P",
-            "full": "卜心 (YP)",
-            "secret": "【意】速成取碼：首碼【卜】(Y) ＋ 尾碼【心】(P)",
-            "quickCode": "YP",
-            "cj_full": "卜廿日心 (YTAP)"
-        },
-        {
-            "char": "動",
-            "codes": [
-                "竹",
-                "尸"
-            ],
-            "keys": [
-                "H",
-                "S"
-            ],
-            "first_code": "竹",
-            "last_code": "尸",
-            "first_key": "H",
-            "last_key": "S",
-            "full": "竹尸 (HS)",
-            "secret": "【動】速成取碼：首碼【竹】(H) ＋ 尾碼【尸】(S)",
-            "quickCode": "HS",
-            "cj_full": "竹土大尸 (HGKS)"
-        }
+      {
+        "char": "小",
+        "codes": [
+          "弓",
+          "金"
+        ],
+        "keys": [
+          "N",
+          "C"
+        ],
+        "first_code": "弓",
+        "last_code": "金",
+        "first_key": "N",
+        "last_key": "C",
+        "full": "弓金 (NC)",
+        "secret": "【小】速成取碼：首碼【弓】(N) ＋ 尾碼【金】(C)",
+        "quickCode": "NC",
+        "cj_full": "弓金 (NC)"
+      },
+      {
+        "char": "多",
+        "codes": [
+          "弓",
+          "戈"
+        ],
+        "keys": [
+          "N",
+          "I"
+        ],
+        "first_code": "弓",
+        "last_code": "戈",
+        "first_key": "N",
+        "last_key": "I",
+        "full": "弓戈 (NI)",
+        "secret": "【多】速成取碼：首碼【弓】(N) ＋ 尾碼【戈】(I)",
+        "quickCode": "NI",
+        "cj_full": "弓戈弓戈 (NINI)"
+      },
+      {
+        "char": "然",
+        "codes": [
+          "月",
+          "火"
+        ],
+        "keys": [
+          "B",
+          "F"
+        ],
+        "first_code": "月",
+        "last_code": "火",
+        "first_key": "B",
+        "last_key": "F",
+        "full": "月火 (BF)",
+        "secret": "【然】速成取碼：首碼【月】(B) ＋ 尾碼【火】(F)",
+        "quickCode": "BF",
+        "cj_full": "月大火 (BKF)"
+      },
+      {
+        "char": "於",
+        "codes": [
+          "卜",
+          "卜"
+        ],
+        "keys": [
+          "Y",
+          "Y"
+        ],
+        "first_code": "卜",
+        "last_code": "卜",
+        "first_key": "Y",
+        "last_key": "Y",
+        "full": "卜卜 (YY)",
+        "cj_full": "卜尸人卜 (YSOY)",
+        "secret": "【於】速成取碼：首碼【卜】(Y) ＋ 尾碼【卜】(Y)",
+        "quickCode": "YY"
+      },
+      {
+        "char": "心",
+        "codes": [
+          "心"
+        ],
+        "keys": [
+          "P"
+        ],
+        "first_code": "心",
+        "last_code": "心",
+        "first_key": "P",
+        "last_key": "P",
+        "full": "心 (P)",
+        "secret": "【心】速成取碼：首碼【心】(P) ＋ 尾碼【心】(P)",
+        "quickCode": "P",
+        "cj_full": "心 (P)"
+      },
+      {
+        "char": "學",
+        "codes": [
+          "竹",
+          "木"
+        ],
+        "keys": [
+          "H",
+          "D"
+        ],
+        "first_code": "竹",
+        "last_code": "木",
+        "first_key": "H",
+        "last_key": "D",
+        "full": "竹木 (HD)",
+        "secret": "【學】速成取碼：首碼【竹】(H) ＋ 尾碼【木】(D)",
+        "quickCode": "HD",
+        "cj_full": "竹月弓木 (HBND)"
+      },
+      {
+        "char": "麼",
+        "codes": [
+          "戈",
+          "戈"
+        ],
+        "keys": [
+          "I",
+          "I"
+        ],
+        "first_code": "戈",
+        "last_code": "戈",
+        "first_key": "I",
+        "last_key": "I",
+        "full": "戈戈 (II)",
+        "secret": "【麼】速成取碼：首碼【戈】(I) ＋ 尾碼【戈】(I)",
+        "quickCode": "II",
+        "cj_full": "戈金女戈 (ICVI)"
+      },
+      {
+        "char": "之",
+        "codes": [
+          "戈",
+          "人"
+        ],
+        "keys": [
+          "I",
+          "O"
+        ],
+        "first_code": "戈",
+        "last_code": "人",
+        "first_key": "I",
+        "last_key": "O",
+        "full": "戈人 (IO)",
+        "secret": "【之】速成取碼：首碼【戈】(I) ＋ 尾碼【人】(O)",
+        "quickCode": "IO",
+        "cj_full": "戈弓人 (INO)"
+      },
+      {
+        "char": "都",
+        "codes": [
+          "十",
+          "中"
+        ],
+        "keys": [
+          "J",
+          "L"
+        ],
+        "first_code": "十",
+        "last_code": "中",
+        "first_key": "J",
+        "last_key": "L",
+        "full": "十中 (JL)",
+        "secret": "【都】速成取碼：首碼【十】(J) ＋ 尾碼【中】(L)",
+        "quickCode": "JL",
+        "cj_full": "十日弓中 (JANL)"
+      },
+      {
+        "char": "好",
+        "codes": [
+          "女",
+          "木"
+        ],
+        "keys": [
+          "V",
+          "D"
+        ],
+        "first_code": "女",
+        "last_code": "木",
+        "first_key": "V",
+        "last_key": "D",
+        "full": "女木 (VD)",
+        "secret": "【好】速成取碼：首碼【女】(V) ＋ 尾碼【木】(D)",
+        "quickCode": "VD",
+        "cj_full": "女弓木 (VND)"
+      },
+      {
+        "char": "看",
+        "codes": [
+          "竹",
+          "山"
+        ],
+        "keys": [
+          "H",
+          "U"
+        ],
+        "first_code": "竹",
+        "last_code": "山",
+        "first_key": "H",
+        "last_key": "U",
+        "full": "竹山 (HU)",
+        "secret": "【看】速成取碼：首碼【竹】(H) ＋ 尾碼【山】(U)",
+        "quickCode": "HU",
+        "cj_full": "竹手月山 (HQBU)"
+      },
+      {
+        "char": "起",
+        "codes": [
+          "土",
+          "山"
+        ],
+        "keys": [
+          "G",
+          "U"
+        ],
+        "first_code": "土",
+        "last_code": "山",
+        "first_key": "G",
+        "last_key": "U",
+        "full": "土山 (GU)",
+        "secret": "【起】速成取碼：首碼【土】(G) ＋ 尾碼【山】(U)",
+        "quickCode": "GU",
+        "cj_full": "土人口山 (GORU)"
+      },
+      {
+        "char": "發",
+        "codes": [
+          "弓",
+          "水"
+        ],
+        "keys": [
+          "N",
+          "E"
+        ],
+        "first_code": "弓",
+        "last_code": "水",
+        "first_key": "N",
+        "last_key": "E",
+        "full": "弓水 (NE)",
+        "secret": "【發】速成取碼：首碼【弓】(N) ＋ 尾碼【水】(E)",
+        "quickCode": "NE",
+        "cj_full": "弓人弓竹水 (NONHE)"
+      },
+      {
+        "char": "當",
+        "codes": [
+          "火",
+          "田"
+        ],
+        "keys": [
+          "F",
+          "W"
+        ],
+        "first_code": "火",
+        "last_code": "田",
+        "first_key": "F",
+        "last_key": "W",
+        "full": "火田 (FW)",
+        "secret": "【當】速成取碼：首碼【火】(F) ＋ 尾碼【田】(W)",
+        "quickCode": "FW",
+        "cj_full": "火月口田 (FBRW)"
+      },
+      {
+        "char": "沒",
+        "codes": [
+          "水",
+          "水"
+        ],
+        "keys": [
+          "E",
+          "E"
+        ],
+        "first_code": "水",
+        "last_code": "水",
+        "first_key": "E",
+        "last_key": "E",
+        "full": "水水 (EE)",
+        "cj_full": "水弓水 (ENE)",
+        "secret": "【沒】速成取碼：首碼【水】(E) ＋ 尾碼【水】(E)",
+        "quickCode": "EE"
+      },
+      {
+        "char": "成",
+        "codes": [
+          "戈",
+          "尸"
+        ],
+        "keys": [
+          "I",
+          "S"
+        ],
+        "first_code": "戈",
+        "last_code": "尸",
+        "first_key": "I",
+        "last_key": "S",
+        "full": "戈尸 (IS)",
+        "secret": "【成】速成取碼：首碼【戈】(I) ＋ 尾碼【尸】(S)",
+        "quickCode": "IS",
+        "cj_full": "戈竹尸 (IHS)"
+      },
+      {
+        "char": "只",
+        "codes": [
+          "口",
+          "金"
+        ],
+        "keys": [
+          "R",
+          "C"
+        ],
+        "first_code": "口",
+        "last_code": "金",
+        "first_key": "R",
+        "last_key": "C",
+        "full": "口金 (RC)",
+        "secret": "【只】速成取碼：首碼【口】(R) ＋ 尾碼【金】(C)",
+        "quickCode": "RC",
+        "cj_full": "口金 (RC)"
+      },
+      {
+        "char": "如",
+        "codes": [
+          "女",
+          "口"
+        ],
+        "keys": [
+          "V",
+          "R"
+        ],
+        "first_code": "女",
+        "last_code": "口",
+        "first_key": "V",
+        "last_key": "R",
+        "full": "女口 (VR)",
+        "secret": "【如】速成取碼：首碼【女】(V) ＋ 尾碼【口】(R)",
+        "quickCode": "VR",
+        "cj_full": "女口 (VR)"
+      },
+      {
+        "char": "事",
+        "codes": [
+          "十",
+          "弓"
+        ],
+        "keys": [
+          "J",
+          "N"
+        ],
+        "first_code": "十",
+        "last_code": "弓",
+        "first_key": "J",
+        "last_key": "N",
+        "full": "十弓 (JN)",
+        "secret": "【事】速成取碼：首碼【十】(J) ＋ 尾碼【弓】(N)",
+        "quickCode": "JN",
+        "cj_full": "十中中弓 (JLLN)"
+      },
+      {
+        "char": "把",
+        "codes": [
+          "手",
+          "山"
+        ],
+        "keys": [
+          "Q",
+          "U"
+        ],
+        "first_code": "手",
+        "last_code": "山",
+        "first_key": "Q",
+        "last_key": "U",
+        "full": "手山 (QU)",
+        "secret": "【把】速成取碼：首碼【手】(Q) ＋ 尾碼【山】(U)",
+        "quickCode": "QU",
+        "cj_full": "手日山 (QAU)"
+      },
+      {
+        "char": "還",
+        "codes": [
+          "卜",
+          "女"
+        ],
+        "keys": [
+          "Y",
+          "V"
+        ],
+        "first_code": "卜",
+        "last_code": "女",
+        "first_key": "Y",
+        "last_key": "V",
+        "full": "卜女 (YV)",
+        "secret": "【還】速成取碼：首碼【卜】(Y) ＋ 尾碼【女】(V)",
+        "quickCode": "YV",
+        "cj_full": "卜田中女 (YWLV)"
+      },
+      {
+        "char": "用",
+        "codes": [
+          "月",
+          "手"
+        ],
+        "keys": [
+          "B",
+          "Q"
+        ],
+        "first_code": "月",
+        "last_code": "手",
+        "first_key": "B",
+        "last_key": "Q",
+        "full": "月手 (BQ)",
+        "secret": "【用】速成取碼：首碼【月】(B) ＋ 尾碼【手】(Q)",
+        "quickCode": "BQ",
+        "cj_full": "月手 (BQ)"
+      },
+      {
+        "char": "第",
+        "codes": [
+          "竹",
+          "竹"
+        ],
+        "keys": [
+          "H",
+          "H"
+        ],
+        "first_code": "竹",
+        "last_code": "竹",
+        "first_key": "H",
+        "last_key": "H",
+        "full": "竹竹 (HH)",
+        "secret": "【第】速成取碼：首碼【竹】(H) ＋ 尾碼【竹】(H)",
+        "quickCode": "HH",
+        "cj_full": "竹弓中竹 (HNLH)"
+      },
+      {
+        "char": "樣",
+        "codes": [
+          "木",
+          "水"
+        ],
+        "keys": [
+          "D",
+          "E"
+        ],
+        "first_code": "木",
+        "last_code": "水",
+        "first_key": "D",
+        "last_key": "E",
+        "full": "木水 (DE)",
+        "secret": "【樣】速成取碼：首碼【木】(D) ＋ 尾碼【水】(E)",
+        "quickCode": "DE",
+        "cj_full": "木廿土水 (DTGE)"
+      },
+      {
+        "char": "道",
+        "codes": [
+          "卜",
+          "山"
+        ],
+        "keys": [
+          "Y",
+          "U"
+        ],
+        "first_code": "卜",
+        "last_code": "山",
+        "first_key": "Y",
+        "last_key": "U",
+        "full": "卜山 (YU)",
+        "secret": "【道】速成取碼：首碼【卜】(Y) ＋ 尾碼【山】(U)",
+        "quickCode": "YU",
+        "cj_full": "卜廿竹山 (YTHU)"
+      },
+      {
+        "char": "想",
+        "codes": [
+          "木",
+          "心"
+        ],
+        "keys": [
+          "D",
+          "P"
+        ],
+        "first_code": "木",
+        "last_code": "心",
+        "first_key": "D",
+        "last_key": "P",
+        "full": "木心 (DP)",
+        "secret": "【想】速成取碼：首碼【木】(D) ＋ 尾碼【心】(P)",
+        "quickCode": "DP",
+        "cj_full": "木山心 (DUP)"
+      },
+      {
+        "char": "作",
+        "codes": [
+          "人",
+          "尸"
+        ],
+        "keys": [
+          "O",
+          "S"
+        ],
+        "first_code": "人",
+        "last_code": "尸",
+        "first_key": "O",
+        "last_key": "S",
+        "full": "人尸 (OS)",
+        "secret": "【作】速成取碼：首碼【人】(O) ＋ 尾碼【尸】(S)",
+        "quickCode": "OS",
+        "cj_full": "人竹尸 (OHS)"
+      },
+      {
+        "char": "種",
+        "codes": [
+          "竹",
+          "土"
+        ],
+        "keys": [
+          "H",
+          "G"
+        ],
+        "first_code": "竹",
+        "last_code": "土",
+        "first_key": "H",
+        "last_key": "G",
+        "full": "竹土 (HG)",
+        "secret": "【種】速成取碼：首碼【竹】(H) ＋ 尾碼【土】(G)",
+        "quickCode": "HG",
+        "cj_full": "竹木竹十土 (HDHJG)"
+      },
+      {
+        "char": "開",
+        "codes": [
+          "日",
+          "廿"
+        ],
+        "keys": [
+          "A",
+          "T"
+        ],
+        "first_code": "日",
+        "last_code": "廿",
+        "first_key": "A",
+        "last_key": "T",
+        "full": "日廿 (AT)",
+        "cj_full": "日弓一廿 (ANMT)",
+        "secret": "【開】速成取碼：首碼【日】(A) ＋ 尾碼【廿】(T)",
+        "quickCode": "AT"
+      },
+      {
+        "char": "美",
+        "codes": [
+          "廿",
+          "大"
+        ],
+        "keys": [
+          "T",
+          "K"
+        ],
+        "first_code": "廿",
+        "last_code": "大",
+        "first_key": "T",
+        "last_key": "K",
+        "full": "廿大 (TK)",
+        "secret": "【美】速成取碼：首碼【廿】(T) ＋ 尾碼【大】(K)",
+        "quickCode": "TK",
+        "cj_full": "廿土大 (TGK)"
+      },
+      {
+        "char": "總",
+        "codes": [
+          "女",
+          "心"
+        ],
+        "keys": [
+          "V",
+          "P"
+        ],
+        "first_code": "女",
+        "last_code": "心",
+        "first_key": "V",
+        "last_key": "P",
+        "full": "女心 (VP)",
+        "secret": "【總】速成取碼：首碼【女】(V) ＋ 尾碼【心】(P)",
+        "quickCode": "VP",
+        "cj_full": "女火竹田心 (VFHWP)"
+      },
+      {
+        "char": "從",
+        "codes": [
+          "竹",
+          "人"
+        ],
+        "keys": [
+          "H",
+          "O"
+        ],
+        "first_code": "竹",
+        "last_code": "人",
+        "first_key": "H",
+        "last_key": "O",
+        "full": "竹人 (HO)",
+        "secret": "【從】速成取碼：首碼【竹】(H) ＋ 尾碼【人】(O)",
+        "quickCode": "HO",
+        "cj_full": "竹人人人人 (HOOOO)"
+      },
+      {
+        "char": "無",
+        "codes": [
+          "人",
+          "火"
+        ],
+        "keys": [
+          "O",
+          "F"
+        ],
+        "first_code": "人",
+        "last_code": "火",
+        "first_key": "O",
+        "last_key": "F",
+        "full": "人火 (OF)",
+        "secret": "【無】速成取碼：首碼【人】(O) ＋ 尾碼【火】(F)",
+        "quickCode": "OF",
+        "cj_full": "人廿火 (OTF)"
+      },
+      {
+        "char": "情",
+        "codes": [
+          "心",
+          "月"
+        ],
+        "keys": [
+          "P",
+          "B"
+        ],
+        "first_code": "心",
+        "last_code": "月",
+        "first_key": "P",
+        "last_key": "B",
+        "full": "心月 (PB)",
+        "secret": "【情】速成取碼：首碼【心】(P) ＋ 尾碼【月】(B)",
+        "quickCode": "PB",
+        "cj_full": "心手一月 (PQMB)"
+      },
+      {
+        "char": "己",
+        "codes": [
+          "尸",
+          "山"
+        ],
+        "keys": [
+          "S",
+          "U"
+        ],
+        "first_code": "尸",
+        "last_code": "山",
+        "first_key": "S",
+        "last_key": "U",
+        "full": "尸山 (SU)",
+        "secret": "【己】速成取碼：首碼【尸】(S) ＋ 尾碼【山】(U)",
+        "quickCode": "SU",
+        "cj_full": "尸山 (SU)"
+      },
+      {
+        "char": "面",
+        "codes": [
+          "一",
+          "中"
+        ],
+        "keys": [
+          "M",
+          "L"
+        ],
+        "first_code": "一",
+        "last_code": "中",
+        "first_key": "M",
+        "last_key": "L",
+        "full": "一中 (ML)",
+        "secret": "【面】速成取碼：首碼【一】(M) ＋ 尾碼【中】(L)",
+        "quickCode": "ML",
+        "cj_full": "一田卜中 (MWYL)"
+      },
+      {
+        "char": "最",
+        "codes": [
+          "日",
+          "水"
+        ],
+        "keys": [
+          "A",
+          "E"
+        ],
+        "first_code": "日",
+        "last_code": "水",
+        "first_key": "A",
+        "last_key": "E",
+        "full": "日水 (AE)",
+        "secret": "【最】速成取碼：首碼【日】(A) ＋ 尾碼【水】(E)",
+        "quickCode": "AE",
+        "cj_full": "日尸十水 (ASJE)"
+      },
+      {
+        "char": "女",
+        "codes": [
+          "女"
+        ],
+        "keys": [
+          "V"
+        ],
+        "first_code": "女",
+        "last_code": "女",
+        "first_key": "V",
+        "last_key": "V",
+        "full": "女 (V)",
+        "secret": "【女】速成取碼：首碼【女】(V) ＋ 尾碼【女】(V)",
+        "quickCode": "V",
+        "cj_full": "女 (V)"
+      },
+      {
+        "char": "但",
+        "codes": [
+          "人",
+          "一"
+        ],
+        "keys": [
+          "O",
+          "M"
+        ],
+        "first_code": "人",
+        "last_code": "一",
+        "first_key": "O",
+        "last_key": "M",
+        "full": "人一 (OM)",
+        "secret": "【但】速成取碼：首碼【人】(O) ＋ 尾碼【一】(M)",
+        "quickCode": "OM",
+        "cj_full": "人日一 (OAM)"
+      },
+      {
+        "char": "現",
+        "codes": [
+          "一",
+          "山"
+        ],
+        "keys": [
+          "M",
+          "U"
+        ],
+        "first_code": "一",
+        "last_code": "山",
+        "first_key": "M",
+        "last_key": "U",
+        "full": "一山 (MU)",
+        "cj_full": "一土月山山 (MGBUU)",
+        "secret": "【現】速成取碼：首碼【一】(M) ＋ 尾碼【山】(U)",
+        "quickCode": "MU"
+      },
+      {
+        "char": "前",
+        "codes": [
+          "廿",
+          "弓"
+        ],
+        "keys": [
+          "T",
+          "N"
+        ],
+        "first_code": "廿",
+        "last_code": "弓",
+        "first_key": "T",
+        "last_key": "N",
+        "full": "廿弓 (TN)",
+        "secret": "【前】速成取碼：首碼【廿】(T) ＋ 尾碼【弓】(N)",
+        "quickCode": "TN",
+        "cj_full": "廿月中弓 (TBLN)"
+      },
+      {
+        "char": "些",
+        "codes": [
+          "卜",
+          "一"
+        ],
+        "keys": [
+          "Y",
+          "M"
+        ],
+        "first_code": "卜",
+        "last_code": "一",
+        "first_key": "Y",
+        "last_key": "M",
+        "full": "卜一 (YM)",
+        "secret": "【些】速成取碼：首碼【卜】(Y) ＋ 尾碼【一】(M)",
+        "quickCode": "YM",
+        "cj_full": "卜心一一 (YPMM)"
+      },
+      {
+        "char": "所",
+        "codes": [
+          "竹",
+          "中"
+        ],
+        "keys": [
+          "H",
+          "L"
+        ],
+        "first_code": "竹",
+        "last_code": "中",
+        "first_key": "H",
+        "last_key": "L",
+        "full": "竹中 (HL)",
+        "secret": "【所】速成取碼：首碼【竹】(H) ＋ 尾碼【中】(L)",
+        "quickCode": "HL",
+        "cj_full": "竹尸竹一中 (HSHML)"
+      },
+      {
+        "char": "同",
+        "codes": [
+          "月",
+          "口"
+        ],
+        "keys": [
+          "B",
+          "R"
+        ],
+        "first_code": "月",
+        "last_code": "口",
+        "first_key": "B",
+        "last_key": "R",
+        "full": "月口 (BR)",
+        "secret": "【同】速成取碼：首碼【月】(B) ＋ 尾碼【口】(R)",
+        "quickCode": "BR",
+        "cj_full": "月一口 (BMR)"
+      },
+      {
+        "char": "日",
+        "codes": [
+          "日"
+        ],
+        "keys": [
+          "A"
+        ],
+        "first_code": "日",
+        "last_code": "日",
+        "first_key": "A",
+        "last_key": "A",
+        "full": "日 (A)",
+        "secret": "【日】速成取碼：首碼【日】(A) ＋ 尾碼【日】(A)",
+        "quickCode": "A",
+        "cj_full": "日 (A)"
+      },
+      {
+        "char": "手",
+        "codes": [
+          "手"
+        ],
+        "keys": [
+          "Q"
+        ],
+        "first_code": "手",
+        "last_code": "手",
+        "first_key": "Q",
+        "last_key": "Q",
+        "full": "手 (Q)",
+        "secret": "【手】速成取碼：首碼【手】(Q) ＋ 尾碼【手】(Q)",
+        "quickCode": "Q",
+        "cj_full": "手 (Q)"
+      },
+      {
+        "char": "又",
+        "codes": [
+          "弓",
+          "大"
+        ],
+        "keys": [
+          "N",
+          "K"
+        ],
+        "first_code": "弓",
+        "last_code": "大",
+        "first_key": "N",
+        "last_key": "K",
+        "full": "弓大 (NK)",
+        "secret": "【又】速成取碼：首碼【弓】(N) ＋ 尾碼【大】(K)",
+        "quickCode": "NK",
+        "cj_full": "弓大 (NK)"
+      },
+      {
+        "char": "行",
+        "codes": [
+          "竹",
+          "弓"
+        ],
+        "keys": [
+          "H",
+          "N"
+        ],
+        "first_code": "竹",
+        "last_code": "弓",
+        "first_key": "H",
+        "last_key": "N",
+        "full": "竹弓 (HN)",
+        "cj_full": "竹人一一弓 (HOMMN)",
+        "secret": "【行】速成取碼：首碼【竹】(H) ＋ 尾碼【弓】(N)",
+        "quickCode": "HN"
+      },
+      {
+        "char": "意",
+        "codes": [
+          "卜",
+          "心"
+        ],
+        "keys": [
+          "Y",
+          "P"
+        ],
+        "first_code": "卜",
+        "last_code": "心",
+        "first_key": "Y",
+        "last_key": "P",
+        "full": "卜心 (YP)",
+        "secret": "【意】速成取碼：首碼【卜】(Y) ＋ 尾碼【心】(P)",
+        "quickCode": "YP",
+        "cj_full": "卜廿日心 (YTAP)"
+      },
+      {
+        "char": "動",
+        "codes": [
+          "竹",
+          "尸"
+        ],
+        "keys": [
+          "H",
+          "S"
+        ],
+        "first_code": "竹",
+        "last_code": "尸",
+        "first_key": "H",
+        "last_key": "S",
+        "full": "竹尸 (HS)",
+        "secret": "【動】速成取碼：首碼【竹】(H) ＋ 尾碼【尸】(S)",
+        "quickCode": "HS",
+        "cj_full": "竹土大尸 (HGKS)"
+      }
     ]
-},
-    "w11_hw3": {
+  },
+  "w11_hw3": {
     "key": "w11_hw3",
     "week": "w11",
     "weekName": "第11周",
@@ -29037,955 +28788,955 @@ const MODE2_WEEKLY_BANKS = {
     "title": "第11周功課3",
     "dateRange": "09/11/2026 8:00 AM - 15/11/2026 11:30 PM",
     "words": [
-        {
-            "char": "方",
-            "codes": [
-                "卜",
-                "尸"
-            ],
-            "keys": [
-                "Y",
-                "S"
-            ],
-            "first_code": "卜",
-            "last_code": "尸",
-            "first_key": "Y",
-            "last_key": "S",
-            "full": "卜尸 (YS)",
-            "secret": "【方】速成取碼：首碼【卜】(Y) ＋ 尾碼【尸】(S)",
-            "quickCode": "YS",
-            "cj_full": "卜竹尸 (YHS)"
-        },
-        {
-            "char": "期",
-            "codes": [
-                "廿",
-                "月"
-            ],
-            "keys": [
-                "T",
-                "B"
-            ],
-            "first_code": "廿",
-            "last_code": "月",
-            "first_key": "T",
-            "last_key": "B",
-            "full": "廿月 (TB)",
-            "secret": "【期】速成取碼：首碼【廿】(T) ＋ 尾碼【月】(B)",
-            "quickCode": "TB",
-            "cj_full": "廿金月 (TCB)"
-        },
-        {
-            "char": "它",
-            "codes": [
-                "十",
-                "心"
-            ],
-            "keys": [
-                "J",
-                "P"
-            ],
-            "first_code": "十",
-            "last_code": "心",
-            "first_key": "J",
-            "last_key": "P",
-            "full": "十心 (JP)",
-            "secret": "【它】速成取碼：首碼【十】(J) ＋ 尾碼【心】(P)",
-            "quickCode": "JP",
-            "cj_full": "十心 (JP)"
-        },
-        {
-            "char": "頭",
-            "codes": [
-                "一",
-                "金"
-            ],
-            "keys": [
-                "M",
-                "C"
-            ],
-            "first_code": "一",
-            "last_code": "金",
-            "first_key": "M",
-            "last_key": "C",
-            "full": "一金 (MC)",
-            "secret": "【頭】速成取碼：首碼【一】(M) ＋ 尾碼【金】(C)",
-            "quickCode": "MC",
-            "cj_full": "一廿一月金 (MTMBC)"
-        },
-        {
-            "char": "經",
-            "codes": [
-                "女",
-                "一"
-            ],
-            "keys": [
-                "V",
-                "M"
-            ],
-            "first_code": "女",
-            "last_code": "一",
-            "first_key": "V",
-            "last_key": "M",
-            "full": "女一 (VM)",
-            "secret": "【經】速成取碼：首碼【女】(V) ＋ 尾碼【一】(M)",
-            "quickCode": "VM",
-            "cj_full": "女火一女一 (VFMVM)"
-        },
-        {
-            "char": "長",
-            "codes": [
-                "尸",
-                "女"
-            ],
-            "keys": [
-                "S",
-                "V"
-            ],
-            "first_code": "尸",
-            "last_code": "女",
-            "first_key": "S",
-            "last_key": "V",
-            "full": "尸女 (SV)",
-            "secret": "【長】速成取碼：首碼【尸】(S) ＋ 尾碼【女】(V)",
-            "quickCode": "SV",
-            "cj_full": "尸一女 (SMV)"
-        },
-        {
-            "char": "兒",
-            "codes": [
-                "竹",
-                "山"
-            ],
-            "keys": [
-                "H",
-                "U"
-            ],
-            "first_code": "竹",
-            "last_code": "山",
-            "first_key": "H",
-            "last_key": "U",
-            "full": "竹山 (HU)",
-            "secret": "【兒】速成取碼：首碼【竹】(H) ＋ 尾碼【山】(U)",
-            "quickCode": "HU",
-            "cj_full": "竹難竹山 (HXHU)"
-        },
-        {
-            "char": "回",
-            "codes": [
-                "田",
-                "口"
-            ],
-            "keys": [
-                "W",
-                "R"
-            ],
-            "first_code": "田",
-            "last_code": "口",
-            "first_key": "W",
-            "last_key": "R",
-            "full": "田口 (WR)",
-            "secret": "【回】速成取碼：首碼【田】(W) ＋ 尾碼【口】(R)",
-            "quickCode": "WR",
-            "cj_full": "田口 (WR)"
-        },
-        {
-            "char": "位",
-            "codes": [
-                "人",
-                "廿"
-            ],
-            "keys": [
-                "O",
-                "T"
-            ],
-            "first_code": "人",
-            "last_code": "廿",
-            "first_key": "O",
-            "last_key": "T",
-            "full": "人廿 (OT)",
-            "secret": "【位】速成取碼：首碼【人】(O) ＋ 尾碼【廿】(T)",
-            "quickCode": "OT",
-            "cj_full": "人卜廿 (OYT)"
-        },
-        {
-            "char": "分",
-            "codes": [
-                "金",
-                "竹"
-            ],
-            "keys": [
-                "C",
-                "H"
-            ],
-            "first_code": "金",
-            "last_code": "竹",
-            "first_key": "C",
-            "last_key": "H",
-            "full": "金竹 (CH)",
-            "secret": "【分】速成取碼：首碼【金】(C) ＋ 尾碼【竹】(H)",
-            "quickCode": "CH",
-            "cj_full": "金尸竹 (CSH)"
-        },
-        {
-            "char": "愛",
-            "codes": [
-                "月",
-                "水"
-            ],
-            "keys": [
-                "B",
-                "E"
-            ],
-            "first_code": "月",
-            "last_code": "水",
-            "first_key": "B",
-            "last_key": "E",
-            "full": "月水 (BE)",
-            "secret": "【愛】速成取碼：首碼【月】(B) ＋ 尾碼【水】(E)",
-            "quickCode": "BE",
-            "cj_full": "月月心水 (BBPE)"
-        },
-        {
-            "char": "老",
-            "codes": [
-                "十",
-                "心"
-            ],
-            "keys": [
-                "J",
-                "P"
-            ],
-            "first_code": "十",
-            "last_code": "心",
-            "first_key": "J",
-            "last_key": "P",
-            "full": "十心 (JP)",
-            "secret": "【老】速成取碼：首碼【十】(J) ＋ 尾碼【心】(P)",
-            "quickCode": "JP",
-            "cj_full": "十大心 (JKP)"
-        },
-        {
-            "char": "因",
-            "codes": [
-                "田",
-                "大"
-            ],
-            "keys": [
-                "W",
-                "K"
-            ],
-            "first_code": "田",
-            "last_code": "大",
-            "first_key": "W",
-            "last_key": "K",
-            "full": "田大 (WK)",
-            "secret": "【因】速成取碼：首碼【田】(W) ＋ 尾碼【大】(K)",
-            "quickCode": "WK",
-            "cj_full": "田大 (WK)"
-        },
-        {
-            "char": "很",
-            "codes": [
-                "竹",
-                "女"
-            ],
-            "keys": [
-                "H",
-                "V"
-            ],
-            "first_code": "竹",
-            "last_code": "女",
-            "first_key": "H",
-            "last_key": "V",
-            "full": "竹女 (HV)",
-            "secret": "【很】速成取碼：首碼【竹】(H) ＋ 尾碼【女】(V)",
-            "quickCode": "HV",
-            "cj_full": "竹人日女 (HOAV)"
-        },
-        {
-            "char": "給",
-            "codes": [
-                "女",
-                "口"
-            ],
-            "keys": [
-                "V",
-                "R"
-            ],
-            "first_code": "女",
-            "last_code": "口",
-            "first_key": "V",
-            "last_key": "R",
-            "full": "女口 (VR)",
-            "secret": "【給】速成取碼：首碼【女】(V) ＋ 尾碼【口】(R)",
-            "quickCode": "VR",
-            "cj_full": "女火人一口 (VFOMR)"
-        },
-        {
-            "char": "名",
-            "codes": [
-                "弓",
-                "口"
-            ],
-            "keys": [
-                "N",
-                "R"
-            ],
-            "first_code": "弓",
-            "last_code": "口",
-            "first_key": "N",
-            "last_key": "R",
-            "full": "弓口 (NR)",
-            "secret": "【名】速成取碼：首碼【弓】(N) ＋ 尾碼【口】(R)",
-            "quickCode": "NR",
-            "cj_full": "弓戈口 (NIR)"
-        },
-        {
-            "char": "法",
-            "codes": [
-                "水",
-                "戈"
-            ],
-            "keys": [
-                "E",
-                "I"
-            ],
-            "first_code": "水",
-            "last_code": "戈",
-            "first_key": "E",
-            "last_key": "I",
-            "full": "水戈 (EI)",
-            "secret": "【法】速成取碼：首碼【水】(E) ＋ 尾碼【戈】(I)",
-            "quickCode": "EI",
-            "cj_full": "水土戈 (EGI)"
-        },
-        {
-            "char": "間",
-            "codes": [
-                "日",
-                "日"
-            ],
-            "keys": [
-                "A",
-                "A"
-            ],
-            "first_code": "日",
-            "last_code": "日",
-            "first_key": "A",
-            "last_key": "A",
-            "full": "日日 (AA)",
-            "secret": "【間】速成取碼：首碼【日】(A) ＋ 尾碼【日】(A)",
-            "quickCode": "AA",
-            "cj_full": "日弓日 (ANA)"
-        },
-        {
-            "char": "斯",
-            "codes": [
-                "廿",
-                "中"
-            ],
-            "keys": [
-                "T",
-                "L"
-            ],
-            "first_code": "廿",
-            "last_code": "中",
-            "first_key": "T",
-            "last_key": "L",
-            "full": "廿中 (TL)",
-            "secret": "【斯】速成取碼：首碼【廿】(T) ＋ 尾碼【中】(L)",
-            "quickCode": "TL",
-            "cj_full": "廿金竹一中 (TCHML)"
-        },
-        {
-            "char": "知",
-            "codes": [
-                "人",
-                "口"
-            ],
-            "keys": [
-                "O",
-                "R"
-            ],
-            "first_code": "人",
-            "last_code": "口",
-            "first_key": "O",
-            "last_key": "R",
-            "full": "人口 (OR)",
-            "secret": "【知】速成取碼：首碼【人】(O) ＋ 尾碼【口】(R)",
-            "quickCode": "OR",
-            "cj_full": "人大口 (OKR)"
-        },
-        {
-            "char": "世",
-            "codes": [
-                "心",
-                "廿"
-            ],
-            "keys": [
-                "P",
-                "T"
-            ],
-            "first_code": "心",
-            "last_code": "廿",
-            "first_key": "P",
-            "last_key": "T",
-            "full": "心廿 (PT)",
-            "secret": "【世】速成取碼：首碼【心】(P) ＋ 尾碼【廿】(T)",
-            "quickCode": "PT",
-            "cj_full": "心廿 (PT)"
-        },
-        {
-            "char": "什",
-            "codes": [
-                "人",
-                "十"
-            ],
-            "keys": [
-                "O",
-                "J"
-            ],
-            "first_code": "人",
-            "last_code": "十",
-            "first_key": "O",
-            "last_key": "J",
-            "full": "人十 (OJ)",
-            "secret": "【什】速成取碼：首碼【人】(O) ＋ 尾碼【十】(J)",
-            "quickCode": "OJ",
-            "cj_full": "人十 (OJ)"
-        },
-        {
-            "char": "兩",
-            "codes": [
-                "一",
-                "人"
-            ],
-            "keys": [
-                "M",
-                "O"
-            ],
-            "first_code": "一",
-            "last_code": "人",
-            "first_key": "M",
-            "last_key": "O",
-            "full": "一人 (MO)",
-            "secret": "【兩】速成取碼：首碼【一】(M) ＋ 尾碼【人】(O)",
-            "quickCode": "MO",
-            "cj_full": "一中月人 (MLBO)"
-        },
-        {
-            "char": "次",
-            "codes": [
-                "戈",
-                "人"
-            ],
-            "keys": [
-                "I",
-                "O"
-            ],
-            "first_code": "戈",
-            "last_code": "人",
-            "first_key": "I",
-            "last_key": "O",
-            "full": "戈人 (IO)",
-            "secret": "【次】速成取碼：首碼【戈】(I) ＋ 尾碼【人】(O)",
-            "quickCode": "IO",
-            "cj_full": "戈一弓人 (IMNO)"
-        },
-        {
-            "char": "使",
-            "codes": [
-                "人",
-                "大"
-            ],
-            "keys": [
-                "O",
-                "K"
-            ],
-            "first_code": "人",
-            "last_code": "大",
-            "first_key": "O",
-            "last_key": "K",
-            "full": "人大 (OK)",
-            "secret": "【使】速成取碼：首碼【人】(O) ＋ 尾碼【大】(K)",
-            "quickCode": "OK",
-            "cj_full": "人十中大 (OJLK)"
-        },
-        {
-            "char": "身",
-            "codes": [
-                "竹",
-                "竹"
-            ],
-            "keys": [
-                "H",
-                "H"
-            ],
-            "first_code": "竹",
-            "last_code": "竹",
-            "first_key": "H",
-            "last_key": "H",
-            "full": "竹竹 (HH)",
-            "secret": "【身】速成取碼：首碼【竹】(H) ＋ 尾碼【竹】(H)",
-            "quickCode": "HH",
-            "cj_full": "竹難竹 (HXH)"
-        },
-        {
-            "char": "者",
-            "codes": [
-                "十",
-                "日"
-            ],
-            "keys": [
-                "J",
-                "A"
-            ],
-            "first_code": "十",
-            "last_code": "日",
-            "first_key": "J",
-            "last_key": "A",
-            "full": "十日 (JA)",
-            "secret": "【者】速成取碼：首碼【十】(J) ＋ 尾碼【日】(A)",
-            "quickCode": "JA",
-            "cj_full": "十大日 (JKA)"
-        },
-        {
-            "char": "被",
-            "codes": [
-                "中",
-                "水"
-            ],
-            "keys": [
-                "L",
-                "E"
-            ],
-            "first_code": "中",
-            "last_code": "水",
-            "first_key": "L",
-            "last_key": "E",
-            "full": "中水 (LE)",
-            "secret": "【被】速成取碼：首碼【中】(L) ＋ 尾碼【水】(E)",
-            "quickCode": "LE",
-            "cj_full": "中木竹水 (LDHE)"
-        },
-        {
-            "char": "高",
-            "codes": [
-                "卜",
-                "口"
-            ],
-            "keys": [
-                "Y",
-                "R"
-            ],
-            "first_code": "卜",
-            "last_code": "口",
-            "first_key": "Y",
-            "last_key": "R",
-            "full": "卜口 (YR)",
-            "secret": "【高】速成取碼：首碼【卜】(Y) ＋ 尾碼【口】(R)",
-            "quickCode": "YR",
-            "cj_full": "卜口月口 (YRBR)"
-        },
-        {
-            "char": "已",
-            "codes": [
-                "尸",
-                "山"
-            ],
-            "keys": [
-                "S",
-                "U"
-            ],
-            "first_code": "尸",
-            "last_code": "山",
-            "first_key": "S",
-            "last_key": "U",
-            "full": "尸山 (SU)",
-            "secret": "【已】速成取碼：首碼【尸】(S) ＋ 尾碼【山】(U)",
-            "quickCode": "SU",
-            "cj_full": "尸山 (SU)"
-        },
-        {
-            "char": "親",
-            "codes": [
-                "卜",
-                "山"
-            ],
-            "keys": [
-                "Y",
-                "U"
-            ],
-            "first_code": "卜",
-            "last_code": "山",
-            "first_key": "Y",
-            "last_key": "U",
-            "full": "卜山 (YU)",
-            "secret": "【親】速成取碼：首碼【卜】(Y) ＋ 尾碼【山】(U)",
-            "quickCode": "YU",
-            "cj_full": "卜木月山山 (YDBUU)"
-        },
-        {
-            "char": "其",
-            "codes": [
-                "廿",
-                "金"
-            ],
-            "keys": [
-                "T",
-                "C"
-            ],
-            "first_code": "廿",
-            "last_code": "金",
-            "first_key": "T",
-            "last_key": "C",
-            "full": "廿金 (TC)",
-            "secret": "【其】速成取碼：首碼【廿】(T) ＋ 尾碼【金】(C)",
-            "quickCode": "TC",
-            "cj_full": "廿一一金 (TMMC)"
-        },
-        {
-            "char": "進",
-            "codes": [
-                "卜",
-                "土"
-            ],
-            "keys": [
-                "Y",
-                "G"
-            ],
-            "first_code": "卜",
-            "last_code": "土",
-            "first_key": "Y",
-            "last_key": "G",
-            "full": "卜土 (YG)",
-            "secret": "【進】速成取碼：首碼【卜】(Y) ＋ 尾碼【土】(G)",
-            "quickCode": "YG",
-            "cj_full": "卜人土 (YOG)"
-        },
-        {
-            "char": "此",
-            "codes": [
-                "卜",
-                "心"
-            ],
-            "keys": [
-                "Y",
-                "P"
-            ],
-            "first_code": "卜",
-            "last_code": "心",
-            "first_key": "Y",
-            "last_key": "P",
-            "full": "卜心 (YP)",
-            "secret": "【此】速成取碼：首碼【卜】(Y) ＋ 尾碼【心】(P)",
-            "quickCode": "YP",
-            "cj_full": "卜一心 (YMP)"
-        },
-        {
-            "char": "話",
-            "codes": [
-                "卜",
-                "口"
-            ],
-            "keys": [
-                "Y",
-                "R"
-            ],
-            "first_code": "卜",
-            "last_code": "口",
-            "first_key": "Y",
-            "last_key": "R",
-            "full": "卜口 (YR)",
-            "secret": "【話】速成取碼：首碼【卜】(Y) ＋ 尾碼【口】(R)",
-            "quickCode": "YR",
-            "cj_full": "卜口竹十口 (YRHJR)"
-        },
-        {
-            "char": "常",
-            "codes": [
-                "火",
-                "月"
-            ],
-            "keys": [
-                "F",
-                "B"
-            ],
-            "first_code": "火",
-            "last_code": "月",
-            "first_key": "F",
-            "last_key": "B",
-            "full": "火月 (FB)",
-            "secret": "【常】速成取碼：首碼【火】(F) ＋ 尾碼【月】(B)",
-            "quickCode": "FB",
-            "cj_full": "火月口中月 (FBRLB)"
-        },
-        {
-            "char": "與",
-            "codes": [
-                "竹",
-                "金"
-            ],
-            "keys": [
-                "H",
-                "C"
-            ],
-            "first_code": "竹",
-            "last_code": "金",
-            "first_key": "H",
-            "last_key": "C",
-            "full": "竹金 (HC)",
-            "secret": "【與】速成取碼：首碼【竹】(H) ＋ 尾碼【金】(C)",
-            "quickCode": "HC",
-            "cj_full": "竹難卜金 (HXYC)"
-        },
-        {
-            "char": "活",
-            "codes": [
-                "水",
-                "口"
-            ],
-            "keys": [
-                "E",
-                "R"
-            ],
-            "first_code": "水",
-            "last_code": "口",
-            "first_key": "E",
-            "last_key": "R",
-            "full": "水口 (ER)",
-            "secret": "【活】速成取碼：首碼【水】(E) ＋ 尾碼【口】(R)",
-            "quickCode": "ER",
-            "cj_full": "水竹十口 (EHJR)"
-        },
-        {
-            "char": "正",
-            "codes": [
-                "一",
-                "一"
-            ],
-            "keys": [
-                "M",
-                "M"
-            ],
-            "first_code": "一",
-            "last_code": "一",
-            "first_key": "M",
-            "last_key": "M",
-            "full": "一一 (MM)",
-            "secret": "【正】速成取碼：首碼【一】(M) ＋ 尾碼【一】(M)",
-            "quickCode": "MM",
-            "cj_full": "一卜中一 (MYLM)"
-        },
-        {
-  "char": "感",
-  "codes": [
-    "戈",
-    "心"
-  ],
-  "keys": [
-    "I",
-    "P"
-  ],
-  "first_code": "戈",
-  "last_code": "心",
-  "first_key": "I",
-  "last_key": "P",
-  "full": "戈心 (IP)",
-  "cj_full": "戈口心 (IRP)",
-  "secret": "【感】速成取碼：首碼【戈】(I) ＋ 尾碼【心】(P)",
-  "quickCode": "IP"
-},
-        {
-            "char": "的",
-            "codes": [
-                "竹",
-                "戈"
-            ],
-            "keys": [
-                "H",
-                "I"
-            ],
-            "first_code": "竹",
-            "last_code": "戈",
-            "first_key": "H",
-            "last_key": "I",
-            "full": "竹戈 (HI)",
-            "secret": "【的】速成取碼：首碼【竹】(H) ＋ 尾碼【戈】(I)",
-            "quickCode": "HI",
-            "cj_full": "竹日心戈 (HAPI)"
-        },
-        {
-            "char": "一",
-            "codes": [
-                "一"
-            ],
-            "keys": [
-                "M"
-            ],
-            "first_code": "一",
-            "last_code": "一",
-            "first_key": "M",
-            "last_key": "M",
-            "full": "一 (M)",
-            "secret": "【一】速成取碼：首碼【一】(M) ＋ 尾碼【一】(M)",
-            "quickCode": "M",
-            "cj_full": "一 (M)"
-        },
-        {
-            "char": "是",
-            "codes": [
-                "日",
-                "人"
-            ],
-            "keys": [
-                "A",
-                "O"
-            ],
-            "first_code": "日",
-            "last_code": "人",
-            "first_key": "A",
-            "last_key": "O",
-            "full": "日人 (AO)",
-            "secret": "【是】速成取碼：首碼【日】(A) ＋ 尾碼【人】(O)",
-            "quickCode": "AO",
-            "cj_full": "日一卜人 (AMYO)"
-        },
-        {
-            "char": "了",
-            "codes": [
-                "弓",
-                "弓"
-            ],
-            "keys": [
-                "N",
-                "N"
-            ],
-            "first_code": "弓",
-            "last_code": "弓",
-            "first_key": "N",
-            "last_key": "N",
-            "full": "弓弓 (NN)",
-            "secret": "【了】速成取碼：首碼【弓】(N) ＋ 尾碼【弓】(N)",
-            "quickCode": "NN",
-            "cj_full": "弓弓 (NN)"
-        },
-        {
-            "char": "我",
-            "codes": [
-                "竹",
-                "戈"
-            ],
-            "keys": [
-                "H",
-                "I"
-            ],
-            "first_code": "竹",
-            "last_code": "戈",
-            "first_key": "H",
-            "last_key": "I",
-            "full": "竹戈 (HI)",
-            "secret": "【我】速成取碼：首碼【竹】(H) ＋ 尾碼【戈】(I)",
-            "quickCode": "HI",
-            "cj_full": "竹手戈 (HQI)"
-        },
-        {
-            "char": "不",
-            "codes": [
-                "一",
-                "火"
-            ],
-            "keys": [
-                "M",
-                "F"
-            ],
-            "first_code": "一",
-            "last_code": "火",
-            "first_key": "M",
-            "last_key": "F",
-            "full": "一火 (MF)",
-            "secret": "【不】速成取碼：首碼【一】(M) ＋ 尾碼【火】(F)",
-            "quickCode": "MF",
-            "cj_full": "一火 (MF)"
-        },
-        {
-            "char": "人",
-            "codes": [
-                "人"
-            ],
-            "keys": [
-                "O"
-            ],
-            "first_code": "人",
-            "last_code": "人",
-            "first_key": "O",
-            "last_key": "O",
-            "full": "人 (O)",
-            "secret": "【人】速成取碼：首碼【人】(O) ＋ 尾碼【人】(O)",
-            "quickCode": "O",
-            "cj_full": "人 (O)"
-        },
-        {
-            "char": "在",
-            "codes": [
-                "大",
-                "土"
-            ],
-            "keys": [
-                "K",
-                "G"
-            ],
-            "first_code": "大",
-            "last_code": "土",
-            "first_key": "K",
-            "last_key": "G",
-            "full": "大土 (KG)",
-            "secret": "【在】速成取碼：首碼【大】(K) ＋ 尾碼【土】(G)",
-            "quickCode": "KG",
-            "cj_full": "大中土 (KLG)"
-        },
-        {
-            "char": "他",
-            "codes": [
-                "人",
-                "木"
-            ],
-            "keys": [
-                "O",
-                "D"
-            ],
-            "first_code": "人",
-            "last_code": "木",
-            "first_key": "O",
-            "last_key": "D",
-            "full": "人木 (OD)",
-            "secret": "【他】速成取碼：首碼【人】(O) ＋ 尾碼【木】(D)",
-            "quickCode": "OD",
-            "cj_full": "人心木 (OPD)"
-        },
-        {
-            "char": "有",
-            "codes": [
-                "大",
-                "月"
-            ],
-            "keys": [
-                "K",
-                "B"
-            ],
-            "first_code": "大",
-            "last_code": "月",
-            "first_key": "K",
-            "last_key": "B",
-            "full": "大月 (KB)",
-            "secret": "【有】速成取碼：首碼【大】(K) ＋ 尾碼【月】(B)",
-            "quickCode": "KB",
-            "cj_full": "大月 (KB)"
-        }
+      {
+        "char": "方",
+        "codes": [
+          "卜",
+          "尸"
+        ],
+        "keys": [
+          "Y",
+          "S"
+        ],
+        "first_code": "卜",
+        "last_code": "尸",
+        "first_key": "Y",
+        "last_key": "S",
+        "full": "卜尸 (YS)",
+        "secret": "【方】速成取碼：首碼【卜】(Y) ＋ 尾碼【尸】(S)",
+        "quickCode": "YS",
+        "cj_full": "卜竹尸 (YHS)"
+      },
+      {
+        "char": "期",
+        "codes": [
+          "廿",
+          "月"
+        ],
+        "keys": [
+          "T",
+          "B"
+        ],
+        "first_code": "廿",
+        "last_code": "月",
+        "first_key": "T",
+        "last_key": "B",
+        "full": "廿月 (TB)",
+        "secret": "【期】速成取碼：首碼【廿】(T) ＋ 尾碼【月】(B)",
+        "quickCode": "TB",
+        "cj_full": "廿金月 (TCB)"
+      },
+      {
+        "char": "它",
+        "codes": [
+          "十",
+          "心"
+        ],
+        "keys": [
+          "J",
+          "P"
+        ],
+        "first_code": "十",
+        "last_code": "心",
+        "first_key": "J",
+        "last_key": "P",
+        "full": "十心 (JP)",
+        "secret": "【它】速成取碼：首碼【十】(J) ＋ 尾碼【心】(P)",
+        "quickCode": "JP",
+        "cj_full": "十心 (JP)"
+      },
+      {
+        "char": "頭",
+        "codes": [
+          "一",
+          "金"
+        ],
+        "keys": [
+          "M",
+          "C"
+        ],
+        "first_code": "一",
+        "last_code": "金",
+        "first_key": "M",
+        "last_key": "C",
+        "full": "一金 (MC)",
+        "secret": "【頭】速成取碼：首碼【一】(M) ＋ 尾碼【金】(C)",
+        "quickCode": "MC",
+        "cj_full": "一廿一月金 (MTMBC)"
+      },
+      {
+        "char": "經",
+        "codes": [
+          "女",
+          "一"
+        ],
+        "keys": [
+          "V",
+          "M"
+        ],
+        "first_code": "女",
+        "last_code": "一",
+        "first_key": "V",
+        "last_key": "M",
+        "full": "女一 (VM)",
+        "secret": "【經】速成取碼：首碼【女】(V) ＋ 尾碼【一】(M)",
+        "quickCode": "VM",
+        "cj_full": "女火一女一 (VFMVM)"
+      },
+      {
+        "char": "長",
+        "codes": [
+          "尸",
+          "女"
+        ],
+        "keys": [
+          "S",
+          "V"
+        ],
+        "first_code": "尸",
+        "last_code": "女",
+        "first_key": "S",
+        "last_key": "V",
+        "full": "尸女 (SV)",
+        "secret": "【長】速成取碼：首碼【尸】(S) ＋ 尾碼【女】(V)",
+        "quickCode": "SV",
+        "cj_full": "尸一女 (SMV)"
+      },
+      {
+        "char": "兒",
+        "codes": [
+          "竹",
+          "山"
+        ],
+        "keys": [
+          "H",
+          "U"
+        ],
+        "first_code": "竹",
+        "last_code": "山",
+        "first_key": "H",
+        "last_key": "U",
+        "full": "竹山 (HU)",
+        "secret": "【兒】速成取碼：首碼【竹】(H) ＋ 尾碼【山】(U)",
+        "quickCode": "HU",
+        "cj_full": "竹難竹山 (HXHU)"
+      },
+      {
+        "char": "回",
+        "codes": [
+          "田",
+          "口"
+        ],
+        "keys": [
+          "W",
+          "R"
+        ],
+        "first_code": "田",
+        "last_code": "口",
+        "first_key": "W",
+        "last_key": "R",
+        "full": "田口 (WR)",
+        "secret": "【回】速成取碼：首碼【田】(W) ＋ 尾碼【口】(R)",
+        "quickCode": "WR",
+        "cj_full": "田口 (WR)"
+      },
+      {
+        "char": "位",
+        "codes": [
+          "人",
+          "廿"
+        ],
+        "keys": [
+          "O",
+          "T"
+        ],
+        "first_code": "人",
+        "last_code": "廿",
+        "first_key": "O",
+        "last_key": "T",
+        "full": "人廿 (OT)",
+        "secret": "【位】速成取碼：首碼【人】(O) ＋ 尾碼【廿】(T)",
+        "quickCode": "OT",
+        "cj_full": "人卜廿 (OYT)"
+      },
+      {
+        "char": "分",
+        "codes": [
+          "金",
+          "竹"
+        ],
+        "keys": [
+          "C",
+          "H"
+        ],
+        "first_code": "金",
+        "last_code": "竹",
+        "first_key": "C",
+        "last_key": "H",
+        "full": "金竹 (CH)",
+        "secret": "【分】速成取碼：首碼【金】(C) ＋ 尾碼【竹】(H)",
+        "quickCode": "CH",
+        "cj_full": "金尸竹 (CSH)"
+      },
+      {
+        "char": "愛",
+        "codes": [
+          "月",
+          "水"
+        ],
+        "keys": [
+          "B",
+          "E"
+        ],
+        "first_code": "月",
+        "last_code": "水",
+        "first_key": "B",
+        "last_key": "E",
+        "full": "月水 (BE)",
+        "secret": "【愛】速成取碼：首碼【月】(B) ＋ 尾碼【水】(E)",
+        "quickCode": "BE",
+        "cj_full": "月月心水 (BBPE)"
+      },
+      {
+        "char": "老",
+        "codes": [
+          "十",
+          "心"
+        ],
+        "keys": [
+          "J",
+          "P"
+        ],
+        "first_code": "十",
+        "last_code": "心",
+        "first_key": "J",
+        "last_key": "P",
+        "full": "十心 (JP)",
+        "secret": "【老】速成取碼：首碼【十】(J) ＋ 尾碼【心】(P)",
+        "quickCode": "JP",
+        "cj_full": "十大心 (JKP)"
+      },
+      {
+        "char": "因",
+        "codes": [
+          "田",
+          "大"
+        ],
+        "keys": [
+          "W",
+          "K"
+        ],
+        "first_code": "田",
+        "last_code": "大",
+        "first_key": "W",
+        "last_key": "K",
+        "full": "田大 (WK)",
+        "secret": "【因】速成取碼：首碼【田】(W) ＋ 尾碼【大】(K)",
+        "quickCode": "WK",
+        "cj_full": "田大 (WK)"
+      },
+      {
+        "char": "很",
+        "codes": [
+          "竹",
+          "女"
+        ],
+        "keys": [
+          "H",
+          "V"
+        ],
+        "first_code": "竹",
+        "last_code": "女",
+        "first_key": "H",
+        "last_key": "V",
+        "full": "竹女 (HV)",
+        "secret": "【很】速成取碼：首碼【竹】(H) ＋ 尾碼【女】(V)",
+        "quickCode": "HV",
+        "cj_full": "竹人日女 (HOAV)"
+      },
+      {
+        "char": "給",
+        "codes": [
+          "女",
+          "口"
+        ],
+        "keys": [
+          "V",
+          "R"
+        ],
+        "first_code": "女",
+        "last_code": "口",
+        "first_key": "V",
+        "last_key": "R",
+        "full": "女口 (VR)",
+        "secret": "【給】速成取碼：首碼【女】(V) ＋ 尾碼【口】(R)",
+        "quickCode": "VR",
+        "cj_full": "女火人一口 (VFOMR)"
+      },
+      {
+        "char": "名",
+        "codes": [
+          "弓",
+          "口"
+        ],
+        "keys": [
+          "N",
+          "R"
+        ],
+        "first_code": "弓",
+        "last_code": "口",
+        "first_key": "N",
+        "last_key": "R",
+        "full": "弓口 (NR)",
+        "secret": "【名】速成取碼：首碼【弓】(N) ＋ 尾碼【口】(R)",
+        "quickCode": "NR",
+        "cj_full": "弓戈口 (NIR)"
+      },
+      {
+        "char": "法",
+        "codes": [
+          "水",
+          "戈"
+        ],
+        "keys": [
+          "E",
+          "I"
+        ],
+        "first_code": "水",
+        "last_code": "戈",
+        "first_key": "E",
+        "last_key": "I",
+        "full": "水戈 (EI)",
+        "secret": "【法】速成取碼：首碼【水】(E) ＋ 尾碼【戈】(I)",
+        "quickCode": "EI",
+        "cj_full": "水土戈 (EGI)"
+      },
+      {
+        "char": "間",
+        "codes": [
+          "日",
+          "日"
+        ],
+        "keys": [
+          "A",
+          "A"
+        ],
+        "first_code": "日",
+        "last_code": "日",
+        "first_key": "A",
+        "last_key": "A",
+        "full": "日日 (AA)",
+        "secret": "【間】速成取碼：首碼【日】(A) ＋ 尾碼【日】(A)",
+        "quickCode": "AA",
+        "cj_full": "日弓日 (ANA)"
+      },
+      {
+        "char": "斯",
+        "codes": [
+          "廿",
+          "中"
+        ],
+        "keys": [
+          "T",
+          "L"
+        ],
+        "first_code": "廿",
+        "last_code": "中",
+        "first_key": "T",
+        "last_key": "L",
+        "full": "廿中 (TL)",
+        "secret": "【斯】速成取碼：首碼【廿】(T) ＋ 尾碼【中】(L)",
+        "quickCode": "TL",
+        "cj_full": "廿金竹一中 (TCHML)"
+      },
+      {
+        "char": "知",
+        "codes": [
+          "人",
+          "口"
+        ],
+        "keys": [
+          "O",
+          "R"
+        ],
+        "first_code": "人",
+        "last_code": "口",
+        "first_key": "O",
+        "last_key": "R",
+        "full": "人口 (OR)",
+        "secret": "【知】速成取碼：首碼【人】(O) ＋ 尾碼【口】(R)",
+        "quickCode": "OR",
+        "cj_full": "人大口 (OKR)"
+      },
+      {
+        "char": "世",
+        "codes": [
+          "心",
+          "廿"
+        ],
+        "keys": [
+          "P",
+          "T"
+        ],
+        "first_code": "心",
+        "last_code": "廿",
+        "first_key": "P",
+        "last_key": "T",
+        "full": "心廿 (PT)",
+        "secret": "【世】速成取碼：首碼【心】(P) ＋ 尾碼【廿】(T)",
+        "quickCode": "PT",
+        "cj_full": "心廿 (PT)"
+      },
+      {
+        "char": "什",
+        "codes": [
+          "人",
+          "十"
+        ],
+        "keys": [
+          "O",
+          "J"
+        ],
+        "first_code": "人",
+        "last_code": "十",
+        "first_key": "O",
+        "last_key": "J",
+        "full": "人十 (OJ)",
+        "secret": "【什】速成取碼：首碼【人】(O) ＋ 尾碼【十】(J)",
+        "quickCode": "OJ",
+        "cj_full": "人十 (OJ)"
+      },
+      {
+        "char": "兩",
+        "codes": [
+          "一",
+          "人"
+        ],
+        "keys": [
+          "M",
+          "O"
+        ],
+        "first_code": "一",
+        "last_code": "人",
+        "first_key": "M",
+        "last_key": "O",
+        "full": "一人 (MO)",
+        "secret": "【兩】速成取碼：首碼【一】(M) ＋ 尾碼【人】(O)",
+        "quickCode": "MO",
+        "cj_full": "一中月人 (MLBO)"
+      },
+      {
+        "char": "次",
+        "codes": [
+          "戈",
+          "人"
+        ],
+        "keys": [
+          "I",
+          "O"
+        ],
+        "first_code": "戈",
+        "last_code": "人",
+        "first_key": "I",
+        "last_key": "O",
+        "full": "戈人 (IO)",
+        "secret": "【次】速成取碼：首碼【戈】(I) ＋ 尾碼【人】(O)",
+        "quickCode": "IO",
+        "cj_full": "戈一弓人 (IMNO)"
+      },
+      {
+        "char": "使",
+        "codes": [
+          "人",
+          "大"
+        ],
+        "keys": [
+          "O",
+          "K"
+        ],
+        "first_code": "人",
+        "last_code": "大",
+        "first_key": "O",
+        "last_key": "K",
+        "full": "人大 (OK)",
+        "secret": "【使】速成取碼：首碼【人】(O) ＋ 尾碼【大】(K)",
+        "quickCode": "OK",
+        "cj_full": "人十中大 (OJLK)"
+      },
+      {
+        "char": "身",
+        "codes": [
+          "竹",
+          "竹"
+        ],
+        "keys": [
+          "H",
+          "H"
+        ],
+        "first_code": "竹",
+        "last_code": "竹",
+        "first_key": "H",
+        "last_key": "H",
+        "full": "竹竹 (HH)",
+        "secret": "【身】速成取碼：首碼【竹】(H) ＋ 尾碼【竹】(H)",
+        "quickCode": "HH",
+        "cj_full": "竹難竹 (HXH)"
+      },
+      {
+        "char": "者",
+        "codes": [
+          "十",
+          "日"
+        ],
+        "keys": [
+          "J",
+          "A"
+        ],
+        "first_code": "十",
+        "last_code": "日",
+        "first_key": "J",
+        "last_key": "A",
+        "full": "十日 (JA)",
+        "secret": "【者】速成取碼：首碼【十】(J) ＋ 尾碼【日】(A)",
+        "quickCode": "JA",
+        "cj_full": "十大日 (JKA)"
+      },
+      {
+        "char": "被",
+        "codes": [
+          "中",
+          "水"
+        ],
+        "keys": [
+          "L",
+          "E"
+        ],
+        "first_code": "中",
+        "last_code": "水",
+        "first_key": "L",
+        "last_key": "E",
+        "full": "中水 (LE)",
+        "secret": "【被】速成取碼：首碼【中】(L) ＋ 尾碼【水】(E)",
+        "quickCode": "LE",
+        "cj_full": "中木竹水 (LDHE)"
+      },
+      {
+        "char": "高",
+        "codes": [
+          "卜",
+          "口"
+        ],
+        "keys": [
+          "Y",
+          "R"
+        ],
+        "first_code": "卜",
+        "last_code": "口",
+        "first_key": "Y",
+        "last_key": "R",
+        "full": "卜口 (YR)",
+        "secret": "【高】速成取碼：首碼【卜】(Y) ＋ 尾碼【口】(R)",
+        "quickCode": "YR",
+        "cj_full": "卜口月口 (YRBR)"
+      },
+      {
+        "char": "已",
+        "codes": [
+          "尸",
+          "山"
+        ],
+        "keys": [
+          "S",
+          "U"
+        ],
+        "first_code": "尸",
+        "last_code": "山",
+        "first_key": "S",
+        "last_key": "U",
+        "full": "尸山 (SU)",
+        "secret": "【已】速成取碼：首碼【尸】(S) ＋ 尾碼【山】(U)",
+        "quickCode": "SU",
+        "cj_full": "尸山 (SU)"
+      },
+      {
+        "char": "親",
+        "codes": [
+          "卜",
+          "山"
+        ],
+        "keys": [
+          "Y",
+          "U"
+        ],
+        "first_code": "卜",
+        "last_code": "山",
+        "first_key": "Y",
+        "last_key": "U",
+        "full": "卜山 (YU)",
+        "secret": "【親】速成取碼：首碼【卜】(Y) ＋ 尾碼【山】(U)",
+        "quickCode": "YU",
+        "cj_full": "卜木月山山 (YDBUU)"
+      },
+      {
+        "char": "其",
+        "codes": [
+          "廿",
+          "金"
+        ],
+        "keys": [
+          "T",
+          "C"
+        ],
+        "first_code": "廿",
+        "last_code": "金",
+        "first_key": "T",
+        "last_key": "C",
+        "full": "廿金 (TC)",
+        "secret": "【其】速成取碼：首碼【廿】(T) ＋ 尾碼【金】(C)",
+        "quickCode": "TC",
+        "cj_full": "廿一一金 (TMMC)"
+      },
+      {
+        "char": "進",
+        "codes": [
+          "卜",
+          "土"
+        ],
+        "keys": [
+          "Y",
+          "G"
+        ],
+        "first_code": "卜",
+        "last_code": "土",
+        "first_key": "Y",
+        "last_key": "G",
+        "full": "卜土 (YG)",
+        "secret": "【進】速成取碼：首碼【卜】(Y) ＋ 尾碼【土】(G)",
+        "quickCode": "YG",
+        "cj_full": "卜人土 (YOG)"
+      },
+      {
+        "char": "此",
+        "codes": [
+          "卜",
+          "心"
+        ],
+        "keys": [
+          "Y",
+          "P"
+        ],
+        "first_code": "卜",
+        "last_code": "心",
+        "first_key": "Y",
+        "last_key": "P",
+        "full": "卜心 (YP)",
+        "secret": "【此】速成取碼：首碼【卜】(Y) ＋ 尾碼【心】(P)",
+        "quickCode": "YP",
+        "cj_full": "卜一心 (YMP)"
+      },
+      {
+        "char": "話",
+        "codes": [
+          "卜",
+          "口"
+        ],
+        "keys": [
+          "Y",
+          "R"
+        ],
+        "first_code": "卜",
+        "last_code": "口",
+        "first_key": "Y",
+        "last_key": "R",
+        "full": "卜口 (YR)",
+        "secret": "【話】速成取碼：首碼【卜】(Y) ＋ 尾碼【口】(R)",
+        "quickCode": "YR",
+        "cj_full": "卜口竹十口 (YRHJR)"
+      },
+      {
+        "char": "常",
+        "codes": [
+          "火",
+          "月"
+        ],
+        "keys": [
+          "F",
+          "B"
+        ],
+        "first_code": "火",
+        "last_code": "月",
+        "first_key": "F",
+        "last_key": "B",
+        "full": "火月 (FB)",
+        "secret": "【常】速成取碼：首碼【火】(F) ＋ 尾碼【月】(B)",
+        "quickCode": "FB",
+        "cj_full": "火月口中月 (FBRLB)"
+      },
+      {
+        "char": "與",
+        "codes": [
+          "竹",
+          "金"
+        ],
+        "keys": [
+          "H",
+          "C"
+        ],
+        "first_code": "竹",
+        "last_code": "金",
+        "first_key": "H",
+        "last_key": "C",
+        "full": "竹金 (HC)",
+        "secret": "【與】速成取碼：首碼【竹】(H) ＋ 尾碼【金】(C)",
+        "quickCode": "HC",
+        "cj_full": "竹難卜金 (HXYC)"
+      },
+      {
+        "char": "活",
+        "codes": [
+          "水",
+          "口"
+        ],
+        "keys": [
+          "E",
+          "R"
+        ],
+        "first_code": "水",
+        "last_code": "口",
+        "first_key": "E",
+        "last_key": "R",
+        "full": "水口 (ER)",
+        "secret": "【活】速成取碼：首碼【水】(E) ＋ 尾碼【口】(R)",
+        "quickCode": "ER",
+        "cj_full": "水竹十口 (EHJR)"
+      },
+      {
+        "char": "正",
+        "codes": [
+          "一",
+          "一"
+        ],
+        "keys": [
+          "M",
+          "M"
+        ],
+        "first_code": "一",
+        "last_code": "一",
+        "first_key": "M",
+        "last_key": "M",
+        "full": "一一 (MM)",
+        "secret": "【正】速成取碼：首碼【一】(M) ＋ 尾碼【一】(M)",
+        "quickCode": "MM",
+        "cj_full": "一卜中一 (MYLM)"
+      },
+      {
+        "char": "感",
+        "codes": [
+          "戈",
+          "心"
+        ],
+        "keys": [
+          "I",
+          "P"
+        ],
+        "first_code": "戈",
+        "last_code": "心",
+        "first_key": "I",
+        "last_key": "P",
+        "full": "戈心 (IP)",
+        "cj_full": "戈口心 (IRP)",
+        "secret": "【感】速成取碼：首碼【戈】(I) ＋ 尾碼【心】(P)",
+        "quickCode": "IP"
+      },
+      {
+        "char": "的",
+        "codes": [
+          "竹",
+          "戈"
+        ],
+        "keys": [
+          "H",
+          "I"
+        ],
+        "first_code": "竹",
+        "last_code": "戈",
+        "first_key": "H",
+        "last_key": "I",
+        "full": "竹戈 (HI)",
+        "secret": "【的】速成取碼：首碼【竹】(H) ＋ 尾碼【戈】(I)",
+        "quickCode": "HI",
+        "cj_full": "竹日心戈 (HAPI)"
+      },
+      {
+        "char": "一",
+        "codes": [
+          "一"
+        ],
+        "keys": [
+          "M"
+        ],
+        "first_code": "一",
+        "last_code": "一",
+        "first_key": "M",
+        "last_key": "M",
+        "full": "一 (M)",
+        "secret": "【一】速成取碼：首碼【一】(M) ＋ 尾碼【一】(M)",
+        "quickCode": "M",
+        "cj_full": "一 (M)"
+      },
+      {
+        "char": "是",
+        "codes": [
+          "日",
+          "人"
+        ],
+        "keys": [
+          "A",
+          "O"
+        ],
+        "first_code": "日",
+        "last_code": "人",
+        "first_key": "A",
+        "last_key": "O",
+        "full": "日人 (AO)",
+        "secret": "【是】速成取碼：首碼【日】(A) ＋ 尾碼【人】(O)",
+        "quickCode": "AO",
+        "cj_full": "日一卜人 (AMYO)"
+      },
+      {
+        "char": "了",
+        "codes": [
+          "弓",
+          "弓"
+        ],
+        "keys": [
+          "N",
+          "N"
+        ],
+        "first_code": "弓",
+        "last_code": "弓",
+        "first_key": "N",
+        "last_key": "N",
+        "full": "弓弓 (NN)",
+        "secret": "【了】速成取碼：首碼【弓】(N) ＋ 尾碼【弓】(N)",
+        "quickCode": "NN",
+        "cj_full": "弓弓 (NN)"
+      },
+      {
+        "char": "我",
+        "codes": [
+          "竹",
+          "戈"
+        ],
+        "keys": [
+          "H",
+          "I"
+        ],
+        "first_code": "竹",
+        "last_code": "戈",
+        "first_key": "H",
+        "last_key": "I",
+        "full": "竹戈 (HI)",
+        "secret": "【我】速成取碼：首碼【竹】(H) ＋ 尾碼【戈】(I)",
+        "quickCode": "HI",
+        "cj_full": "竹手戈 (HQI)"
+      },
+      {
+        "char": "不",
+        "codes": [
+          "一",
+          "火"
+        ],
+        "keys": [
+          "M",
+          "F"
+        ],
+        "first_code": "一",
+        "last_code": "火",
+        "first_key": "M",
+        "last_key": "F",
+        "full": "一火 (MF)",
+        "secret": "【不】速成取碼：首碼【一】(M) ＋ 尾碼【火】(F)",
+        "quickCode": "MF",
+        "cj_full": "一火 (MF)"
+      },
+      {
+        "char": "人",
+        "codes": [
+          "人"
+        ],
+        "keys": [
+          "O"
+        ],
+        "first_code": "人",
+        "last_code": "人",
+        "first_key": "O",
+        "last_key": "O",
+        "full": "人 (O)",
+        "secret": "【人】速成取碼：首碼【人】(O) ＋ 尾碼【人】(O)",
+        "quickCode": "O",
+        "cj_full": "人 (O)"
+      },
+      {
+        "char": "在",
+        "codes": [
+          "大",
+          "土"
+        ],
+        "keys": [
+          "K",
+          "G"
+        ],
+        "first_code": "大",
+        "last_code": "土",
+        "first_key": "K",
+        "last_key": "G",
+        "full": "大土 (KG)",
+        "secret": "【在】速成取碼：首碼【大】(K) ＋ 尾碼【土】(G)",
+        "quickCode": "KG",
+        "cj_full": "大中土 (KLG)"
+      },
+      {
+        "char": "他",
+        "codes": [
+          "人",
+          "木"
+        ],
+        "keys": [
+          "O",
+          "D"
+        ],
+        "first_code": "人",
+        "last_code": "木",
+        "first_key": "O",
+        "last_key": "D",
+        "full": "人木 (OD)",
+        "secret": "【他】速成取碼：首碼【人】(O) ＋ 尾碼【木】(D)",
+        "quickCode": "OD",
+        "cj_full": "人心木 (OPD)"
+      },
+      {
+        "char": "有",
+        "codes": [
+          "大",
+          "月"
+        ],
+        "keys": [
+          "K",
+          "B"
+        ],
+        "first_code": "大",
+        "last_code": "月",
+        "first_key": "K",
+        "last_key": "B",
+        "full": "大月 (KB)",
+        "secret": "【有】速成取碼：首碼【大】(K) ＋ 尾碼【月】(B)",
+        "quickCode": "KB",
+        "cj_full": "大月 (KB)"
+      }
     ]
-},
-    "w11_hw4": {
+  },
+  "w11_hw4": {
     "key": "w11_hw4",
     "week": "w11",
     "weekName": "第11周",
@@ -29993,953 +29744,953 @@ const MODE2_WEEKLY_BANKS = {
     "title": "第11周功課4",
     "dateRange": "09/11/2026 8:00 AM - 15/11/2026 11:30 PM",
     "words": [
-        {
-            "char": "這",
-            "codes": [
-                "卜",
-                "口"
-            ],
-            "keys": [
-                "Y",
-                "R"
-            ],
-            "first_code": "卜",
-            "last_code": "口",
-            "first_key": "Y",
-            "last_key": "R",
-            "full": "卜口 (YR)",
-            "secret": "【這】速成取碼：首碼【卜】(Y) ＋ 尾碼【口】(R)",
-            "quickCode": "YR",
-            "cj_full": "卜卜一口 (YYMR)"
-        },
-        {
-            "char": "個",
-            "codes": [
-                "人",
-                "口"
-            ],
-            "keys": [
-                "O",
-                "R"
-            ],
-            "first_code": "人",
-            "last_code": "口",
-            "first_key": "O",
-            "last_key": "R",
-            "full": "人口 (OR)",
-            "secret": "【個】速成取碼：首碼【人】(O) ＋ 尾碼【口】(R)",
-            "quickCode": "OR",
-            "cj_full": "人田十口 (OWJR)"
-        },
-        {
-            "char": "上",
-            "codes": [
-                "卜",
-                "一"
-            ],
-            "keys": [
-                "Y",
-                "M"
-            ],
-            "first_code": "卜",
-            "last_code": "一",
-            "first_key": "Y",
-            "last_key": "M",
-            "full": "卜一 (YM)",
-            "secret": "【上】速成取碼：首碼【卜】(Y) ＋ 尾碼【一】(M)",
-            "quickCode": "YM",
-            "cj_full": "卜一 (YM)"
-        },
-        {
-            "char": "們",
-            "codes": [
-                "人",
-                "弓"
-            ],
-            "keys": [
-                "O",
-                "N"
-            ],
-            "first_code": "人",
-            "last_code": "弓",
-            "first_key": "O",
-            "last_key": "N",
-            "full": "人弓 (ON)",
-            "secret": "【們】速成取碼：首碼【人】(O) ＋ 尾碼【弓】(N)",
-            "quickCode": "ON",
-            "cj_full": "人日弓 (OAN)"
-        },
-        {
-            "char": "來",
-            "codes": [
-                "木",
-                "人"
-            ],
-            "keys": [
-                "D",
-                "O"
-            ],
-            "first_code": "木",
-            "last_code": "人",
-            "first_key": "D",
-            "last_key": "O",
-            "full": "木人 (DO)",
-            "secret": "【來】速成取碼：首碼【木】(D) ＋ 尾碼【人】(O)",
-            "quickCode": "DO",
-            "cj_full": "木人人 (DOO)"
-        },
-        {
-            "char": "到",
-            "codes": [
-                "一",
-                "弓"
-            ],
-            "keys": [
-                "M",
-                "N"
-            ],
-            "first_code": "一",
-            "last_code": "弓",
-            "first_key": "M",
-            "last_key": "N",
-            "full": "一弓 (MN)",
-            "secret": "【到】速成取碼：首碼【一】(M) ＋ 尾碼【弓】(N)",
-            "quickCode": "MN",
-            "cj_full": "一土中弓 (MGLN)"
-        },
-        {
-            "char": "時",
-            "codes": [
-                "日",
-                "戈"
-            ],
-            "keys": [
-                "A",
-                "I"
-            ],
-            "first_code": "日",
-            "last_code": "戈",
-            "first_key": "A",
-            "last_key": "I",
-            "full": "日戈 (AI)",
-            "secret": "【時】速成取碼：首碼【日】(A) ＋ 尾碼【戈】(I)",
-            "quickCode": "AI",
-            "cj_full": "日土木戈 (AGDI)"
-        },
-        {
-            "char": "大",
-            "codes": [
-                "大"
-            ],
-            "keys": [
-                "K"
-            ],
-            "first_code": "大",
-            "last_code": "大",
-            "first_key": "K",
-            "last_key": "K",
-            "full": "大 (K)",
-            "secret": "【大】速成取碼：首碼【大】(K) ＋ 尾碼【大】(K)",
-            "quickCode": "K",
-            "cj_full": "大 (K)"
-        },
-        {
-            "char": "地",
-            "codes": [
-                "土",
-                "木"
-            ],
-            "keys": [
-                "G",
-                "D"
-            ],
-            "first_code": "土",
-            "last_code": "木",
-            "first_key": "G",
-            "last_key": "D",
-            "full": "土木 (GD)",
-            "secret": "【地】速成取碼：首碼【土】(G) ＋ 尾碼【木】(D)",
-            "quickCode": "GD",
-            "cj_full": "土心木 (GPD)"
-        },
-        {
-            "char": "為",
-            "codes": [
-                "戈",
-                "火"
-            ],
-            "keys": [
-                "I",
-                "F"
-            ],
-            "first_code": "戈",
-            "last_code": "火",
-            "first_key": "I",
-            "last_key": "F",
-            "full": "戈火 (IF)",
-            "secret": "【為】速成取碼：首碼【戈】(I) ＋ 尾碼【火】(F)",
-            "quickCode": "IF",
-            "cj_full": "戈大弓火 (IKNF)"
-        },
-        {
-            "char": "子",
-            "codes": [
-                "弓",
-                "木"
-            ],
-            "keys": [
-                "N",
-                "D"
-            ],
-            "first_code": "弓",
-            "last_code": "木",
-            "first_key": "N",
-            "last_key": "D",
-            "full": "弓木 (ND)",
-            "secret": "【子】速成取碼：首碼【弓】(N) ＋ 尾碼【木】(D)",
-            "quickCode": "ND",
-            "cj_full": "弓木 (ND)"
-        },
-        {
-            "char": "中",
-            "codes": [
-                "中"
-            ],
-            "keys": [
-                "L"
-            ],
-            "first_code": "中",
-            "last_code": "中",
-            "first_key": "L",
-            "last_key": "L",
-            "full": "中 (L)",
-            "secret": "【中】速成取碼：首碼【中】(L) ＋ 尾碼【中】(L)",
-            "quickCode": "L",
-            "cj_full": "中 (L)"
-        },
-        {
-            "char": "你",
-            "codes": [
-                "人",
-                "火"
-            ],
-            "keys": [
-                "O",
-                "F"
-            ],
-            "first_code": "人",
-            "last_code": "火",
-            "first_key": "O",
-            "last_key": "F",
-            "full": "人火 (OF)",
-            "secret": "【你】速成取碼：首碼【人】(O) ＋ 尾碼【火】(F)",
-            "quickCode": "OF",
-            "cj_full": "人弓火 (ONF)"
-        },
-        {
-            "char": "說",
-            "codes": [
-                "卜",
-                "山"
-            ],
-            "keys": [
-                "Y",
-                "U"
-            ],
-            "first_code": "卜",
-            "last_code": "山",
-            "first_key": "Y",
-            "last_key": "U",
-            "full": "卜山 (YU)",
-            "secret": "【說】速成取碼：首碼【卜】(Y) ＋ 尾碼【山】(U)",
-            "quickCode": "YU",
-            "cj_full": "卜口金口山 (YRCRU)"
-        },
-        {
-            "char": "生",
-            "codes": [
-                "竹",
-                "一"
-            ],
-            "keys": [
-                "H",
-                "M"
-            ],
-            "first_code": "竹",
-            "last_code": "一",
-            "first_key": "H",
-            "last_key": "M",
-            "full": "竹一 (HM)",
-            "secret": "【生】速成取碼：首碼【竹】(H) ＋ 尾碼【一】(M)",
-            "quickCode": "HM",
-            "cj_full": "竹手一 (HQM)"
-        },
-        {
-            "char": "國",
-            "codes": [
-                "田",
-                "一"
-            ],
-            "keys": [
-                "W",
-                "M"
-            ],
-            "first_code": "田",
-            "last_code": "一",
-            "first_key": "W",
-            "last_key": "M",
-            "full": "田一 (WM)",
-            "secret": "【國】速成取碼：首碼【田】(W) ＋ 尾碼【一】(M)",
-            "quickCode": "WM",
-            "cj_full": "田戈口一 (WIRM)"
-        },
-        {
-            "char": "年",
-            "codes": [
-                "人",
-                "手"
-            ],
-            "keys": [
-                "O",
-                "Q"
-            ],
-            "first_code": "人",
-            "last_code": "手",
-            "first_key": "O",
-            "last_key": "Q",
-            "full": "人手 (OQ)",
-            "secret": "【年】速成取碼：首碼【人】(O) ＋ 尾碼【手】(Q)",
-            "quickCode": "OQ",
-            "cj_full": "人手 (OQ)"
-        },
-        {
-            "char": "著",
-            "codes": [
-                "廿",
-                "日"
-            ],
-            "keys": [
-                "T",
-                "A"
-            ],
-            "first_code": "廿",
-            "last_code": "日",
-            "first_key": "T",
-            "last_key": "A",
-            "full": "廿日 (TA)",
-            "secret": "【著】速成取碼：首碼【廿】(T) ＋ 尾碼【日】(A)",
-            "quickCode": "TA",
-            "cj_full": "廿十大日 (TJKA)"
-        },
-        {
-            "char": "就",
-            "codes": [
-                "卜",
-                "山"
-            ],
-            "keys": [
-                "Y",
-                "U"
-            ],
-            "first_code": "卜",
-            "last_code": "山",
-            "first_key": "Y",
-            "last_key": "U",
-            "full": "卜山 (YU)",
-            "secret": "【就】速成取碼：首碼【卜】(Y) ＋ 尾碼【山】(U)",
-            "quickCode": "YU",
-            "cj_full": "卜火戈大山 (YFIKU)"
-        },
-        {
-            "char": "那",
-            "codes": [
-                "尸",
-                "中"
-            ],
-            "keys": [
-                "S",
-                "L"
-            ],
-            "first_code": "尸",
-            "last_code": "中",
-            "first_key": "S",
-            "last_key": "L",
-            "full": "尸中 (SL)",
-            "secret": "【那】速成取碼：首碼【尸】(S) ＋ 尾碼【中】(L)",
-            "quickCode": "SL",
-            "cj_full": "尸手弓中 (SQNL)"
-        },
-        {
-            "char": "和",
-            "codes": [
-                "竹",
-                "口"
-            ],
-            "keys": [
-                "H",
-                "R"
-            ],
-            "first_code": "竹",
-            "last_code": "口",
-            "first_key": "H",
-            "last_key": "R",
-            "full": "竹口 (HR)",
-            "secret": "【和】速成取碼：首碼【竹】(H) ＋ 尾碼【口】(R)",
-            "quickCode": "HR",
-            "cj_full": "竹木口 (HDR)"
-        },
-        {
-            "char": "要",
-            "codes": [
-                "一",
-                "女"
-            ],
-            "keys": [
-                "M",
-                "V"
-            ],
-            "first_code": "一",
-            "last_code": "女",
-            "first_key": "M",
-            "last_key": "V",
-            "full": "一女 (MV)",
-            "secret": "【要】速成取碼：首碼【一】(M) ＋ 尾碼【女】(V)",
-            "quickCode": "MV",
-            "cj_full": "一田女 (MWV)"
-        },
-        {
-            "char": "她",
-            "codes": [
-                "女",
-                "木"
-            ],
-            "keys": [
-                "V",
-                "D"
-            ],
-            "first_code": "女",
-            "last_code": "木",
-            "first_key": "V",
-            "last_key": "D",
-            "full": "女木 (VD)",
-            "secret": "【她】速成取碼：首碼【女】(V) ＋ 尾碼【木】(D)",
-            "quickCode": "VD",
-            "cj_full": "女心木 (VPD)"
-        },
-        {
-            "char": "出",
-            "codes": [
-                "山",
-                "山"
-            ],
-            "keys": [
-                "U",
-                "U"
-            ],
-            "first_code": "山",
-            "last_code": "山",
-            "first_key": "U",
-            "last_key": "U",
-            "full": "山山 (UU)",
-            "secret": "【出】速成取碼：首碼【山】(U) ＋ 尾碼【山】(U)",
-            "quickCode": "UU",
-            "cj_full": "山山 (UU)"
-        },
-        {
-            "char": "也",
-            "codes": [
-                "心",
-                "木"
-            ],
-            "keys": [
-                "P",
-                "D"
-            ],
-            "first_code": "心",
-            "last_code": "木",
-            "first_key": "P",
-            "last_key": "D",
-            "full": "心木 (PD)",
-            "secret": "【也】速成取碼：首碼【心】(P) ＋ 尾碼【木】(D)",
-            "quickCode": "PD",
-            "cj_full": "心木 (PD)"
-        },
-        {
-            "char": "得",
-            "codes": [
-                "竹",
-                "戈"
-            ],
-            "keys": [
-                "H",
-                "I"
-            ],
-            "first_code": "竹",
-            "last_code": "戈",
-            "first_key": "H",
-            "last_key": "I",
-            "full": "竹戈 (HI)",
-            "secret": "【得】速成取碼：首碼【竹】(H) ＋ 尾碼【戈】(I)",
-            "quickCode": "HI",
-            "cj_full": "竹人日一戈 (HOAMI)"
-        },
-        {
-            "char": "里",
-            "codes": [
-                "田",
-                "土"
-            ],
-            "keys": [
-                "W",
-                "G"
-            ],
-            "first_code": "田",
-            "last_code": "土",
-            "first_key": "W",
-            "last_key": "G",
-            "full": "田土 (WG)",
-            "secret": "【里】速成取碼：首碼【田】(W) ＋ 尾碼【土】(G)",
-            "quickCode": "WG",
-            "cj_full": "田土 (WG)"
-        },
-        {
-            "char": "後",
-            "codes": [
-                "竹",
-                "水"
-            ],
-            "keys": [
-                "H",
-                "E"
-            ],
-            "first_code": "竹",
-            "last_code": "水",
-            "first_key": "H",
-            "last_key": "E",
-            "full": "竹水 (HE)",
-            "secret": "【後】速成取碼：首碼【竹】(H) ＋ 尾碼【水】(E)",
-            "quickCode": "HE",
-            "cj_full": "竹人女戈水 (HOVIE)"
-        },
-        {
-            "char": "自",
-            "codes": [
-                "竹",
-                "山"
-            ],
-            "keys": [
-                "H",
-                "U"
-            ],
-            "first_code": "竹",
-            "last_code": "山",
-            "first_key": "H",
-            "last_key": "U",
-            "full": "竹山 (HU)",
-            "secret": "【自】速成取碼：首碼【竹】(H) ＋ 尾碼【山】(U)",
-            "quickCode": "HU",
-            "cj_full": "竹月山 (HBU)"
-        },
-        {
-            "char": "以",
-            "codes": [
-                "女",
-                "人"
-            ],
-            "keys": [
-                "V",
-                "O"
-            ],
-            "first_code": "女",
-            "last_code": "人",
-            "first_key": "V",
-            "last_key": "O",
-            "full": "女人 (VO)",
-            "secret": "【以】速成取碼：首碼【女】(V) ＋ 尾碼【人】(O)",
-            "quickCode": "VO",
-            "cj_full": "女戈人 (VIO)"
-        },
-        {
-            "char": "會",
-            "codes": [
-                "人",
-                "日"
-            ],
-            "keys": [
-                "O",
-                "A"
-            ],
-            "first_code": "人",
-            "last_code": "日",
-            "first_key": "O",
-            "last_key": "A",
-            "full": "人日 (OA)",
-            "secret": "【會】速成取碼：首碼【人】(O) ＋ 尾碼【日】(A)",
-            "quickCode": "OA",
-            "cj_full": "人一田日 (OMWA)"
-        },
-        {
-            "char": "家",
-            "codes": [
-                "十",
-                "人"
-            ],
-            "keys": [
-                "J",
-                "O"
-            ],
-            "first_code": "十",
-            "last_code": "人",
-            "first_key": "J",
-            "last_key": "O",
-            "full": "十人 (JO)",
-            "secret": "【家】速成取碼：首碼【十】(J) ＋ 尾碼【人】(O)",
-            "quickCode": "JO",
-            "cj_full": "十一尸人 (JMSO)"
-        },
-        {
-            "char": "可",
-            "codes": [
-                "一",
-                "口"
-            ],
-            "keys": [
-                "M",
-                "R"
-            ],
-            "first_code": "一",
-            "last_code": "口",
-            "first_key": "M",
-            "last_key": "R",
-            "full": "一口 (MR)",
-            "secret": "【可】速成取碼：首碼【一】(M) ＋ 尾碼【口】(R)",
-            "quickCode": "MR",
-            "cj_full": "一弓口 (MNR)"
-        },
-        {
-            "char": "下",
-            "codes": [
-                "一",
-                "卜"
-            ],
-            "keys": [
-                "M",
-                "Y"
-            ],
-            "first_code": "一",
-            "last_code": "卜",
-            "first_key": "M",
-            "last_key": "Y",
-            "full": "一卜 (MY)",
-            "secret": "【下】速成取碼：首碼【一】(M) ＋ 尾碼【卜】(Y)",
-            "quickCode": "MY",
-            "cj_full": "一卜 (MY)"
-        },
-        {
-            "char": "而",
-            "codes": [
-                "一",
-                "中"
-            ],
-            "keys": [
-                "M",
-                "L"
-            ],
-            "first_code": "一",
-            "last_code": "中",
-            "first_key": "M",
-            "last_key": "L",
-            "full": "一中 (ML)",
-            "secret": "【而】速成取碼：首碼【一】(M) ＋ 尾碼【中】(L)",
-            "quickCode": "ML",
-            "cj_full": "一月中中 (MBLL)"
-        },
-        {
-            "char": "過",
-            "codes": [
-                "卜",
-                "口"
-            ],
-            "keys": [
-                "Y",
-                "R"
-            ],
-            "first_code": "卜",
-            "last_code": "口",
-            "first_key": "Y",
-            "last_key": "R",
-            "full": "卜口 (YR)",
-            "secret": "【過】速成取碼：首碼【卜】(Y) ＋ 尾碼【口】(R)",
-            "quickCode": "YR",
-            "cj_full": "卜月月口 (YBBR)"
-        },
-        {
-            "char": "天",
-            "codes": [
-                "一",
-                "大"
-            ],
-            "keys": [
-                "M",
-                "K"
-            ],
-            "first_code": "一",
-            "last_code": "大",
-            "first_key": "M",
-            "last_key": "K",
-            "full": "一大 (MK)",
-            "secret": "【天】速成取碼：首碼【一】(M) ＋ 尾碼【大】(K)",
-            "quickCode": "MK",
-            "cj_full": "一大 (MK)"
-        },
-        {
-            "char": "去",
-            "codes": [
-                "土",
-                "戈"
-            ],
-            "keys": [
-                "G",
-                "I"
-            ],
-            "first_code": "土",
-            "last_code": "戈",
-            "first_key": "G",
-            "last_key": "I",
-            "full": "土戈 (GI)",
-            "secret": "【去】速成取碼：首碼【土】(G) ＋ 尾碼【戈】(I)",
-            "quickCode": "GI",
-            "cj_full": "土戈 (GI)"
-        },
-        {
-            "char": "能",
-            "codes": [
-                "戈",
-                "心"
-            ],
-            "keys": [
-                "I",
-                "P"
-            ],
-            "first_code": "戈",
-            "last_code": "心",
-            "first_key": "I",
-            "last_key": "P",
-            "full": "戈心 (IP)",
-            "secret": "【能】速成取碼：首碼【戈】(I) ＋ 尾碼【心】(P)",
-            "quickCode": "IP",
-            "cj_full": "戈月心心 (IBPP)"
-        },
-        {
-            "char": "對",
-            "codes": [
-                "廿",
-                "戈"
-            ],
-            "keys": [
-                "T",
-                "I"
-            ],
-            "first_code": "廿",
-            "last_code": "戈",
-            "first_key": "T",
-            "last_key": "I",
-            "full": "廿戈 (TI)",
-            "secret": "【對】速成取碼：首碼【廿】(T) ＋ 尾碼【戈】(I)",
-            "quickCode": "TI",
-            "cj_full": "廿土木戈 (TGDI)"
-        },
-        {
-            "char": "小",
-            "codes": [
-                "弓",
-                "金"
-            ],
-            "keys": [
-                "N",
-                "C"
-            ],
-            "first_code": "弓",
-            "last_code": "金",
-            "first_key": "N",
-            "last_key": "C",
-            "full": "弓金 (NC)",
-            "secret": "【小】速成取碼：首碼【弓】(N) ＋ 尾碼【金】(C)",
-            "quickCode": "NC",
-            "cj_full": "弓金 (NC)"
-        },
-        {
-            "char": "多",
-            "codes": [
-                "弓",
-                "戈"
-            ],
-            "keys": [
-                "N",
-                "I"
-            ],
-            "first_code": "弓",
-            "last_code": "戈",
-            "first_key": "N",
-            "last_key": "I",
-            "full": "弓戈 (NI)",
-            "secret": "【多】速成取碼：首碼【弓】(N) ＋ 尾碼【戈】(I)",
-            "quickCode": "NI",
-            "cj_full": "弓戈弓戈 (NINI)"
-        },
-        {
-            "char": "然",
-            "codes": [
-                "月",
-                "火"
-            ],
-            "keys": [
-                "B",
-                "F"
-            ],
-            "first_code": "月",
-            "last_code": "火",
-            "first_key": "B",
-            "last_key": "F",
-            "full": "月火 (BF)",
-            "secret": "【然】速成取碼：首碼【月】(B) ＋ 尾碼【火】(F)",
-            "quickCode": "BF",
-            "cj_full": "月大火 (BKF)"
-        },
-        {
-  "char": "於",
-  "codes": [
-    "卜",
-    "卜"
-  ],
-  "keys": [
-    "Y",
-    "Y"
-  ],
-  "first_code": "卜",
-  "last_code": "卜",
-  "first_key": "Y",
-  "last_key": "Y",
-  "full": "卜卜 (YY)",
-  "cj_full": "卜尸人卜 (YSOY)",
-  "secret": "【於】速成取碼：首碼【卜】(Y) ＋ 尾碼【卜】(Y)",
-  "quickCode": "YY"
-},
-        {
-            "char": "心",
-            "codes": [
-                "心"
-            ],
-            "keys": [
-                "P"
-            ],
-            "first_code": "心",
-            "last_code": "心",
-            "first_key": "P",
-            "last_key": "P",
-            "full": "心 (P)",
-            "secret": "【心】速成取碼：首碼【心】(P) ＋ 尾碼【心】(P)",
-            "quickCode": "P",
-            "cj_full": "心 (P)"
-        },
-        {
-            "char": "學",
-            "codes": [
-                "竹",
-                "木"
-            ],
-            "keys": [
-                "H",
-                "D"
-            ],
-            "first_code": "竹",
-            "last_code": "木",
-            "first_key": "H",
-            "last_key": "D",
-            "full": "竹木 (HD)",
-            "secret": "【學】速成取碼：首碼【竹】(H) ＋ 尾碼【木】(D)",
-            "quickCode": "HD",
-            "cj_full": "竹月弓木 (HBND)"
-        },
-        {
-            "char": "麼",
-            "codes": [
-                "戈",
-                "戈"
-            ],
-            "keys": [
-                "I",
-                "I"
-            ],
-            "first_code": "戈",
-            "last_code": "戈",
-            "first_key": "I",
-            "last_key": "I",
-            "full": "戈戈 (II)",
-            "secret": "【麼】速成取碼：首碼【戈】(I) ＋ 尾碼【戈】(I)",
-            "quickCode": "II",
-            "cj_full": "戈金女戈 (ICVI)"
-        },
-        {
-            "char": "之",
-            "codes": [
-                "戈",
-                "人"
-            ],
-            "keys": [
-                "I",
-                "O"
-            ],
-            "first_code": "戈",
-            "last_code": "人",
-            "first_key": "I",
-            "last_key": "O",
-            "full": "戈人 (IO)",
-            "secret": "【之】速成取碼：首碼【戈】(I) ＋ 尾碼【人】(O)",
-            "quickCode": "IO",
-            "cj_full": "戈弓人 (INO)"
-        },
-        {
-            "char": "都",
-            "codes": [
-                "十",
-                "中"
-            ],
-            "keys": [
-                "J",
-                "L"
-            ],
-            "first_code": "十",
-            "last_code": "中",
-            "first_key": "J",
-            "last_key": "L",
-            "full": "十中 (JL)",
-            "secret": "【都】速成取碼：首碼【十】(J) ＋ 尾碼【中】(L)",
-            "quickCode": "JL",
-            "cj_full": "十日弓中 (JANL)"
-        },
-        {
-            "char": "好",
-            "codes": [
-                "女",
-                "木"
-            ],
-            "keys": [
-                "V",
-                "D"
-            ],
-            "first_code": "女",
-            "last_code": "木",
-            "first_key": "V",
-            "last_key": "D",
-            "full": "女木 (VD)",
-            "secret": "【好】速成取碼：首碼【女】(V) ＋ 尾碼【木】(D)",
-            "quickCode": "VD",
-            "cj_full": "女弓木 (VND)"
-        }
+      {
+        "char": "這",
+        "codes": [
+          "卜",
+          "口"
+        ],
+        "keys": [
+          "Y",
+          "R"
+        ],
+        "first_code": "卜",
+        "last_code": "口",
+        "first_key": "Y",
+        "last_key": "R",
+        "full": "卜口 (YR)",
+        "secret": "【這】速成取碼：首碼【卜】(Y) ＋ 尾碼【口】(R)",
+        "quickCode": "YR",
+        "cj_full": "卜卜一口 (YYMR)"
+      },
+      {
+        "char": "個",
+        "codes": [
+          "人",
+          "口"
+        ],
+        "keys": [
+          "O",
+          "R"
+        ],
+        "first_code": "人",
+        "last_code": "口",
+        "first_key": "O",
+        "last_key": "R",
+        "full": "人口 (OR)",
+        "secret": "【個】速成取碼：首碼【人】(O) ＋ 尾碼【口】(R)",
+        "quickCode": "OR",
+        "cj_full": "人田十口 (OWJR)"
+      },
+      {
+        "char": "上",
+        "codes": [
+          "卜",
+          "一"
+        ],
+        "keys": [
+          "Y",
+          "M"
+        ],
+        "first_code": "卜",
+        "last_code": "一",
+        "first_key": "Y",
+        "last_key": "M",
+        "full": "卜一 (YM)",
+        "secret": "【上】速成取碼：首碼【卜】(Y) ＋ 尾碼【一】(M)",
+        "quickCode": "YM",
+        "cj_full": "卜一 (YM)"
+      },
+      {
+        "char": "們",
+        "codes": [
+          "人",
+          "弓"
+        ],
+        "keys": [
+          "O",
+          "N"
+        ],
+        "first_code": "人",
+        "last_code": "弓",
+        "first_key": "O",
+        "last_key": "N",
+        "full": "人弓 (ON)",
+        "secret": "【們】速成取碼：首碼【人】(O) ＋ 尾碼【弓】(N)",
+        "quickCode": "ON",
+        "cj_full": "人日弓 (OAN)"
+      },
+      {
+        "char": "來",
+        "codes": [
+          "木",
+          "人"
+        ],
+        "keys": [
+          "D",
+          "O"
+        ],
+        "first_code": "木",
+        "last_code": "人",
+        "first_key": "D",
+        "last_key": "O",
+        "full": "木人 (DO)",
+        "secret": "【來】速成取碼：首碼【木】(D) ＋ 尾碼【人】(O)",
+        "quickCode": "DO",
+        "cj_full": "木人人 (DOO)"
+      },
+      {
+        "char": "到",
+        "codes": [
+          "一",
+          "弓"
+        ],
+        "keys": [
+          "M",
+          "N"
+        ],
+        "first_code": "一",
+        "last_code": "弓",
+        "first_key": "M",
+        "last_key": "N",
+        "full": "一弓 (MN)",
+        "secret": "【到】速成取碼：首碼【一】(M) ＋ 尾碼【弓】(N)",
+        "quickCode": "MN",
+        "cj_full": "一土中弓 (MGLN)"
+      },
+      {
+        "char": "時",
+        "codes": [
+          "日",
+          "戈"
+        ],
+        "keys": [
+          "A",
+          "I"
+        ],
+        "first_code": "日",
+        "last_code": "戈",
+        "first_key": "A",
+        "last_key": "I",
+        "full": "日戈 (AI)",
+        "secret": "【時】速成取碼：首碼【日】(A) ＋ 尾碼【戈】(I)",
+        "quickCode": "AI",
+        "cj_full": "日土木戈 (AGDI)"
+      },
+      {
+        "char": "大",
+        "codes": [
+          "大"
+        ],
+        "keys": [
+          "K"
+        ],
+        "first_code": "大",
+        "last_code": "大",
+        "first_key": "K",
+        "last_key": "K",
+        "full": "大 (K)",
+        "secret": "【大】速成取碼：首碼【大】(K) ＋ 尾碼【大】(K)",
+        "quickCode": "K",
+        "cj_full": "大 (K)"
+      },
+      {
+        "char": "地",
+        "codes": [
+          "土",
+          "木"
+        ],
+        "keys": [
+          "G",
+          "D"
+        ],
+        "first_code": "土",
+        "last_code": "木",
+        "first_key": "G",
+        "last_key": "D",
+        "full": "土木 (GD)",
+        "secret": "【地】速成取碼：首碼【土】(G) ＋ 尾碼【木】(D)",
+        "quickCode": "GD",
+        "cj_full": "土心木 (GPD)"
+      },
+      {
+        "char": "為",
+        "codes": [
+          "戈",
+          "火"
+        ],
+        "keys": [
+          "I",
+          "F"
+        ],
+        "first_code": "戈",
+        "last_code": "火",
+        "first_key": "I",
+        "last_key": "F",
+        "full": "戈火 (IF)",
+        "secret": "【為】速成取碼：首碼【戈】(I) ＋ 尾碼【火】(F)",
+        "quickCode": "IF",
+        "cj_full": "戈大弓火 (IKNF)"
+      },
+      {
+        "char": "子",
+        "codes": [
+          "弓",
+          "木"
+        ],
+        "keys": [
+          "N",
+          "D"
+        ],
+        "first_code": "弓",
+        "last_code": "木",
+        "first_key": "N",
+        "last_key": "D",
+        "full": "弓木 (ND)",
+        "secret": "【子】速成取碼：首碼【弓】(N) ＋ 尾碼【木】(D)",
+        "quickCode": "ND",
+        "cj_full": "弓木 (ND)"
+      },
+      {
+        "char": "中",
+        "codes": [
+          "中"
+        ],
+        "keys": [
+          "L"
+        ],
+        "first_code": "中",
+        "last_code": "中",
+        "first_key": "L",
+        "last_key": "L",
+        "full": "中 (L)",
+        "secret": "【中】速成取碼：首碼【中】(L) ＋ 尾碼【中】(L)",
+        "quickCode": "L",
+        "cj_full": "中 (L)"
+      },
+      {
+        "char": "你",
+        "codes": [
+          "人",
+          "火"
+        ],
+        "keys": [
+          "O",
+          "F"
+        ],
+        "first_code": "人",
+        "last_code": "火",
+        "first_key": "O",
+        "last_key": "F",
+        "full": "人火 (OF)",
+        "secret": "【你】速成取碼：首碼【人】(O) ＋ 尾碼【火】(F)",
+        "quickCode": "OF",
+        "cj_full": "人弓火 (ONF)"
+      },
+      {
+        "char": "說",
+        "codes": [
+          "卜",
+          "山"
+        ],
+        "keys": [
+          "Y",
+          "U"
+        ],
+        "first_code": "卜",
+        "last_code": "山",
+        "first_key": "Y",
+        "last_key": "U",
+        "full": "卜山 (YU)",
+        "secret": "【說】速成取碼：首碼【卜】(Y) ＋ 尾碼【山】(U)",
+        "quickCode": "YU",
+        "cj_full": "卜口金口山 (YRCRU)"
+      },
+      {
+        "char": "生",
+        "codes": [
+          "竹",
+          "一"
+        ],
+        "keys": [
+          "H",
+          "M"
+        ],
+        "first_code": "竹",
+        "last_code": "一",
+        "first_key": "H",
+        "last_key": "M",
+        "full": "竹一 (HM)",
+        "secret": "【生】速成取碼：首碼【竹】(H) ＋ 尾碼【一】(M)",
+        "quickCode": "HM",
+        "cj_full": "竹手一 (HQM)"
+      },
+      {
+        "char": "國",
+        "codes": [
+          "田",
+          "一"
+        ],
+        "keys": [
+          "W",
+          "M"
+        ],
+        "first_code": "田",
+        "last_code": "一",
+        "first_key": "W",
+        "last_key": "M",
+        "full": "田一 (WM)",
+        "secret": "【國】速成取碼：首碼【田】(W) ＋ 尾碼【一】(M)",
+        "quickCode": "WM",
+        "cj_full": "田戈口一 (WIRM)"
+      },
+      {
+        "char": "年",
+        "codes": [
+          "人",
+          "手"
+        ],
+        "keys": [
+          "O",
+          "Q"
+        ],
+        "first_code": "人",
+        "last_code": "手",
+        "first_key": "O",
+        "last_key": "Q",
+        "full": "人手 (OQ)",
+        "secret": "【年】速成取碼：首碼【人】(O) ＋ 尾碼【手】(Q)",
+        "quickCode": "OQ",
+        "cj_full": "人手 (OQ)"
+      },
+      {
+        "char": "著",
+        "codes": [
+          "廿",
+          "日"
+        ],
+        "keys": [
+          "T",
+          "A"
+        ],
+        "first_code": "廿",
+        "last_code": "日",
+        "first_key": "T",
+        "last_key": "A",
+        "full": "廿日 (TA)",
+        "secret": "【著】速成取碼：首碼【廿】(T) ＋ 尾碼【日】(A)",
+        "quickCode": "TA",
+        "cj_full": "廿十大日 (TJKA)"
+      },
+      {
+        "char": "就",
+        "codes": [
+          "卜",
+          "山"
+        ],
+        "keys": [
+          "Y",
+          "U"
+        ],
+        "first_code": "卜",
+        "last_code": "山",
+        "first_key": "Y",
+        "last_key": "U",
+        "full": "卜山 (YU)",
+        "secret": "【就】速成取碼：首碼【卜】(Y) ＋ 尾碼【山】(U)",
+        "quickCode": "YU",
+        "cj_full": "卜火戈大山 (YFIKU)"
+      },
+      {
+        "char": "那",
+        "codes": [
+          "尸",
+          "中"
+        ],
+        "keys": [
+          "S",
+          "L"
+        ],
+        "first_code": "尸",
+        "last_code": "中",
+        "first_key": "S",
+        "last_key": "L",
+        "full": "尸中 (SL)",
+        "secret": "【那】速成取碼：首碼【尸】(S) ＋ 尾碼【中】(L)",
+        "quickCode": "SL",
+        "cj_full": "尸手弓中 (SQNL)"
+      },
+      {
+        "char": "和",
+        "codes": [
+          "竹",
+          "口"
+        ],
+        "keys": [
+          "H",
+          "R"
+        ],
+        "first_code": "竹",
+        "last_code": "口",
+        "first_key": "H",
+        "last_key": "R",
+        "full": "竹口 (HR)",
+        "secret": "【和】速成取碼：首碼【竹】(H) ＋ 尾碼【口】(R)",
+        "quickCode": "HR",
+        "cj_full": "竹木口 (HDR)"
+      },
+      {
+        "char": "要",
+        "codes": [
+          "一",
+          "女"
+        ],
+        "keys": [
+          "M",
+          "V"
+        ],
+        "first_code": "一",
+        "last_code": "女",
+        "first_key": "M",
+        "last_key": "V",
+        "full": "一女 (MV)",
+        "secret": "【要】速成取碼：首碼【一】(M) ＋ 尾碼【女】(V)",
+        "quickCode": "MV",
+        "cj_full": "一田女 (MWV)"
+      },
+      {
+        "char": "她",
+        "codes": [
+          "女",
+          "木"
+        ],
+        "keys": [
+          "V",
+          "D"
+        ],
+        "first_code": "女",
+        "last_code": "木",
+        "first_key": "V",
+        "last_key": "D",
+        "full": "女木 (VD)",
+        "secret": "【她】速成取碼：首碼【女】(V) ＋ 尾碼【木】(D)",
+        "quickCode": "VD",
+        "cj_full": "女心木 (VPD)"
+      },
+      {
+        "char": "出",
+        "codes": [
+          "山",
+          "山"
+        ],
+        "keys": [
+          "U",
+          "U"
+        ],
+        "first_code": "山",
+        "last_code": "山",
+        "first_key": "U",
+        "last_key": "U",
+        "full": "山山 (UU)",
+        "secret": "【出】速成取碼：首碼【山】(U) ＋ 尾碼【山】(U)",
+        "quickCode": "UU",
+        "cj_full": "山山 (UU)"
+      },
+      {
+        "char": "也",
+        "codes": [
+          "心",
+          "木"
+        ],
+        "keys": [
+          "P",
+          "D"
+        ],
+        "first_code": "心",
+        "last_code": "木",
+        "first_key": "P",
+        "last_key": "D",
+        "full": "心木 (PD)",
+        "secret": "【也】速成取碼：首碼【心】(P) ＋ 尾碼【木】(D)",
+        "quickCode": "PD",
+        "cj_full": "心木 (PD)"
+      },
+      {
+        "char": "得",
+        "codes": [
+          "竹",
+          "戈"
+        ],
+        "keys": [
+          "H",
+          "I"
+        ],
+        "first_code": "竹",
+        "last_code": "戈",
+        "first_key": "H",
+        "last_key": "I",
+        "full": "竹戈 (HI)",
+        "secret": "【得】速成取碼：首碼【竹】(H) ＋ 尾碼【戈】(I)",
+        "quickCode": "HI",
+        "cj_full": "竹人日一戈 (HOAMI)"
+      },
+      {
+        "char": "里",
+        "codes": [
+          "田",
+          "土"
+        ],
+        "keys": [
+          "W",
+          "G"
+        ],
+        "first_code": "田",
+        "last_code": "土",
+        "first_key": "W",
+        "last_key": "G",
+        "full": "田土 (WG)",
+        "secret": "【里】速成取碼：首碼【田】(W) ＋ 尾碼【土】(G)",
+        "quickCode": "WG",
+        "cj_full": "田土 (WG)"
+      },
+      {
+        "char": "後",
+        "codes": [
+          "竹",
+          "水"
+        ],
+        "keys": [
+          "H",
+          "E"
+        ],
+        "first_code": "竹",
+        "last_code": "水",
+        "first_key": "H",
+        "last_key": "E",
+        "full": "竹水 (HE)",
+        "secret": "【後】速成取碼：首碼【竹】(H) ＋ 尾碼【水】(E)",
+        "quickCode": "HE",
+        "cj_full": "竹人女戈水 (HOVIE)"
+      },
+      {
+        "char": "自",
+        "codes": [
+          "竹",
+          "山"
+        ],
+        "keys": [
+          "H",
+          "U"
+        ],
+        "first_code": "竹",
+        "last_code": "山",
+        "first_key": "H",
+        "last_key": "U",
+        "full": "竹山 (HU)",
+        "secret": "【自】速成取碼：首碼【竹】(H) ＋ 尾碼【山】(U)",
+        "quickCode": "HU",
+        "cj_full": "竹月山 (HBU)"
+      },
+      {
+        "char": "以",
+        "codes": [
+          "女",
+          "人"
+        ],
+        "keys": [
+          "V",
+          "O"
+        ],
+        "first_code": "女",
+        "last_code": "人",
+        "first_key": "V",
+        "last_key": "O",
+        "full": "女人 (VO)",
+        "secret": "【以】速成取碼：首碼【女】(V) ＋ 尾碼【人】(O)",
+        "quickCode": "VO",
+        "cj_full": "女戈人 (VIO)"
+      },
+      {
+        "char": "會",
+        "codes": [
+          "人",
+          "日"
+        ],
+        "keys": [
+          "O",
+          "A"
+        ],
+        "first_code": "人",
+        "last_code": "日",
+        "first_key": "O",
+        "last_key": "A",
+        "full": "人日 (OA)",
+        "secret": "【會】速成取碼：首碼【人】(O) ＋ 尾碼【日】(A)",
+        "quickCode": "OA",
+        "cj_full": "人一田日 (OMWA)"
+      },
+      {
+        "char": "家",
+        "codes": [
+          "十",
+          "人"
+        ],
+        "keys": [
+          "J",
+          "O"
+        ],
+        "first_code": "十",
+        "last_code": "人",
+        "first_key": "J",
+        "last_key": "O",
+        "full": "十人 (JO)",
+        "secret": "【家】速成取碼：首碼【十】(J) ＋ 尾碼【人】(O)",
+        "quickCode": "JO",
+        "cj_full": "十一尸人 (JMSO)"
+      },
+      {
+        "char": "可",
+        "codes": [
+          "一",
+          "口"
+        ],
+        "keys": [
+          "M",
+          "R"
+        ],
+        "first_code": "一",
+        "last_code": "口",
+        "first_key": "M",
+        "last_key": "R",
+        "full": "一口 (MR)",
+        "secret": "【可】速成取碼：首碼【一】(M) ＋ 尾碼【口】(R)",
+        "quickCode": "MR",
+        "cj_full": "一弓口 (MNR)"
+      },
+      {
+        "char": "下",
+        "codes": [
+          "一",
+          "卜"
+        ],
+        "keys": [
+          "M",
+          "Y"
+        ],
+        "first_code": "一",
+        "last_code": "卜",
+        "first_key": "M",
+        "last_key": "Y",
+        "full": "一卜 (MY)",
+        "secret": "【下】速成取碼：首碼【一】(M) ＋ 尾碼【卜】(Y)",
+        "quickCode": "MY",
+        "cj_full": "一卜 (MY)"
+      },
+      {
+        "char": "而",
+        "codes": [
+          "一",
+          "中"
+        ],
+        "keys": [
+          "M",
+          "L"
+        ],
+        "first_code": "一",
+        "last_code": "中",
+        "first_key": "M",
+        "last_key": "L",
+        "full": "一中 (ML)",
+        "secret": "【而】速成取碼：首碼【一】(M) ＋ 尾碼【中】(L)",
+        "quickCode": "ML",
+        "cj_full": "一月中中 (MBLL)"
+      },
+      {
+        "char": "過",
+        "codes": [
+          "卜",
+          "口"
+        ],
+        "keys": [
+          "Y",
+          "R"
+        ],
+        "first_code": "卜",
+        "last_code": "口",
+        "first_key": "Y",
+        "last_key": "R",
+        "full": "卜口 (YR)",
+        "secret": "【過】速成取碼：首碼【卜】(Y) ＋ 尾碼【口】(R)",
+        "quickCode": "YR",
+        "cj_full": "卜月月口 (YBBR)"
+      },
+      {
+        "char": "天",
+        "codes": [
+          "一",
+          "大"
+        ],
+        "keys": [
+          "M",
+          "K"
+        ],
+        "first_code": "一",
+        "last_code": "大",
+        "first_key": "M",
+        "last_key": "K",
+        "full": "一大 (MK)",
+        "secret": "【天】速成取碼：首碼【一】(M) ＋ 尾碼【大】(K)",
+        "quickCode": "MK",
+        "cj_full": "一大 (MK)"
+      },
+      {
+        "char": "去",
+        "codes": [
+          "土",
+          "戈"
+        ],
+        "keys": [
+          "G",
+          "I"
+        ],
+        "first_code": "土",
+        "last_code": "戈",
+        "first_key": "G",
+        "last_key": "I",
+        "full": "土戈 (GI)",
+        "secret": "【去】速成取碼：首碼【土】(G) ＋ 尾碼【戈】(I)",
+        "quickCode": "GI",
+        "cj_full": "土戈 (GI)"
+      },
+      {
+        "char": "能",
+        "codes": [
+          "戈",
+          "心"
+        ],
+        "keys": [
+          "I",
+          "P"
+        ],
+        "first_code": "戈",
+        "last_code": "心",
+        "first_key": "I",
+        "last_key": "P",
+        "full": "戈心 (IP)",
+        "secret": "【能】速成取碼：首碼【戈】(I) ＋ 尾碼【心】(P)",
+        "quickCode": "IP",
+        "cj_full": "戈月心心 (IBPP)"
+      },
+      {
+        "char": "對",
+        "codes": [
+          "廿",
+          "戈"
+        ],
+        "keys": [
+          "T",
+          "I"
+        ],
+        "first_code": "廿",
+        "last_code": "戈",
+        "first_key": "T",
+        "last_key": "I",
+        "full": "廿戈 (TI)",
+        "secret": "【對】速成取碼：首碼【廿】(T) ＋ 尾碼【戈】(I)",
+        "quickCode": "TI",
+        "cj_full": "廿土木戈 (TGDI)"
+      },
+      {
+        "char": "小",
+        "codes": [
+          "弓",
+          "金"
+        ],
+        "keys": [
+          "N",
+          "C"
+        ],
+        "first_code": "弓",
+        "last_code": "金",
+        "first_key": "N",
+        "last_key": "C",
+        "full": "弓金 (NC)",
+        "secret": "【小】速成取碼：首碼【弓】(N) ＋ 尾碼【金】(C)",
+        "quickCode": "NC",
+        "cj_full": "弓金 (NC)"
+      },
+      {
+        "char": "多",
+        "codes": [
+          "弓",
+          "戈"
+        ],
+        "keys": [
+          "N",
+          "I"
+        ],
+        "first_code": "弓",
+        "last_code": "戈",
+        "first_key": "N",
+        "last_key": "I",
+        "full": "弓戈 (NI)",
+        "secret": "【多】速成取碼：首碼【弓】(N) ＋ 尾碼【戈】(I)",
+        "quickCode": "NI",
+        "cj_full": "弓戈弓戈 (NINI)"
+      },
+      {
+        "char": "然",
+        "codes": [
+          "月",
+          "火"
+        ],
+        "keys": [
+          "B",
+          "F"
+        ],
+        "first_code": "月",
+        "last_code": "火",
+        "first_key": "B",
+        "last_key": "F",
+        "full": "月火 (BF)",
+        "secret": "【然】速成取碼：首碼【月】(B) ＋ 尾碼【火】(F)",
+        "quickCode": "BF",
+        "cj_full": "月大火 (BKF)"
+      },
+      {
+        "char": "於",
+        "codes": [
+          "卜",
+          "卜"
+        ],
+        "keys": [
+          "Y",
+          "Y"
+        ],
+        "first_code": "卜",
+        "last_code": "卜",
+        "first_key": "Y",
+        "last_key": "Y",
+        "full": "卜卜 (YY)",
+        "cj_full": "卜尸人卜 (YSOY)",
+        "secret": "【於】速成取碼：首碼【卜】(Y) ＋ 尾碼【卜】(Y)",
+        "quickCode": "YY"
+      },
+      {
+        "char": "心",
+        "codes": [
+          "心"
+        ],
+        "keys": [
+          "P"
+        ],
+        "first_code": "心",
+        "last_code": "心",
+        "first_key": "P",
+        "last_key": "P",
+        "full": "心 (P)",
+        "secret": "【心】速成取碼：首碼【心】(P) ＋ 尾碼【心】(P)",
+        "quickCode": "P",
+        "cj_full": "心 (P)"
+      },
+      {
+        "char": "學",
+        "codes": [
+          "竹",
+          "木"
+        ],
+        "keys": [
+          "H",
+          "D"
+        ],
+        "first_code": "竹",
+        "last_code": "木",
+        "first_key": "H",
+        "last_key": "D",
+        "full": "竹木 (HD)",
+        "secret": "【學】速成取碼：首碼【竹】(H) ＋ 尾碼【木】(D)",
+        "quickCode": "HD",
+        "cj_full": "竹月弓木 (HBND)"
+      },
+      {
+        "char": "麼",
+        "codes": [
+          "戈",
+          "戈"
+        ],
+        "keys": [
+          "I",
+          "I"
+        ],
+        "first_code": "戈",
+        "last_code": "戈",
+        "first_key": "I",
+        "last_key": "I",
+        "full": "戈戈 (II)",
+        "secret": "【麼】速成取碼：首碼【戈】(I) ＋ 尾碼【戈】(I)",
+        "quickCode": "II",
+        "cj_full": "戈金女戈 (ICVI)"
+      },
+      {
+        "char": "之",
+        "codes": [
+          "戈",
+          "人"
+        ],
+        "keys": [
+          "I",
+          "O"
+        ],
+        "first_code": "戈",
+        "last_code": "人",
+        "first_key": "I",
+        "last_key": "O",
+        "full": "戈人 (IO)",
+        "secret": "【之】速成取碼：首碼【戈】(I) ＋ 尾碼【人】(O)",
+        "quickCode": "IO",
+        "cj_full": "戈弓人 (INO)"
+      },
+      {
+        "char": "都",
+        "codes": [
+          "十",
+          "中"
+        ],
+        "keys": [
+          "J",
+          "L"
+        ],
+        "first_code": "十",
+        "last_code": "中",
+        "first_key": "J",
+        "last_key": "L",
+        "full": "十中 (JL)",
+        "secret": "【都】速成取碼：首碼【十】(J) ＋ 尾碼【中】(L)",
+        "quickCode": "JL",
+        "cj_full": "十日弓中 (JANL)"
+      },
+      {
+        "char": "好",
+        "codes": [
+          "女",
+          "木"
+        ],
+        "keys": [
+          "V",
+          "D"
+        ],
+        "first_code": "女",
+        "last_code": "木",
+        "first_key": "V",
+        "last_key": "D",
+        "full": "女木 (VD)",
+        "secret": "【好】速成取碼：首碼【女】(V) ＋ 尾碼【木】(D)",
+        "quickCode": "VD",
+        "cj_full": "女弓木 (VND)"
+      }
     ]
-},
-    "w10_hw1": {
+  },
+  "w10_hw1": {
     "title": "🔥 第 10 周 功課 1 (生、地、森、室... 50字)",
     "words": [
       {
@@ -33647,24 +33398,24 @@ const MODE2_WEEKLY_BANKS = {
         "quickCode": "YR"
       },
       {
-  "char": "沒",
-  "codes": [
-    "水",
-    "水"
-  ],
-  "keys": [
-    "E",
-    "E"
-  ],
-  "first_code": "水",
-  "last_code": "水",
-  "first_key": "E",
-  "last_key": "E",
-  "full": "水水 (EE)",
-  "cj_full": "水弓水 (ENE)",
-  "secret": "【沒】速成取碼：首碼【水】(E) ＋ 尾碼【水】(E)",
-  "quickCode": "EE"
-},
+        "char": "沒",
+        "codes": [
+          "水",
+          "水"
+        ],
+        "keys": [
+          "E",
+          "E"
+        ],
+        "first_code": "水",
+        "last_code": "水",
+        "first_key": "E",
+        "last_key": "E",
+        "full": "水水 (EE)",
+        "cj_full": "水弓水 (ENE)",
+        "secret": "【沒】速成取碼：首碼【水】(E) ＋ 尾碼【水】(E)",
+        "quickCode": "EE"
+      },
       {
         "char": "回",
         "codes": [
@@ -33937,24 +33688,24 @@ const MODE2_WEEKLY_BANKS = {
         "quickCode": "NO"
       },
       {
-  "char": "感",
-  "codes": [
-    "戈",
-    "心"
-  ],
-  "keys": [
-    "I",
-    "P"
-  ],
-  "first_code": "戈",
-  "last_code": "心",
-  "first_key": "I",
-  "last_key": "P",
-  "full": "戈心 (IP)",
-  "cj_full": "戈口心 (IRP)",
-  "secret": "【感】速成取碼：首碼【戈】(I) ＋ 尾碼【心】(P)",
-  "quickCode": "IP"
-},
+        "char": "感",
+        "codes": [
+          "戈",
+          "心"
+        ],
+        "keys": [
+          "I",
+          "P"
+        ],
+        "first_code": "戈",
+        "last_code": "心",
+        "first_key": "I",
+        "last_key": "P",
+        "full": "戈心 (IP)",
+        "cj_full": "戈口心 (IRP)",
+        "secret": "【感】速成取碼：首碼【戈】(I) ＋ 尾碼【心】(P)",
+        "quickCode": "IP"
+      },
       {
         "char": "背",
         "codes": [
@@ -34013,24 +33764,24 @@ const MODE2_WEEKLY_BANKS = {
         "quickCode": "DE"
       },
       {
-  "char": "行",
-  "codes": [
-    "竹",
-    "弓"
-  ],
-  "keys": [
-    "H",
-    "N"
-  ],
-  "first_code": "竹",
-  "last_code": "弓",
-  "first_key": "H",
-  "last_key": "N",
-  "full": "竹弓 (HN)",
-  "cj_full": "竹人一一弓 (HOMMN)",
-  "secret": "【行】速成取碼：首碼【竹】(H) ＋ 尾碼【弓】(N)",
-  "quickCode": "HN"
-},
+        "char": "行",
+        "codes": [
+          "竹",
+          "弓"
+        ],
+        "keys": [
+          "H",
+          "N"
+        ],
+        "first_code": "竹",
+        "last_code": "弓",
+        "first_key": "H",
+        "last_key": "N",
+        "full": "竹弓 (HN)",
+        "cj_full": "竹人一一弓 (HOMMN)",
+        "secret": "【行】速成取碼：首碼【竹】(H) ＋ 尾碼【弓】(N)",
+        "quickCode": "HN"
+      },
       {
         "char": "多",
         "codes": [
@@ -34752,6 +34503,6076 @@ const MODE2_WEEKLY_BANKS = {
         "quickCode": "CG"
       }
     ]
+  },
+  "w12_hw1": {
+    "key": "w12_hw1",
+    "week": "w12",
+    "weekName": "第12周",
+    "hwName": "功課1",
+    "title": "📅 第 12 周 功課 1 (伯、破、且、思... 50字)",
+    "words": [
+      {
+        "char": "伯",
+        "codes": [
+          "人",
+          "日"
+        ],
+        "keys": [
+          "O",
+          "A"
+        ],
+        "full": "人日 (OA)",
+        "cj_full": "人竹日 (OHA)",
+        "secret": "速成首碼【人】(O) ＋ 尾碼【日】(A)",
+        "quickCode": "OA"
+      },
+      {
+        "char": "破",
+        "codes": [
+          "一",
+          "水"
+        ],
+        "keys": [
+          "M",
+          "E"
+        ],
+        "full": "一水 (ME)",
+        "cj_full": "一口木竹水 (MRDHE)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【水】(E)",
+        "quickCode": "ME"
+      },
+      {
+        "char": "且",
+        "codes": [
+          "月",
+          "一"
+        ],
+        "keys": [
+          "B",
+          "M"
+        ],
+        "full": "月一 (BM)",
+        "cj_full": "月一 (BM)",
+        "secret": "速成首碼【月】(B) ＋ 尾碼【一】(M)",
+        "quickCode": "BM"
+      },
+      {
+        "char": "思",
+        "codes": [
+          "田",
+          "心"
+        ],
+        "keys": [
+          "W",
+          "P"
+        ],
+        "full": "田心 (WP)",
+        "cj_full": "田心 (WP)",
+        "secret": "速成首碼【田】(W) ＋ 尾碼【心】(P)",
+        "quickCode": "WP"
+      },
+      {
+        "char": "浪",
+        "codes": [
+          "水",
+          "女"
+        ],
+        "keys": [
+          "E",
+          "V"
+        ],
+        "full": "水女 (EV)",
+        "cj_full": "水戈日女 (EIAV)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【女】(V)",
+        "quickCode": "EV"
+      },
+      {
+        "char": "遠",
+        "codes": [
+          "卜",
+          "女"
+        ],
+        "keys": [
+          "Y",
+          "V"
+        ],
+        "full": "卜女 (YV)",
+        "cj_full": "卜土口女 (YGRV)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【女】(V)",
+        "quickCode": "YV"
+      },
+      {
+        "char": "分",
+        "codes": [
+          "金",
+          "竹"
+        ],
+        "keys": [
+          "C",
+          "H"
+        ],
+        "full": "金竹 (CH)",
+        "cj_full": "金尸竹 (CSH)",
+        "secret": "速成首碼【金】(C) ＋ 尾碼【竹】(H)",
+        "quickCode": "CH"
+      },
+      {
+        "char": "候",
+        "codes": [
+          "人",
+          "大"
+        ],
+        "keys": [
+          "O",
+          "K"
+        ],
+        "full": "人大 (OK)",
+        "cj_full": "人中弓大 (OLNK)",
+        "secret": "速成首碼【人】(O) ＋ 尾碼【大】(K)",
+        "quickCode": "OK"
+      },
+      {
+        "char": "宮",
+        "codes": [
+          "十",
+          "口"
+        ],
+        "keys": [
+          "J",
+          "R"
+        ],
+        "full": "十口 (JR)",
+        "cj_full": "十口竹口 (JRHR)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【口】(R)",
+        "quickCode": "JR"
+      },
+      {
+        "char": "魚",
+        "codes": [
+          "弓",
+          "火"
+        ],
+        "keys": [
+          "N",
+          "F"
+        ],
+        "full": "弓火 (NF)",
+        "cj_full": "弓田火 (NWF)",
+        "secret": "速成首碼【弓】(N) ＋ 尾碼【火】(F)",
+        "quickCode": "NF"
+      },
+      {
+        "char": "字",
+        "codes": [
+          "十",
+          "木"
+        ],
+        "keys": [
+          "J",
+          "D"
+        ],
+        "full": "十木 (JD)",
+        "cj_full": "十弓木 (JND)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【木】(D)",
+        "quickCode": "JD"
+      },
+      {
+        "char": "助",
+        "codes": [
+          "月",
+          "尸"
+        ],
+        "keys": [
+          "B",
+          "S"
+        ],
+        "full": "月尸 (BS)",
+        "cj_full": "月一大尸 (BMKS)",
+        "secret": "速成首碼【月】(B) ＋ 尾碼【尸】(S)",
+        "quickCode": "BS"
+      },
+      {
+        "char": "迷",
+        "codes": [
+          "卜",
+          "木"
+        ],
+        "keys": [
+          "Y",
+          "D"
+        ],
+        "full": "卜木 (YD)",
+        "cj_full": "卜火木 (YFD)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【木】(D)",
+        "quickCode": "YD"
+      },
+      {
+        "char": "台",
+        "codes": [
+          "戈",
+          "口"
+        ],
+        "keys": [
+          "I",
+          "R"
+        ],
+        "full": "戈口 (IR)",
+        "cj_full": "戈口 (IR)",
+        "secret": "速成首碼【戈】(I) ＋ 尾碼【口】(R)",
+        "quickCode": "IR"
+      },
+      {
+        "char": "香",
+        "codes": [
+          "竹",
+          "日"
+        ],
+        "keys": [
+          "H",
+          "A"
+        ],
+        "full": "竹日 (HA)",
+        "cj_full": "竹木日 (HDA)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【日】(A)",
+        "quickCode": "HA"
+      },
+      {
+        "char": "退",
+        "codes": [
+          "卜",
+          "女"
+        ],
+        "keys": [
+          "Y",
+          "V"
+        ],
+        "full": "卜女 (YV)",
+        "cj_full": "卜日女 (YAV)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【女】(V)",
+        "quickCode": "YV"
+      },
+      {
+        "char": "夢",
+        "codes": [
+          "廿",
+          "弓"
+        ],
+        "keys": [
+          "T",
+          "N"
+        ],
+        "full": "廿弓 (TN)",
+        "cj_full": "廿田中弓 (TWLN)",
+        "secret": "速成首碼【廿】(T) ＋ 尾碼【弓】(N)",
+        "quickCode": "TN"
+      },
+      {
+        "char": "日",
+        "codes": [
+          "日"
+        ],
+        "keys": [
+          "A"
+        ],
+        "full": "日 (A)",
+        "cj_full": "日 (A)",
+        "secret": "速成首碼【日】(A)",
+        "quickCode": "A"
+      },
+      {
+        "char": "房",
+        "codes": [
+          "竹",
+          "尸"
+        ],
+        "keys": [
+          "H",
+          "S"
+        ],
+        "full": "竹尸 (HS)",
+        "cj_full": "竹尸卜竹尸 (HSYHS)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【尸】(S)",
+        "quickCode": "HS"
+      },
+      {
+        "char": "象",
+        "codes": [
+          "弓",
+          "人"
+        ],
+        "keys": [
+          "N",
+          "O"
+        ],
+        "full": "弓人 (NO)",
+        "cj_full": "弓日心人 (NAPO)",
+        "secret": "速成首碼【弓】(N) ＋ 尾碼【人】(O)",
+        "quickCode": "NO"
+      },
+      {
+        "char": "士",
+        "codes": [
+          "十",
+          "一"
+        ],
+        "keys": [
+          "J",
+          "M"
+        ],
+        "full": "十一 (JM)",
+        "cj_full": "十一 (JM)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【一】(M)",
+        "quickCode": "JM"
+      },
+      {
+        "char": "段",
+        "codes": [
+          "竹",
+          "水"
+        ],
+        "keys": [
+          "H",
+          "E"
+        ],
+        "full": "竹水 (HE)",
+        "cj_full": "竹十竹弓水 (HJHNE)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【水】(E)",
+        "quickCode": "HE"
+      },
+      {
+        "char": "賣",
+        "codes": [
+          "土",
+          "金"
+        ],
+        "keys": [
+          "G",
+          "C"
+        ],
+        "full": "土金 (GC)",
+        "cj_full": "土田中金 (GWLC)",
+        "secret": "速成首碼【土】(G) ＋ 尾碼【金】(C)",
+        "quickCode": "GC"
+      },
+      {
+        "char": "承",
+        "codes": [
+          "弓",
+          "人"
+        ],
+        "keys": [
+          "N",
+          "O"
+        ],
+        "full": "弓人 (NO)",
+        "cj_full": "弓弓手人 (NNQO)",
+        "secret": "速成首碼【弓】(N) ＋ 尾碼【人】(O)",
+        "quickCode": "NO"
+      },
+      {
+        "char": "民",
+        "codes": [
+          "口",
+          "心"
+        ],
+        "keys": [
+          "R",
+          "P"
+        ],
+        "full": "口心 (RP)",
+        "cj_full": "口女心 (RVP)",
+        "secret": "速成首碼【口】(R) ＋ 尾碼【心】(P)",
+        "quickCode": "RP"
+      },
+      {
+        "char": "封",
+        "codes": [
+          "土",
+          "戈"
+        ],
+        "keys": [
+          "G",
+          "I"
+        ],
+        "full": "土戈 (GI)",
+        "cj_full": "土土木戈 (GGDI)",
+        "secret": "速成首碼【土】(G) ＋ 尾碼【戈】(I)",
+        "quickCode": "GI"
+      },
+      {
+        "char": "客",
+        "codes": [
+          "十",
+          "口"
+        ],
+        "keys": [
+          "J",
+          "R"
+        ],
+        "full": "十口 (JR)",
+        "cj_full": "十竹水口 (JHER)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【口】(R)",
+        "quickCode": "JR"
+      },
+      {
+        "char": "著",
+        "codes": [
+          "廿",
+          "日"
+        ],
+        "keys": [
+          "T",
+          "A"
+        ],
+        "full": "廿日 (TA)",
+        "cj_full": "廿十大日 (TJKA)",
+        "secret": "速成首碼【廿】(T) ＋ 尾碼【日】(A)",
+        "quickCode": "TA"
+      },
+      {
+        "char": "劇",
+        "codes": [
+          "卜",
+          "弓"
+        ],
+        "keys": [
+          "Y",
+          "N"
+        ],
+        "full": "卜弓 (YN)",
+        "cj_full": "卜人中弓 (YOLN)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【弓】(N)",
+        "quickCode": "YN"
+      },
+      {
+        "char": "判",
+        "codes": [
+          "火",
+          "弓"
+        ],
+        "keys": [
+          "F",
+          "N"
+        ],
+        "full": "火弓 (FN)",
+        "cj_full": "火手中弓 (FQLN)",
+        "secret": "速成首碼【火】(F) ＋ 尾碼【弓】(N)",
+        "quickCode": "FN"
+      },
+      {
+        "char": "布",
+        "codes": [
+          "大",
+          "月"
+        ],
+        "keys": [
+          "K",
+          "B"
+        ],
+        "full": "大月 (KB)",
+        "cj_full": "大中月 (KLB)",
+        "secret": "速成首碼【大】(K) ＋ 尾碼【月】(B)",
+        "quickCode": "KB"
+      },
+      {
+        "char": "密",
+        "codes": [
+          "十",
+          "山"
+        ],
+        "keys": [
+          "J",
+          "U"
+        ],
+        "full": "十山 (JU)",
+        "cj_full": "十心竹山 (JPHU)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【山】(U)",
+        "quickCode": "JU"
+      },
+      {
+        "char": "集",
+        "codes": [
+          "人",
+          "木"
+        ],
+        "keys": [
+          "O",
+          "D"
+        ],
+        "full": "人木 (OD)",
+        "cj_full": "人土木 (OGD)",
+        "secret": "速成首碼【人】(O) ＋ 尾碼【木】(D)",
+        "quickCode": "OD"
+      },
+      {
+        "char": "花",
+        "codes": [
+          "廿",
+          "心"
+        ],
+        "keys": [
+          "T",
+          "P"
+        ],
+        "full": "廿心 (TP)",
+        "cj_full": "廿人心 (TOP)",
+        "secret": "速成首碼【廿】(T) ＋ 尾碼【心】(P)",
+        "quickCode": "TP"
+      },
+      {
+        "char": "部",
+        "codes": [
+          "卜",
+          "中"
+        ],
+        "keys": [
+          "Y",
+          "L"
+        ],
+        "full": "卜中 (YL)",
+        "cj_full": "卜口弓中 (YRNL)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【中】(L)",
+        "quickCode": "YL"
+      },
+      {
+        "char": "讓",
+        "codes": [
+          "卜",
+          "女"
+        ],
+        "keys": [
+          "Y",
+          "V"
+        ],
+        "full": "卜女 (YV)",
+        "cj_full": "卜口卜口女 (YRYRV)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【女】(V)",
+        "quickCode": "YV"
+      },
+      {
+        "char": "七",
+        "codes": [
+          "十",
+          "山"
+        ],
+        "keys": [
+          "J",
+          "U"
+        ],
+        "full": "十山 (JU)",
+        "cj_full": "十山 (JU)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【山】(U)",
+        "quickCode": "JU"
+      },
+      {
+        "char": "犯",
+        "codes": [
+          "大",
+          "山"
+        ],
+        "keys": [
+          "K",
+          "U"
+        ],
+        "full": "大山 (KU)",
+        "cj_full": "大竹尸山 (KHSU)",
+        "secret": "速成首碼【大】(K) ＋ 尾碼【山】(U)",
+        "quickCode": "KU"
+      },
+      {
+        "char": "裝",
+        "codes": [
+          "女",
+          "女"
+        ],
+        "keys": [
+          "V",
+          "V"
+        ],
+        "full": "女女 (VV)",
+        "cj_full": "女土卜竹女 (VGYHV)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【女】(V)",
+        "quickCode": "VV"
+      },
+      {
+        "char": "止",
+        "codes": [
+          "卜",
+          "一"
+        ],
+        "keys": [
+          "Y",
+          "M"
+        ],
+        "full": "卜一 (YM)",
+        "cj_full": "卜中一 (YLM)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【一】(M)",
+        "quickCode": "YM"
+      },
+      {
+        "char": "老",
+        "codes": [
+          "十",
+          "心"
+        ],
+        "keys": [
+          "J",
+          "P"
+        ],
+        "full": "十心 (JP)",
+        "cj_full": "十大心 (JKP)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【心】(P)",
+        "quickCode": "JP"
+      },
+      {
+        "char": "酒",
+        "codes": [
+          "水",
+          "田"
+        ],
+        "keys": [
+          "E",
+          "W"
+        ],
+        "full": "水田 (EW)",
+        "cj_full": "水一金田 (EMCW)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【田】(W)",
+        "quickCode": "EW"
+      },
+      {
+        "char": "時",
+        "codes": [
+          "日",
+          "戈"
+        ],
+        "keys": [
+          "A",
+          "I"
+        ],
+        "full": "日戈 (AI)",
+        "cj_full": "日土木戈 (AGDI)",
+        "secret": "速成首碼【日】(A) ＋ 尾碼【戈】(I)",
+        "quickCode": "AI"
+      },
+      {
+        "char": "露",
+        "codes": [
+          "一",
+          "口"
+        ],
+        "keys": [
+          "M",
+          "R"
+        ],
+        "full": "一口 (MR)",
+        "cj_full": "一月口一口 (MBRMR)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【口】(R)",
+        "quickCode": "MR"
+      },
+      {
+        "char": "樹",
+        "codes": [
+          "木",
+          "戈"
+        ],
+        "keys": [
+          "D",
+          "I"
+        ],
+        "full": "木戈 (DI)",
+        "cj_full": "木土廿戈 (DGTI)",
+        "secret": "速成首碼【木】(D) ＋ 尾碼【戈】(I)",
+        "quickCode": "DI"
+      },
+      {
+        "char": "具",
+        "codes": [
+          "月",
+          "金"
+        ],
+        "keys": [
+          "B",
+          "C"
+        ],
+        "full": "月金 (BC)",
+        "cj_full": "月一一金 (BMMC)",
+        "secret": "速成首碼【月】(B) ＋ 尾碼【金】(C)",
+        "quickCode": "BC"
+      },
+      {
+        "char": "圍",
+        "codes": [
+          "田",
+          "手"
+        ],
+        "keys": [
+          "W",
+          "Q"
+        ],
+        "full": "田手 (WQ)",
+        "cj_full": "田木一手 (WDMQ)",
+        "secret": "速成首碼【田】(W) ＋ 尾碼【手】(Q)",
+        "quickCode": "WQ"
+      },
+      {
+        "char": "木",
+        "codes": [
+          "木"
+        ],
+        "keys": [
+          "D"
+        ],
+        "full": "木 (D)",
+        "cj_full": "木 (D)",
+        "secret": "速成首碼【木】(D)",
+        "quickCode": "D"
+      },
+      {
+        "char": "音",
+        "codes": [
+          "卜",
+          "日"
+        ],
+        "keys": [
+          "Y",
+          "A"
+        ],
+        "full": "卜日 (YA)",
+        "cj_full": "卜廿日 (YTA)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【日】(A)",
+        "quickCode": "YA"
+      },
+      {
+        "char": "較",
+        "codes": [
+          "十",
+          "大"
+        ],
+        "keys": [
+          "J",
+          "K"
+        ],
+        "full": "十大 (JK)",
+        "cj_full": "十十卜金大 (JJYCK)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【大】(K)",
+        "quickCode": "JK"
+      }
+    ]
+  },
+  "w12_hw2": {
+    "key": "w12_hw2",
+    "week": "w12",
+    "weekName": "第12周",
+    "hwName": "功課2",
+    "title": "📅 第 12 周 功課 2 (因、比、石、記... 50字)",
+    "words": [
+      {
+        "char": "因",
+        "codes": [
+          "田",
+          "大"
+        ],
+        "keys": [
+          "W",
+          "K"
+        ],
+        "full": "田大 (WK)",
+        "cj_full": "田大 (WK)",
+        "secret": "速成首碼【田】(W) ＋ 尾碼【大】(K)",
+        "quickCode": "WK"
+      },
+      {
+        "char": "比",
+        "codes": [
+          "心",
+          "心"
+        ],
+        "keys": [
+          "P",
+          "P"
+        ],
+        "full": "心心 (PP)",
+        "cj_full": "心心 (PP)",
+        "secret": "速成首碼【心】(P) ＋ 尾碼【心】(P)",
+        "quickCode": "PP"
+      },
+      {
+        "char": "石",
+        "codes": [
+          "一",
+          "口"
+        ],
+        "keys": [
+          "M",
+          "R"
+        ],
+        "full": "一口 (MR)",
+        "cj_full": "一口 (MR)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【口】(R)",
+        "quickCode": "MR"
+      },
+      {
+        "char": "記",
+        "codes": [
+          "卜",
+          "山"
+        ],
+        "keys": [
+          "Y",
+          "U"
+        ],
+        "full": "卜山 (YU)",
+        "cj_full": "卜口尸山 (YRSU)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【山】(U)",
+        "quickCode": "YU"
+      },
+      {
+        "char": "早",
+        "codes": [
+          "日",
+          "十"
+        ],
+        "keys": [
+          "A",
+          "J"
+        ],
+        "full": "日十 (AJ)",
+        "cj_full": "日十 (AJ)",
+        "secret": "速成首碼【日】(A) ＋ 尾碼【十】(J)",
+        "quickCode": "AJ"
+      },
+      {
+        "char": "句",
+        "codes": [
+          "心",
+          "口"
+        ],
+        "keys": [
+          "P",
+          "R"
+        ],
+        "full": "心口 (PR)",
+        "cj_full": "心口 (PR)",
+        "secret": "速成首碼【心】(P) ＋ 尾碼【口】(R)",
+        "quickCode": "PR"
+      },
+      {
+        "char": "吧",
+        "codes": [
+          "口",
+          "山"
+        ],
+        "keys": [
+          "R",
+          "U"
+        ],
+        "full": "口山 (RU)",
+        "cj_full": "口日山 (RAU)",
+        "secret": "速成首碼【口】(R) ＋ 尾碼【山】(U)",
+        "quickCode": "RU"
+      },
+      {
+        "char": "素",
+        "codes": [
+          "手",
+          "火"
+        ],
+        "keys": [
+          "Q",
+          "F"
+        ],
+        "full": "手火 (QF)",
+        "cj_full": "手一女戈火 (QMVIF)",
+        "secret": "速成首碼【手】(Q) ＋ 尾碼【火】(F)",
+        "quickCode": "QF"
+      },
+      {
+        "char": "眾",
+        "codes": [
+          "田",
+          "人"
+        ],
+        "keys": [
+          "W",
+          "O"
+        ],
+        "full": "田人 (WO)",
+        "cj_full": "田中人人人 (WLOOO)",
+        "secret": "速成首碼【田】(W) ＋ 尾碼【人】(O)",
+        "quickCode": "WO"
+      },
+      {
+        "char": "搖",
+        "codes": [
+          "手",
+          "山"
+        ],
+        "keys": [
+          "Q",
+          "U"
+        ],
+        "full": "手山 (QU)",
+        "cj_full": "手月人山 (QBOU)",
+        "secret": "速成首碼【手】(Q) ＋ 尾碼【山】(U)",
+        "quickCode": "QU"
+      },
+      {
+        "char": "紅",
+        "codes": [
+          "女",
+          "一"
+        ],
+        "keys": [
+          "V",
+          "M"
+        ],
+        "full": "女一 (VM)",
+        "cj_full": "女火一 (VFM)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【一】(M)",
+        "quickCode": "VM"
+      },
+      {
+        "char": "紀",
+        "codes": [
+          "女",
+          "山"
+        ],
+        "keys": [
+          "V",
+          "U"
+        ],
+        "full": "女山 (VU)",
+        "cj_full": "女火尸山 (VFSU)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【山】(U)",
+        "quickCode": "VU"
+      },
+      {
+        "char": "法",
+        "codes": [
+          "水",
+          "戈"
+        ],
+        "keys": [
+          "E",
+          "I"
+        ],
+        "full": "水戈 (EI)",
+        "cj_full": "水土戈 (EGI)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【戈】(I)",
+        "quickCode": "EI"
+      },
+      {
+        "char": "白",
+        "codes": [
+          "竹",
+          "日"
+        ],
+        "keys": [
+          "H",
+          "A"
+        ],
+        "full": "竹日 (HA)",
+        "cj_full": "竹日 (HA)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【日】(A)",
+        "quickCode": "HA"
+      },
+      {
+        "char": "雜",
+        "codes": [
+          "卜",
+          "土"
+        ],
+        "keys": [
+          "Y",
+          "G"
+        ],
+        "full": "卜土 (YG)",
+        "cj_full": "卜木人土 (YDOG)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【土】(G)",
+        "quickCode": "YG"
+      },
+      {
+        "char": "近",
+        "codes": [
+          "卜",
+          "中"
+        ],
+        "keys": [
+          "Y",
+          "L"
+        ],
+        "full": "卜中 (YL)",
+        "cj_full": "卜竹一中 (YHML)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【中】(L)",
+        "quickCode": "YL"
+      },
+      {
+        "char": "都",
+        "codes": [
+          "十",
+          "中"
+        ],
+        "keys": [
+          "J",
+          "L"
+        ],
+        "full": "十中 (JL)",
+        "cj_full": "十日弓中 (JANL)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【中】(L)",
+        "quickCode": "JL"
+      },
+      {
+        "char": "免",
+        "codes": [
+          "弓",
+          "山"
+        ],
+        "keys": [
+          "N",
+          "U"
+        ],
+        "full": "弓山 (NU)",
+        "cj_full": "弓日竹山 (NAHU)",
+        "secret": "速成首碼【弓】(N) ＋ 尾碼【山】(U)",
+        "quickCode": "NU"
+      },
+      {
+        "char": "波",
+        "codes": [
+          "水",
+          "水"
+        ],
+        "keys": [
+          "E",
+          "E"
+        ],
+        "full": "水水 (EE)",
+        "cj_full": "水木竹水 (EDHE)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【水】(E)",
+        "quickCode": "EE"
+      },
+      {
+        "char": "此",
+        "codes": [
+          "卜",
+          "心"
+        ],
+        "keys": [
+          "Y",
+          "P"
+        ],
+        "full": "卜心 (YP)",
+        "cj_full": "卜一心 (YMP)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【心】(P)",
+        "quickCode": "YP"
+      },
+      {
+        "char": "結",
+        "codes": [
+          "女",
+          "口"
+        ],
+        "keys": [
+          "V",
+          "R"
+        ],
+        "full": "女口 (VR)",
+        "cj_full": "女火土口 (VFGR)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【口】(R)",
+        "quickCode": "VR"
+      },
+      {
+        "char": "問",
+        "codes": [
+          "日",
+          "口"
+        ],
+        "keys": [
+          "A",
+          "R"
+        ],
+        "full": "日口 (AR)",
+        "cj_full": "日弓口 (ANR)",
+        "secret": "速成首碼【日】(A) ＋ 尾碼【口】(R)",
+        "quickCode": "AR"
+      },
+      {
+        "char": "釋",
+        "codes": [
+          "竹",
+          "十"
+        ],
+        "keys": [
+          "H",
+          "J"
+        ],
+        "full": "竹十 (HJ)",
+        "cj_full": "竹木田中十 (HDWLJ)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【十】(J)",
+        "quickCode": "HJ"
+      },
+      {
+        "char": "事",
+        "codes": [
+          "十",
+          "弓"
+        ],
+        "keys": [
+          "J",
+          "N"
+        ],
+        "full": "十弓 (JN)",
+        "cj_full": "十中中弓 (JLLN)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【弓】(N)",
+        "quickCode": "JN"
+      },
+      {
+        "char": "睡",
+        "codes": [
+          "月",
+          "一"
+        ],
+        "keys": [
+          "B",
+          "M"
+        ],
+        "full": "月一 (BM)",
+        "cj_full": "月山竹十一 (BUHJM)",
+        "secret": "速成首碼【月】(B) ＋ 尾碼【一】(M)",
+        "quickCode": "BM"
+      },
+      {
+        "char": "究",
+        "codes": [
+          "十",
+          "弓"
+        ],
+        "keys": [
+          "J",
+          "N"
+        ],
+        "full": "十弓 (JN)",
+        "cj_full": "十金大弓 (JCKN)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【弓】(N)",
+        "quickCode": "JN"
+      },
+      {
+        "char": "提",
+        "codes": [
+          "手",
+          "人"
+        ],
+        "keys": [
+          "Q",
+          "O"
+        ],
+        "full": "手人 (QO)",
+        "cj_full": "手日一人 (QAMO)",
+        "secret": "速成首碼【手】(Q) ＋ 尾碼【人】(O)",
+        "quickCode": "QO"
+      },
+      {
+        "char": "前",
+        "codes": [
+          "廿",
+          "弓"
+        ],
+        "keys": [
+          "T",
+          "N"
+        ],
+        "full": "廿弓 (TN)",
+        "cj_full": "廿月中弓 (TBLN)",
+        "secret": "速成首碼【廿】(T) ＋ 尾碼【弓】(N)",
+        "quickCode": "TN"
+      },
+      {
+        "char": "整",
+        "codes": [
+          "木",
+          "一"
+        ],
+        "keys": [
+          "D",
+          "M"
+        ],
+        "full": "木一 (DM)",
+        "cj_full": "木大一卜一 (DKMYM)",
+        "secret": "速成首碼【木】(D) ＋ 尾碼【一】(M)",
+        "quickCode": "DM"
+      },
+      {
+        "char": "餐",
+        "codes": [
+          "卜",
+          "女"
+        ],
+        "keys": [
+          "Y",
+          "V"
+        ],
+        "full": "卜女 (YV)",
+        "cj_full": "卜水人戈女 (YEOIV)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【女】(V)",
+        "quickCode": "YV"
+      },
+      {
+        "char": "雨",
+        "codes": [
+          "一",
+          "卜"
+        ],
+        "keys": [
+          "M",
+          "Y"
+        ],
+        "full": "一卜 (MY)",
+        "cj_full": "一中月卜 (MLBY)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【卜】(Y)",
+        "quickCode": "MY"
+      },
+      {
+        "char": "亞",
+        "codes": [
+          "一",
+          "一"
+        ],
+        "keys": [
+          "M",
+          "M"
+        ],
+        "full": "一一 (MM)",
+        "cj_full": "一中中一 (MLLM)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【一】(M)",
+        "quickCode": "MM"
+      },
+      {
+        "char": "骨",
+        "codes": [
+          "月",
+          "月"
+        ],
+        "keys": [
+          "B",
+          "B"
+        ],
+        "full": "月月 (BB)",
+        "cj_full": "月月月 (BBB)",
+        "secret": "速成首碼【月】(B) ＋ 尾碼【月】(B)",
+        "quickCode": "BB"
+      },
+      {
+        "char": "貴",
+        "codes": [
+          "中",
+          "金"
+        ],
+        "keys": [
+          "L",
+          "C"
+        ],
+        "full": "中金 (LC)",
+        "cj_full": "中一月山金 (LMBUC)",
+        "secret": "速成首碼【中】(L) ＋ 尾碼【金】(C)",
+        "quickCode": "LC"
+      },
+      {
+        "char": "被",
+        "codes": [
+          "中",
+          "水"
+        ],
+        "keys": [
+          "L",
+          "E"
+        ],
+        "full": "中水 (LE)",
+        "cj_full": "中木竹水 (LDHE)",
+        "secret": "速成首碼【中】(L) ＋ 尾碼【水】(E)",
+        "quickCode": "LE"
+      },
+      {
+        "char": "夜",
+        "codes": [
+          "卜",
+          "大"
+        ],
+        "keys": [
+          "Y",
+          "K"
+        ],
+        "full": "卜大 (YK)",
+        "cj_full": "卜人弓大 (YONK)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【大】(K)",
+        "quickCode": "YK"
+      },
+      {
+        "char": "麗",
+        "codes": [
+          "一",
+          "心"
+        ],
+        "keys": [
+          "M",
+          "P"
+        ],
+        "full": "一心 (MP)",
+        "cj_full": "一一月月心 (MMBBP)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【心】(P)",
+        "quickCode": "MP"
+      },
+      {
+        "char": "受",
+        "codes": [
+          "月",
+          "水"
+        ],
+        "keys": [
+          "B",
+          "E"
+        ],
+        "full": "月水 (BE)",
+        "cj_full": "月月水 (BBE)",
+        "secret": "速成首碼【月】(B) ＋ 尾碼【水】(E)",
+        "quickCode": "BE"
+      },
+      {
+        "char": "堅",
+        "codes": [
+          "尸",
+          "土"
+        ],
+        "keys": [
+          "S",
+          "G"
+        ],
+        "full": "尸土 (SG)",
+        "cj_full": "尸水土 (SEG)",
+        "secret": "速成首碼【尸】(S) ＋ 尾碼【土】(G)",
+        "quickCode": "SG"
+      },
+      {
+        "char": "管",
+        "codes": [
+          "竹",
+          "口"
+        ],
+        "keys": [
+          "H",
+          "R"
+        ],
+        "full": "竹口 (HR)",
+        "cj_full": "竹十口口 (HJRR)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【口】(R)",
+        "quickCode": "HR"
+      },
+      {
+        "char": "擔",
+        "codes": [
+          "手",
+          "口"
+        ],
+        "keys": [
+          "Q",
+          "R"
+        ],
+        "full": "手口 (QR)",
+        "cj_full": "手弓金口 (QNCR)",
+        "secret": "速成首碼【手】(Q) ＋ 尾碼【口】(R)",
+        "quickCode": "QR"
+      },
+      {
+        "char": "脫",
+        "codes": [
+          "月",
+          "山"
+        ],
+        "keys": [
+          "B",
+          "U"
+        ],
+        "full": "月山 (BU)",
+        "cj_full": "月金口山 (BCRU)",
+        "secret": "速成首碼【月】(B) ＋ 尾碼【山】(U)",
+        "quickCode": "BU"
+      },
+      {
+        "char": "臨",
+        "codes": [
+          "尸",
+          "口"
+        ],
+        "keys": [
+          "S",
+          "R"
+        ],
+        "full": "尸口 (SR)",
+        "cj_full": "尸中人口口 (SLORR)",
+        "secret": "速成首碼【尸】(S) ＋ 尾碼【口】(R)",
+        "quickCode": "SR"
+      },
+      {
+        "char": "投",
+        "codes": [
+          "手",
+          "水"
+        ],
+        "keys": [
+          "Q",
+          "E"
+        ],
+        "full": "手水 (QE)",
+        "cj_full": "手竹弓水 (QHNE)",
+        "secret": "速成首碼【手】(Q) ＋ 尾碼【水】(E)",
+        "quickCode": "QE"
+      },
+      {
+        "char": "證",
+        "codes": [
+          "卜",
+          "廿"
+        ],
+        "keys": [
+          "Y",
+          "T"
+        ],
+        "full": "卜廿 (YT)",
+        "cj_full": "卜口弓人廿 (YRNOT)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【廿】(T)",
+        "quickCode": "YT"
+      },
+      {
+        "char": "以",
+        "codes": [
+          "女",
+          "人"
+        ],
+        "keys": [
+          "V",
+          "O"
+        ],
+        "full": "女人 (VO)",
+        "cj_full": "女戈人 (VIO)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【人】(O)",
+        "quickCode": "VO"
+      },
+      {
+        "char": "育",
+        "codes": [
+          "卜",
+          "月"
+        ],
+        "keys": [
+          "Y",
+          "B"
+        ],
+        "full": "卜月 (YB)",
+        "cj_full": "卜戈月 (YIB)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【月】(B)",
+        "quickCode": "YB"
+      },
+      {
+        "char": "案",
+        "codes": [
+          "十",
+          "木"
+        ],
+        "keys": [
+          "J",
+          "D"
+        ],
+        "full": "十木 (JD)",
+        "cj_full": "十女木 (JVD)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【木】(D)",
+        "quickCode": "JD"
+      },
+      {
+        "char": "調",
+        "codes": [
+          "卜",
+          "口"
+        ],
+        "keys": [
+          "Y",
+          "R"
+        ],
+        "full": "卜口 (YR)",
+        "cj_full": "卜口月土口 (YRBGR)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【口】(R)",
+        "quickCode": "YR"
+      },
+      {
+        "char": "也",
+        "codes": [
+          "心",
+          "木"
+        ],
+        "keys": [
+          "P",
+          "D"
+        ],
+        "full": "心木 (PD)",
+        "cj_full": "心木 (PD)",
+        "secret": "速成首碼【心】(P) ＋ 尾碼【木】(D)",
+        "quickCode": "PD"
+      }
+    ]
+  },
+  "w12_hw3": {
+    "key": "w12_hw3",
+    "week": "w12",
+    "weekName": "第12周",
+    "hwName": "功課3",
+    "title": "📅 第 12 周 功課 3 (史、幾、雲、冷... 50字)",
+    "words": [
+      {
+        "char": "史",
+        "codes": [
+          "中",
+          "大"
+        ],
+        "keys": [
+          "L",
+          "K"
+        ],
+        "full": "中大 (LK)",
+        "cj_full": "中大 (LK)",
+        "secret": "速成首碼【中】(L) ＋ 尾碼【大】(K)",
+        "quickCode": "LK"
+      },
+      {
+        "char": "幾",
+        "codes": [
+          "女",
+          "戈"
+        ],
+        "keys": [
+          "V",
+          "I"
+        ],
+        "full": "女戈 (VI)",
+        "cj_full": "女戈竹戈 (VIHI)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【戈】(I)",
+        "quickCode": "VI"
+      },
+      {
+        "char": "雲",
+        "codes": [
+          "一",
+          "戈"
+        ],
+        "keys": [
+          "M",
+          "I"
+        ],
+        "full": "一戈 (MI)",
+        "cj_full": "一月一一戈 (MBMMI)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【戈】(I)",
+        "quickCode": "MI"
+      },
+      {
+        "char": "冷",
+        "codes": [
+          "戈",
+          "戈"
+        ],
+        "keys": [
+          "I",
+          "I"
+        ],
+        "full": "戈戈 (II)",
+        "cj_full": "戈一人一戈 (IMOMI)",
+        "secret": "速成首碼【戈】(I) ＋ 尾碼【戈】(I)",
+        "quickCode": "II"
+      },
+      {
+        "char": "亮",
+        "codes": [
+          "卜",
+          "山"
+        ],
+        "keys": [
+          "Y",
+          "U"
+        ],
+        "full": "卜山 (YU)",
+        "cj_full": "卜口月山 (YRBU)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【山】(U)",
+        "quickCode": "YU"
+      },
+      {
+        "char": "床",
+        "codes": [
+          "戈",
+          "木"
+        ],
+        "keys": [
+          "I",
+          "D"
+        ],
+        "full": "戈木 (ID)",
+        "cj_full": "戈木 (ID)",
+        "secret": "速成首碼【戈】(I) ＋ 尾碼【木】(D)",
+        "quickCode": "ID"
+      },
+      {
+        "char": "今",
+        "codes": [
+          "人",
+          "弓"
+        ],
+        "keys": [
+          "O",
+          "N"
+        ],
+        "full": "人弓 (ON)",
+        "cj_full": "人戈弓 (OIN)",
+        "secret": "速成首碼【人】(O) ＋ 尾碼【弓】(N)",
+        "quickCode": "ON"
+      },
+      {
+        "char": "息",
+        "codes": [
+          "竹",
+          "心"
+        ],
+        "keys": [
+          "H",
+          "P"
+        ],
+        "full": "竹心 (HP)",
+        "cj_full": "竹山心 (HUP)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【心】(P)",
+        "quickCode": "HP"
+      },
+      {
+        "char": "查",
+        "codes": [
+          "木",
+          "一"
+        ],
+        "keys": [
+          "D",
+          "M"
+        ],
+        "full": "木一 (DM)",
+        "cj_full": "木日一 (DAM)",
+        "secret": "速成首碼【木】(D) ＋ 尾碼【一】(M)",
+        "quickCode": "DM"
+      },
+      {
+        "char": "算",
+        "codes": [
+          "竹",
+          "廿"
+        ],
+        "keys": [
+          "H",
+          "T"
+        ],
+        "full": "竹廿 (HT)",
+        "cj_full": "竹月山廿 (HBUT)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【廿】(T)",
+        "quickCode": "HT"
+      },
+      {
+        "char": "游",
+        "codes": [
+          "水",
+          "木"
+        ],
+        "keys": [
+          "E",
+          "D"
+        ],
+        "full": "水木 (ED)",
+        "cj_full": "水卜尸木 (EYSD)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【木】(D)",
+        "quickCode": "ED"
+      },
+      {
+        "char": "持",
+        "codes": [
+          "手",
+          "戈"
+        ],
+        "keys": [
+          "Q",
+          "I"
+        ],
+        "full": "手戈 (QI)",
+        "cj_full": "手土木戈 (QGDI)",
+        "secret": "速成首碼【手】(Q) ＋ 尾碼【戈】(I)",
+        "quickCode": "QI"
+      },
+      {
+        "char": "加",
+        "codes": [
+          "大",
+          "口"
+        ],
+        "keys": [
+          "K",
+          "R"
+        ],
+        "full": "大口 (KR)",
+        "cj_full": "大尸口 (KSR)",
+        "secret": "速成首碼【大】(K) ＋ 尾碼【口】(R)",
+        "quickCode": "KR"
+      },
+      {
+        "char": "軍",
+        "codes": [
+          "月",
+          "十"
+        ],
+        "keys": [
+          "B",
+          "J"
+        ],
+        "full": "月十 (BJ)",
+        "cj_full": "月十田十 (BJWJ)",
+        "secret": "速成首碼【月】(B) ＋ 尾碼【十】(J)",
+        "quickCode": "BJ"
+      },
+      {
+        "char": "陽",
+        "codes": [
+          "弓",
+          "竹"
+        ],
+        "keys": [
+          "N",
+          "H"
+        ],
+        "full": "弓竹 (NH)",
+        "cj_full": "弓中日一竹 (NLAMH)",
+        "secret": "速成首碼【弓】(N) ＋ 尾碼【竹】(H)",
+        "quickCode": "NH"
+      },
+      {
+        "char": "保",
+        "codes": [
+          "人",
+          "木"
+        ],
+        "keys": [
+          "O",
+          "D"
+        ],
+        "full": "人木 (OD)",
+        "cj_full": "人口木 (ORD)",
+        "secret": "速成首碼【人】(O) ＋ 尾碼【木】(D)",
+        "quickCode": "OD"
+      },
+      {
+        "char": "落",
+        "codes": [
+          "廿",
+          "口"
+        ],
+        "keys": [
+          "T",
+          "R"
+        ],
+        "full": "廿口 (TR)",
+        "cj_full": "廿水竹口 (TEHR)",
+        "secret": "速成首碼【廿】(T) ＋ 尾碼【口】(R)",
+        "quickCode": "TR"
+      },
+      {
+        "char": "足",
+        "codes": [
+          "口",
+          "人"
+        ],
+        "keys": [
+          "R",
+          "O"
+        ],
+        "full": "口人 (RO)",
+        "cj_full": "口卜人 (RYO)",
+        "secret": "速成首碼【口】(R) ＋ 尾碼【人】(O)",
+        "quickCode": "RO"
+      },
+      {
+        "char": "典",
+        "codes": [
+          "廿",
+          "金"
+        ],
+        "keys": [
+          "T",
+          "C"
+        ],
+        "full": "廿金 (TC)",
+        "cj_full": "廿月金 (TBC)",
+        "secret": "速成首碼【廿】(T) ＋ 尾碼【金】(C)",
+        "quickCode": "TC"
+      },
+      {
+        "char": "顧",
+        "codes": [
+          "竹",
+          "金"
+        ],
+        "keys": [
+          "H",
+          "C"
+        ],
+        "full": "竹金 (HC)",
+        "cj_full": "一土一月金 (MGMBC)",
+        "secret": "顧：竹金 (HC)",
+        "quickCode": "MC",
+        "fullCode": "HGMBC"
+      },
+      {
+        "char": "之",
+        "codes": [
+          "戈",
+          "人"
+        ],
+        "keys": [
+          "I",
+          "O"
+        ],
+        "full": "戈人 (IO)",
+        "cj_full": "戈弓人 (INO)",
+        "secret": "速成首碼【戈】(I) ＋ 尾碼【人】(O)",
+        "quickCode": "IO"
+      },
+      {
+        "char": "制",
+        "codes": [
+          "竹",
+          "弓"
+        ],
+        "keys": [
+          "H",
+          "N"
+        ],
+        "full": "竹弓 (HN)",
+        "cj_full": "竹月中弓 (HBLN)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【弓】(N)",
+        "quickCode": "HN"
+      },
+      {
+        "char": "吉",
+        "codes": [
+          "土",
+          "口"
+        ],
+        "keys": [
+          "G",
+          "R"
+        ],
+        "full": "土口 (GR)",
+        "cj_full": "土口 (GR)",
+        "secret": "速成首碼【土】(G) ＋ 尾碼【口】(R)",
+        "quickCode": "GR"
+      },
+      {
+        "char": "揮",
+        "codes": [
+          "手",
+          "十"
+        ],
+        "keys": [
+          "Q",
+          "J"
+        ],
+        "full": "手十 (QJ)",
+        "cj_full": "手月十十 (QBJJ)",
+        "secret": "速成首碼【手】(Q) ＋ 尾碼【十】(J)",
+        "quickCode": "QJ"
+      },
+      {
+        "char": "河",
+        "codes": [
+          "水",
+          "口"
+        ],
+        "keys": [
+          "E",
+          "R"
+        ],
+        "full": "水口 (ER)",
+        "cj_full": "水一弓口 (EMNR)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【口】(R)",
+        "quickCode": "ER"
+      },
+      {
+        "char": "府",
+        "codes": [
+          "戈",
+          "戈"
+        ],
+        "keys": [
+          "I",
+          "I"
+        ],
+        "full": "戈戈 (II)",
+        "cj_full": "戈人木戈 (IODI)",
+        "secret": "速成首碼【戈】(I) ＋ 尾碼【戈】(I)",
+        "quickCode": "II"
+      },
+      {
+        "char": "哪",
+        "codes": [
+          "口",
+          "中"
+        ],
+        "keys": [
+          "R",
+          "L"
+        ],
+        "full": "口中 (RL)",
+        "cj_full": "口尸手中 (RSQL)",
+        "secret": "速成首碼【口】(R) ＋ 尾碼【中】(L)",
+        "quickCode": "RL"
+      },
+      {
+        "char": "院",
+        "codes": [
+          "弓",
+          "山"
+        ],
+        "keys": [
+          "N",
+          "U"
+        ],
+        "full": "弓山 (NU)",
+        "cj_full": "弓中十一山 (NLJMU)",
+        "secret": "速成首碼【弓】(N) ＋ 尾碼【山】(U)",
+        "quickCode": "NU"
+      },
+      {
+        "char": "福",
+        "codes": [
+          "戈",
+          "田"
+        ],
+        "keys": [
+          "I",
+          "W"
+        ],
+        "full": "戈田 (IW)",
+        "cj_full": "戈火一口田 (IFMRW)",
+        "secret": "速成首碼【戈】(I) ＋ 尾碼【田】(W)",
+        "quickCode": "IW"
+      },
+      {
+        "char": "激",
+        "codes": [
+          "水",
+          "大"
+        ],
+        "keys": [
+          "E",
+          "K"
+        ],
+        "full": "水大 (EK)",
+        "cj_full": "水竹尸大 (EHSK)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【大】(K)",
+        "quickCode": "EK"
+      },
+      {
+        "char": "治",
+        "codes": [
+          "水",
+          "口"
+        ],
+        "keys": [
+          "E",
+          "R"
+        ],
+        "full": "水口 (ER)",
+        "cj_full": "水戈口 (EIR)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【口】(R)",
+        "quickCode": "ER"
+      },
+      {
+        "char": "禍",
+        "codes": [
+          "戈",
+          "口"
+        ],
+        "keys": [
+          "I",
+          "R"
+        ],
+        "full": "戈口 (IR)",
+        "cj_full": "戈火月月口 (IFBBR)",
+        "secret": "速成首碼【戈】(I) ＋ 尾碼【口】(R)",
+        "quickCode": "IR"
+      },
+      {
+        "char": "姐",
+        "codes": [
+          "女",
+          "一"
+        ],
+        "keys": [
+          "V",
+          "M"
+        ],
+        "full": "女一 (VM)",
+        "cj_full": "女月一 (VBM)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【一】(M)",
+        "quickCode": "VM"
+      },
+      {
+        "char": "即",
+        "codes": [
+          "日",
+          "中"
+        ],
+        "keys": [
+          "A",
+          "L"
+        ],
+        "full": "日中 (AL)",
+        "cj_full": "日戈尸中 (AISL)",
+        "secret": "速成首碼【日】(A) ＋ 尾碼【中】(L)",
+        "quickCode": "AL"
+      },
+      {
+        "char": "洲",
+        "codes": [
+          "水",
+          "中"
+        ],
+        "keys": [
+          "E",
+          "L"
+        ],
+        "full": "水中 (EL)",
+        "cj_full": "水戈中中 (EILL)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【中】(L)",
+        "quickCode": "EL"
+      },
+      {
+        "char": "是",
+        "codes": [
+          "日",
+          "人"
+        ],
+        "keys": [
+          "A",
+          "O"
+        ],
+        "full": "日人 (AO)",
+        "cj_full": "日一卜人 (AMYO)",
+        "secret": "速成首碼【日】(A) ＋ 尾碼【人】(O)",
+        "quickCode": "AO"
+      },
+      {
+        "char": "委",
+        "codes": [
+          "竹",
+          "女"
+        ],
+        "keys": [
+          "H",
+          "V"
+        ],
+        "full": "竹女 (HV)",
+        "cj_full": "竹木女 (HDV)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【女】(V)",
+        "quickCode": "HV"
+      },
+      {
+        "char": "公",
+        "codes": [
+          "金",
+          "戈"
+        ],
+        "keys": [
+          "C",
+          "I"
+        ],
+        "full": "金戈 (CI)",
+        "cj_full": "金戈 (CI)",
+        "secret": "速成首碼【金】(C) ＋ 尾碼【戈】(I)",
+        "quickCode": "CI"
+      },
+      {
+        "char": "副",
+        "codes": [
+          "一",
+          "弓"
+        ],
+        "keys": [
+          "M",
+          "N"
+        ],
+        "full": "一弓 (MN)",
+        "cj_full": "一田中弓 (MWLN)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【弓】(N)",
+        "quickCode": "MN"
+      },
+      {
+        "char": "嚴",
+        "codes": [
+          "口",
+          "大"
+        ],
+        "keys": [
+          "R",
+          "K"
+        ],
+        "full": "口大 (RK)",
+        "cj_full": "口口一一大 (RRMMK)",
+        "secret": "速成首碼【口】(R) ＋ 尾碼【大】(K)",
+        "quickCode": "RK"
+      },
+      {
+        "char": "達",
+        "codes": [
+          "卜",
+          "手"
+        ],
+        "keys": [
+          "Y",
+          "Q"
+        ],
+        "full": "卜手 (YQ)",
+        "cj_full": "卜土廿手 (YGTQ)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【手】(Q)",
+        "quickCode": "YQ"
+      },
+      {
+        "char": "功",
+        "codes": [
+          "一",
+          "尸"
+        ],
+        "keys": [
+          "M",
+          "S"
+        ],
+        "full": "一尸 (MS)",
+        "cj_full": "一大尸 (MKS)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【尸】(S)",
+        "quickCode": "MS"
+      },
+      {
+        "char": "商",
+        "codes": [
+          "卜",
+          "口"
+        ],
+        "keys": [
+          "Y",
+          "R"
+        ],
+        "full": "卜口 (YR)",
+        "cj_full": "卜金月口 (YCBR)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【口】(R)",
+        "quickCode": "YR"
+      },
+      {
+        "char": "斯",
+        "codes": [
+          "廿",
+          "中"
+        ],
+        "keys": [
+          "T",
+          "L"
+        ],
+        "full": "廿中 (TL)",
+        "cj_full": "廿金竹一中 (TCHML)",
+        "secret": "速成首碼【廿】(T) ＋ 尾碼【中】(L)",
+        "quickCode": "TL"
+      },
+      {
+        "char": "批",
+        "codes": [
+          "手",
+          "心"
+        ],
+        "keys": [
+          "Q",
+          "P"
+        ],
+        "full": "手心 (QP)",
+        "cj_full": "手心心 (QPP)",
+        "secret": "速成首碼【手】(Q) ＋ 尾碼【心】(P)",
+        "quickCode": "QP"
+      },
+      {
+        "char": "休",
+        "codes": [
+          "人",
+          "木"
+        ],
+        "keys": [
+          "O",
+          "D"
+        ],
+        "full": "人木 (OD)",
+        "cj_full": "人木 (OD)",
+        "secret": "速成首碼【人】(O) ＋ 尾碼【木】(D)",
+        "quickCode": "OD"
+      },
+      {
+        "char": "勝",
+        "codes": [
+          "月",
+          "尸"
+        ],
+        "keys": [
+          "B",
+          "S"
+        ],
+        "full": "月尸 (BS)",
+        "cj_full": "月火人尸 (BFOS)",
+        "secret": "速成首碼【月】(B) ＋ 尾碼【尸】(S)",
+        "quickCode": "BS"
+      },
+      {
+        "char": "希",
+        "codes": [
+          "大",
+          "月"
+        ],
+        "keys": [
+          "K",
+          "B"
+        ],
+        "full": "大月 (KB)",
+        "cj_full": "大大中月 (KKLB)",
+        "secret": "速成首碼【大】(K) ＋ 尾碼【月】(B)",
+        "quickCode": "KB"
+      },
+      {
+        "char": "差",
+        "codes": [
+          "廿",
+          "一"
+        ],
+        "keys": [
+          "T",
+          "M"
+        ],
+        "full": "廿一 (TM)",
+        "cj_full": "廿土竹一 (TGHM)",
+        "secret": "速成首碼【廿】(T) ＋ 尾碼【一】(M)",
+        "quickCode": "TM"
+      },
+      {
+        "char": "些",
+        "codes": [
+          "卜",
+          "一"
+        ],
+        "keys": [
+          "Y",
+          "M"
+        ],
+        "full": "卜一 (YM)",
+        "cj_full": "卜心一一 (YPMM)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【一】(M)",
+        "quickCode": "YM"
+      }
+    ]
+  },
+  "w12_hw4": {
+    "key": "w12_hw4",
+    "week": "w12",
+    "weekName": "第12周",
+    "hwName": "功課4",
+    "title": "📅 第 12 周 功課 4 (並、武、護、須... 50字)",
+    "words": [
+      {
+        "char": "並",
+        "codes": [
+          "廿",
+          "金"
+        ],
+        "keys": [
+          "T",
+          "C"
+        ],
+        "full": "廿金 (TC)",
+        "cj_full": "廿廿金 (TTC)",
+        "secret": "速成首碼【廿】(T) ＋ 尾碼【金】(C)",
+        "quickCode": "TC"
+      },
+      {
+        "char": "武",
+        "codes": [
+          "一",
+          "一"
+        ],
+        "keys": [
+          "M",
+          "M"
+        ],
+        "full": "一一 (MM)",
+        "cj_full": "一心卜中一 (MPYLM)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【一】(M)",
+        "quickCode": "MM"
+      },
+      {
+        "char": "護",
+        "codes": [
+          "卜",
+          "水"
+        ],
+        "keys": [
+          "Y",
+          "E"
+        ],
+        "full": "卜水 (YE)",
+        "cj_full": "卜口廿人水 (YRTOE)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【水】(E)",
+        "quickCode": "YE"
+      },
+      {
+        "char": "須",
+        "codes": [
+          "竹",
+          "金"
+        ],
+        "keys": [
+          "H",
+          "C"
+        ],
+        "full": "竹金 (HC)",
+        "cj_full": "竹竹一月金 (HHMBC)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【金】(C)",
+        "quickCode": "HC"
+      },
+      {
+        "char": "組",
+        "codes": [
+          "女",
+          "一"
+        ],
+        "keys": [
+          "V",
+          "M"
+        ],
+        "full": "女一 (VM)",
+        "cj_full": "女火月一 (VFBM)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【一】(M)",
+        "quickCode": "VM"
+      },
+      {
+        "char": "旅",
+        "codes": [
+          "卜",
+          "女"
+        ],
+        "keys": [
+          "Y",
+          "V"
+        ],
+        "full": "卜女 (YV)",
+        "cj_full": "卜尸人竹女 (YSOHV)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【女】(V)",
+        "quickCode": "YV"
+      },
+      {
+        "char": "洗",
+        "codes": [
+          "水",
+          "山"
+        ],
+        "keys": [
+          "E",
+          "U"
+        ],
+        "full": "水山 (EU)",
+        "cj_full": "水竹土山 (EHGU)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【山】(U)",
+        "quickCode": "EU"
+      },
+      {
+        "char": "翻",
+        "codes": [
+          "竹",
+          "一"
+        ],
+        "keys": [
+          "H",
+          "M"
+        ],
+        "full": "竹一 (HM)",
+        "cj_full": "竹田尸一一 (HWSMM)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【一】(M)",
+        "quickCode": "HM"
+      },
+      {
+        "char": "醫",
+        "codes": [
+          "尸",
+          "田"
+        ],
+        "keys": [
+          "S",
+          "W"
+        ],
+        "full": "尸田 (SW)",
+        "cj_full": "尸水一金田 (SEMCW)",
+        "secret": "速成首碼【尸】(S) ＋ 尾碼【田】(W)",
+        "quickCode": "SW"
+      },
+      {
+        "char": "果",
+        "codes": [
+          "田",
+          "木"
+        ],
+        "keys": [
+          "W",
+          "D"
+        ],
+        "full": "田木 (WD)",
+        "cj_full": "田木 (WD)",
+        "secret": "速成首碼【田】(W) ＋ 尾碼【木】(D)",
+        "quickCode": "WD"
+      },
+      {
+        "char": "言",
+        "codes": [
+          "卜",
+          "口"
+        ],
+        "keys": [
+          "Y",
+          "R"
+        ],
+        "full": "卜口 (YR)",
+        "cj_full": "卜一一口 (YMMR)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【口】(R)",
+        "quickCode": "YR"
+      },
+      {
+        "char": "您",
+        "codes": [
+          "人",
+          "心"
+        ],
+        "keys": [
+          "O",
+          "P"
+        ],
+        "full": "人心 (OP)",
+        "cj_full": "人火心 (OFP)",
+        "secret": "速成首碼【人】(O) ＋ 尾碼【心】(P)",
+        "quickCode": "OP"
+      },
+      {
+        "char": "島",
+        "codes": [
+          "竹",
+          "山"
+        ],
+        "keys": [
+          "H",
+          "U"
+        ],
+        "full": "竹山 (HU)",
+        "cj_full": "竹日卜山 (HAYU)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【山】(U)",
+        "quickCode": "HU"
+      },
+      {
+        "char": "化",
+        "codes": [
+          "人",
+          "心"
+        ],
+        "keys": [
+          "O",
+          "P"
+        ],
+        "full": "人心 (OP)",
+        "cj_full": "人心 (OP)",
+        "secret": "速成首碼【人】(O) ＋ 尾碼【心】(P)",
+        "quickCode": "OP"
+      },
+      {
+        "char": "名",
+        "codes": [
+          "弓",
+          "口"
+        ],
+        "keys": [
+          "N",
+          "R"
+        ],
+        "full": "弓口 (NR)",
+        "cj_full": "弓戈口 (NIR)",
+        "secret": "速成首碼【弓】(N) ＋ 尾碼【口】(R)",
+        "quickCode": "NR"
+      },
+      {
+        "char": "怎",
+        "codes": [
+          "竹",
+          "心"
+        ],
+        "keys": [
+          "H",
+          "P"
+        ],
+        "full": "竹心 (HP)",
+        "cj_full": "人尸心 (OSP)",
+        "secret": "怎：竹心 (HP)",
+        "quickCode": "OP",
+        "fullCode": "HSP"
+      },
+      {
+        "char": "求",
+        "codes": [
+          "戈",
+          "水"
+        ],
+        "keys": [
+          "I",
+          "E"
+        ],
+        "full": "戈水 (IE)",
+        "cj_full": "戈十水 (IJE)",
+        "secret": "速成首碼【戈】(I) ＋ 尾碼【水】(E)",
+        "quickCode": "IE"
+      },
+      {
+        "char": "朋",
+        "codes": [
+          "月",
+          "月"
+        ],
+        "keys": [
+          "B",
+          "B"
+        ],
+        "full": "月月 (BB)",
+        "cj_full": "月月 (BB)",
+        "secret": "速成首碼【月】(B) ＋ 尾碼【月】(B)",
+        "quickCode": "BB"
+      },
+      {
+        "char": "忽",
+        "codes": [
+          "心",
+          "心"
+        ],
+        "keys": [
+          "P",
+          "P"
+        ],
+        "full": "心心 (PP)",
+        "cj_full": "心竹心 (PHP)",
+        "secret": "速成首碼【心】(P) ＋ 尾碼【心】(P)",
+        "quickCode": "PP"
+      },
+      {
+        "char": "活",
+        "codes": [
+          "水",
+          "口"
+        ],
+        "keys": [
+          "E",
+          "R"
+        ],
+        "full": "水口 (ER)",
+        "cj_full": "水竹十口 (EHJR)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【口】(R)",
+        "quickCode": "ER"
+      },
+      {
+        "char": "烈",
+        "codes": [
+          "一",
+          "火"
+        ],
+        "keys": [
+          "M",
+          "F"
+        ],
+        "full": "一火 (MF)",
+        "cj_full": "一弓火 (MNF)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【火】(F)",
+        "quickCode": "MF"
+      },
+      {
+        "char": "錢",
+        "codes": [
+          "金",
+          "戈"
+        ],
+        "keys": [
+          "C",
+          "I"
+        ],
+        "full": "金戈 (CI)",
+        "cj_full": "金戈戈 (CII)",
+        "secret": "速成首碼【金】(C) ＋ 尾碼【戈】(I)",
+        "quickCode": "CI"
+      },
+      {
+        "char": "窗",
+        "codes": [
+          "十",
+          "大"
+        ],
+        "keys": [
+          "J",
+          "K"
+        ],
+        "full": "十大 (JK)",
+        "cj_full": "十金竹田大 (JCHWK)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【大】(K)",
+        "quickCode": "JK"
+      },
+      {
+        "char": "得",
+        "codes": [
+          "竹",
+          "戈"
+        ],
+        "keys": [
+          "H",
+          "I"
+        ],
+        "full": "竹戈 (HI)",
+        "cj_full": "竹人日一戈 (HOAMI)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【戈】(I)",
+        "quickCode": "HI"
+      },
+      {
+        "char": "洋",
+        "codes": [
+          "水",
+          "手"
+        ],
+        "keys": [
+          "E",
+          "Q"
+        ],
+        "full": "水手 (EQ)",
+        "cj_full": "水廿手 (ETQ)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【手】(Q)",
+        "quickCode": "EQ"
+      },
+      {
+        "char": "在",
+        "codes": [
+          "大",
+          "土"
+        ],
+        "keys": [
+          "K",
+          "G"
+        ],
+        "full": "大土 (KG)",
+        "cj_full": "大中土 (KLG)",
+        "secret": "速成首碼【大】(K) ＋ 尾碼【土】(G)",
+        "quickCode": "KG"
+      },
+      {
+        "char": "全",
+        "codes": [
+          "人",
+          "土"
+        ],
+        "keys": [
+          "O",
+          "G"
+        ],
+        "full": "人土 (OG)",
+        "cj_full": "人一土 (OMG)",
+        "secret": "速成首碼【人】(O) ＋ 尾碼【土】(G)",
+        "quickCode": "OG"
+      },
+      {
+        "char": "為",
+        "codes": [
+          "戈",
+          "火"
+        ],
+        "keys": [
+          "I",
+          "F"
+        ],
+        "full": "戈火 (IF)",
+        "cj_full": "戈大弓火 (IKNF)",
+        "secret": "速成首碼【戈】(I) ＋ 尾碼【火】(F)",
+        "quickCode": "IF"
+      },
+      {
+        "char": "將",
+        "codes": [
+          "女",
+          "戈"
+        ],
+        "keys": [
+          "V",
+          "I"
+        ],
+        "full": "女戈 (VI)",
+        "cj_full": "女一月木戈 (VMBDI)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【戈】(I)",
+        "quickCode": "VI"
+      },
+      {
+        "char": "仍",
+        "codes": [
+          "人",
+          "尸"
+        ],
+        "keys": [
+          "O",
+          "S"
+        ],
+        "full": "人尸 (OS)",
+        "cj_full": "人弓竹尸 (ONHS)",
+        "secret": "速成首碼【人】(O) ＋ 尾碼【尸】(S)",
+        "quickCode": "OS"
+      },
+      {
+        "char": "機",
+        "codes": [
+          "木",
+          "戈"
+        ],
+        "keys": [
+          "D",
+          "I"
+        ],
+        "full": "木戈 (DI)",
+        "cj_full": "木女戈戈 (DVII)",
+        "secret": "速成首碼【木】(D) ＋ 尾碼【戈】(I)",
+        "quickCode": "DI"
+      },
+      {
+        "char": "愛",
+        "codes": [
+          "月",
+          "水"
+        ],
+        "keys": [
+          "B",
+          "E"
+        ],
+        "full": "月水 (BE)",
+        "cj_full": "月月心水 (BBPE)",
+        "secret": "速成首碼【月】(B) ＋ 尾碼【水】(E)",
+        "quickCode": "BE"
+      },
+      {
+        "char": "爸",
+        "codes": [
+          "金",
+          "山"
+        ],
+        "keys": [
+          "C",
+          "U"
+        ],
+        "full": "金山 (CU)",
+        "cj_full": "金大日山 (CKAU)",
+        "secret": "速成首碼【金】(C) ＋ 尾碼【山】(U)",
+        "quickCode": "CU"
+      },
+      {
+        "char": "塞",
+        "codes": [
+          "十",
+          "土"
+        ],
+        "keys": [
+          "J",
+          "G"
+        ],
+        "full": "十土 (JG)",
+        "cj_full": "十廿金土 (JTCG)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【土】(G)",
+        "quickCode": "JG"
+      },
+      {
+        "char": "解",
+        "codes": [
+          "弓",
+          "手"
+        ],
+        "keys": [
+          "N",
+          "Q"
+        ],
+        "full": "弓手 (NQ)",
+        "cj_full": "弓月尸竹手 (NBSHQ)",
+        "secret": "速成首碼【弓】(N) ＋ 尾碼【手】(Q)",
+        "quickCode": "NQ"
+      },
+      {
+        "char": "聖",
+        "codes": [
+          "尸",
+          "土"
+        ],
+        "keys": [
+          "S",
+          "G"
+        ],
+        "full": "尸土 (SG)",
+        "cj_full": "尸口竹土 (SRHG)",
+        "secret": "速成首碼【尸】(S) ＋ 尾碼【土】(G)",
+        "quickCode": "SG"
+      },
+      {
+        "char": "你",
+        "codes": [
+          "人",
+          "火"
+        ],
+        "keys": [
+          "O",
+          "F"
+        ],
+        "full": "人火 (OF)",
+        "cj_full": "人弓火 (ONF)",
+        "secret": "速成首碼【人】(O) ＋ 尾碼【火】(F)",
+        "quickCode": "OF"
+      },
+      {
+        "char": "鐵",
+        "codes": [
+          "金",
+          "土"
+        ],
+        "keys": [
+          "C",
+          "G"
+        ],
+        "full": "金土 (CG)",
+        "cj_full": "金十戈土 (CJIG)",
+        "secret": "速成首碼【金】(C) ＋ 尾碼【土】(G)",
+        "quickCode": "CG"
+      },
+      {
+        "char": "至",
+        "codes": [
+          "一",
+          "土"
+        ],
+        "keys": [
+          "M",
+          "G"
+        ],
+        "full": "一土 (MG)",
+        "cj_full": "一戈土 (MIG)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【土】(G)",
+        "quickCode": "MG"
+      },
+      {
+        "char": "庭",
+        "codes": [
+          "戈",
+          "土"
+        ],
+        "keys": [
+          "I",
+          "G"
+        ],
+        "full": "戈土 (IG)",
+        "cj_full": "戈弓大土 (INKG)",
+        "secret": "速成首碼【戈】(I) ＋ 尾碼【土】(G)",
+        "quickCode": "IG"
+      },
+      {
+        "char": "夥",
+        "codes": [
+          "田",
+          "弓"
+        ],
+        "keys": [
+          "W",
+          "N"
+        ],
+        "full": "田弓 (WN)",
+        "cj_full": "田木弓戈弓 (WDNIN)",
+        "secret": "速成首碼【田】(W) ＋ 尾碼【弓】(N)",
+        "quickCode": "WN"
+      },
+      {
+        "char": "真",
+        "codes": [
+          "十",
+          "金"
+        ],
+        "keys": [
+          "J",
+          "C"
+        ],
+        "full": "十金 (JC)",
+        "cj_full": "十月一金 (JBMC)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【金】(C)",
+        "quickCode": "JC"
+      },
+      {
+        "char": "生",
+        "codes": [
+          "竹",
+          "一"
+        ],
+        "keys": [
+          "H",
+          "M"
+        ],
+        "full": "竹一 (HM)",
+        "cj_full": "竹手一 (HQM)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【一】(M)",
+        "quickCode": "HM"
+      },
+      {
+        "char": "西",
+        "codes": [
+          "一",
+          "田"
+        ],
+        "keys": [
+          "M",
+          "W"
+        ],
+        "full": "一田 (MW)",
+        "cj_full": "一金田 (MCW)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【田】(W)",
+        "quickCode": "MW"
+      },
+      {
+        "char": "賽",
+        "codes": [
+          "十",
+          "金"
+        ],
+        "keys": [
+          "J",
+          "C"
+        ],
+        "full": "十金 (JC)",
+        "cj_full": "十廿金金 (JTCC)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【金】(C)",
+        "quickCode": "JC"
+      },
+      {
+        "char": "熟",
+        "codes": [
+          "卜",
+          "火"
+        ],
+        "keys": [
+          "Y",
+          "F"
+        ],
+        "full": "卜火 (YF)",
+        "cj_full": "卜戈火 (YIF)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【火】(F)",
+        "quickCode": "YF"
+      },
+      {
+        "char": "再",
+        "codes": [
+          "一",
+          "月"
+        ],
+        "keys": [
+          "M",
+          "B"
+        ],
+        "full": "一月 (MB)",
+        "cj_full": "一土月 (MGB)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【月】(B)",
+        "quickCode": "MB"
+      },
+      {
+        "char": "清",
+        "codes": [
+          "水",
+          "月"
+        ],
+        "keys": [
+          "E",
+          "B"
+        ],
+        "full": "水月 (EB)",
+        "cj_full": "水手一月 (EQMB)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【月】(B)",
+        "quickCode": "EB"
+      },
+      {
+        "char": "少",
+        "codes": [
+          "火",
+          "竹"
+        ],
+        "keys": [
+          "F",
+          "H"
+        ],
+        "full": "火竹 (FH)",
+        "cj_full": "火竹 (FH)",
+        "secret": "速成首碼【火】(F) ＋ 尾碼【竹】(H)",
+        "quickCode": "FH"
+      },
+      {
+        "char": "動",
+        "codes": [
+          "竹",
+          "尸"
+        ],
+        "keys": [
+          "H",
+          "S"
+        ],
+        "full": "竹尸 (HS)",
+        "cj_full": "竹土大尸 (HGKS)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【尸】(S)",
+        "quickCode": "HS"
+      }
+    ]
+  },
+  "w13_hw1": {
+    "key": "w13_hw1",
+    "week": "w13",
+    "weekName": "第13周",
+    "hwName": "功課1",
+    "title": "📅 第 13 周 功課 1 (推、架、裡、忍... 50字)",
+    "words": [
+      {
+        "char": "推",
+        "codes": [
+          "手",
+          "土"
+        ],
+        "keys": [
+          "Q",
+          "G"
+        ],
+        "full": "手土 (QG)",
+        "cj_full": "手人土 (QOG)",
+        "secret": "速成首碼【手】(Q) ＋ 尾碼【土】(G)",
+        "quickCode": "QG"
+      },
+      {
+        "char": "架",
+        "codes": [
+          "大",
+          "木"
+        ],
+        "keys": [
+          "K",
+          "D"
+        ],
+        "full": "大木 (KD)",
+        "cj_full": "大口木 (KRD)",
+        "secret": "速成首碼【大】(K) ＋ 尾碼【木】(D)",
+        "quickCode": "KD"
+      },
+      {
+        "char": "裡",
+        "codes": [
+          "中",
+          "土"
+        ],
+        "keys": [
+          "L",
+          "G"
+        ],
+        "full": "中土 (LG)",
+        "cj_full": "中田土 (LWG)",
+        "secret": "速成首碼【中】(L) ＋ 尾碼【土】(G)",
+        "quickCode": "LG"
+      },
+      {
+        "char": "忍",
+        "codes": [
+          "尸",
+          "心"
+        ],
+        "keys": [
+          "S",
+          "P"
+        ],
+        "full": "尸心 (SP)",
+        "cj_full": "尸戈心 (SIP)",
+        "secret": "速成首碼【尸】(S) ＋ 尾碼【心】(P)",
+        "quickCode": "SP"
+      },
+      {
+        "char": "假",
+        "codes": [
+          "人",
+          "水"
+        ],
+        "keys": [
+          "O",
+          "E"
+        ],
+        "full": "人水 (OE)",
+        "cj_full": "人口尸水 (ORSE)",
+        "secret": "速成首碼【人】(O) ＋ 尾碼【水】(E)",
+        "quickCode": "OE"
+      },
+      {
+        "char": "京",
+        "codes": [
+          "卜",
+          "火"
+        ],
+        "keys": [
+          "Y",
+          "F"
+        ],
+        "full": "卜火 (YF)",
+        "cj_full": "卜口火 (YRF)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【火】(F)",
+        "quickCode": "YF"
+      },
+      {
+        "char": "產",
+        "codes": [
+          "卜",
+          "一"
+        ],
+        "keys": [
+          "Y",
+          "M"
+        ],
+        "full": "卜一 (YM)",
+        "cj_full": "卜一竹手一 (YMHQM)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【一】(M)",
+        "quickCode": "YM"
+      },
+      {
+        "char": "氣",
+        "codes": [
+          "人",
+          "木"
+        ],
+        "keys": [
+          "O",
+          "D"
+        ],
+        "full": "人木 (OD)",
+        "cj_full": "人弓 (ON)",
+        "secret": "氣：人木 (OD)",
+        "quickCode": "ON",
+        "fullCode": "ONFD"
+      },
+      {
+        "char": "別",
+        "codes": [
+          "口",
+          "弓"
+        ],
+        "keys": [
+          "R",
+          "N"
+        ],
+        "full": "口弓 (RN)",
+        "cj_full": "口尸中弓 (RSLN)",
+        "secret": "速成首碼【口】(R) ＋ 尾碼【弓】(N)",
+        "quickCode": "RN"
+      },
+      {
+        "char": "畢",
+        "codes": [
+          "田",
+          "十"
+        ],
+        "keys": [
+          "W",
+          "J"
+        ],
+        "full": "田十 (WJ)",
+        "cj_full": "田廿十 (WTJ)",
+        "secret": "速成首碼【田】(W) ＋ 尾碼【十】(J)",
+        "quickCode": "WJ"
+      },
+      {
+        "char": "授",
+        "codes": [
+          "手",
+          "水"
+        ],
+        "keys": [
+          "Q",
+          "E"
+        ],
+        "full": "手水 (QE)",
+        "cj_full": "手月月水 (QBBE)",
+        "secret": "速成首碼【手】(Q) ＋ 尾碼【水】(E)",
+        "quickCode": "QE"
+      },
+      {
+        "char": "印",
+        "codes": [
+          "竹",
+          "中"
+        ],
+        "keys": [
+          "H",
+          "L"
+        ],
+        "full": "竹中 (HL)",
+        "cj_full": "竹心尸中 (HPSL)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【中】(L)",
+        "quickCode": "HL"
+      },
+      {
+        "char": "亞",
+        "codes": [
+          "一",
+          "一"
+        ],
+        "keys": [
+          "M",
+          "M"
+        ],
+        "full": "一一 (MM)",
+        "cj_full": "一中中一 (MLLM)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【一】(M)",
+        "quickCode": "MM"
+      },
+      {
+        "char": "翻",
+        "codes": [
+          "竹",
+          "一"
+        ],
+        "keys": [
+          "H",
+          "M"
+        ],
+        "full": "竹一 (HM)",
+        "cj_full": "竹田尸一一 (HWSMM)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【一】(M)",
+        "quickCode": "HM"
+      },
+      {
+        "char": "康",
+        "codes": [
+          "戈",
+          "水"
+        ],
+        "keys": [
+          "I",
+          "E"
+        ],
+        "full": "戈水 (IE)",
+        "cj_full": "戈中水 (ILE)",
+        "secret": "速成首碼【戈】(I) ＋ 尾碼【水】(E)",
+        "quickCode": "IE"
+      },
+      {
+        "char": "尋",
+        "codes": [
+          "尸",
+          "戈"
+        ],
+        "keys": [
+          "S",
+          "I"
+        ],
+        "full": "尸戈 (SI)",
+        "cj_full": "尸一一口戈 (SMMRI)",
+        "secret": "速成首碼【尸】(S) ＋ 尾碼【戈】(I)",
+        "quickCode": "SI"
+      },
+      {
+        "char": "最",
+        "codes": [
+          "日",
+          "水"
+        ],
+        "keys": [
+          "A",
+          "E"
+        ],
+        "full": "日水 (AE)",
+        "cj_full": "日尸十水 (ASJE)",
+        "secret": "速成首碼【日】(A) ＋ 尾碼【水】(E)",
+        "quickCode": "AE"
+      },
+      {
+        "char": "研",
+        "codes": [
+          "一",
+          "廿"
+        ],
+        "keys": [
+          "M",
+          "T"
+        ],
+        "full": "一廿 (MT)",
+        "cj_full": "一口一廿 (MRMT)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【廿】(T)",
+        "quickCode": "MT"
+      },
+      {
+        "char": "默",
+        "codes": [
+          "田",
+          "大"
+        ],
+        "keys": [
+          "W",
+          "K"
+        ],
+        "full": "田大 (WK)",
+        "cj_full": "田火戈大 (WFIK)",
+        "secret": "速成首碼【田】(W) ＋ 尾碼【大】(K)",
+        "quickCode": "WK"
+      },
+      {
+        "char": "千",
+        "codes": [
+          "竹",
+          "十"
+        ],
+        "keys": [
+          "H",
+          "J"
+        ],
+        "full": "竹十 (HJ)",
+        "cj_full": "竹十 (HJ)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【十】(J)",
+        "quickCode": "HJ"
+      },
+      {
+        "char": "師",
+        "codes": [
+          "竹",
+          "月"
+        ],
+        "keys": [
+          "H",
+          "B"
+        ],
+        "full": "竹月 (HB)",
+        "cj_full": "竹口一中月 (HRMLB)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【月】(B)",
+        "quickCode": "HB"
+      },
+      {
+        "char": "難",
+        "codes": [
+          "廿",
+          "土"
+        ],
+        "keys": [
+          "T",
+          "G"
+        ],
+        "full": "廿土 (TG)",
+        "cj_full": "廿人土 (TOG)",
+        "secret": "速成首碼【廿】(T) ＋ 尾碼【土】(G)",
+        "quickCode": "TG"
+      },
+      {
+        "char": "腦",
+        "codes": [
+          "月",
+          "田"
+        ],
+        "keys": [
+          "B",
+          "W"
+        ],
+        "full": "月田 (BW)",
+        "cj_full": "月女女田 (BVVW)",
+        "secret": "速成首碼【月】(B) ＋ 尾碼【田】(W)",
+        "quickCode": "BW"
+      },
+      {
+        "char": "致",
+        "codes": [
+          "一",
+          "大"
+        ],
+        "keys": [
+          "M",
+          "K"
+        ],
+        "full": "一大 (MK)",
+        "cj_full": "一土人大 (MGOK)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【大】(K)",
+        "quickCode": "MK"
+      },
+      {
+        "char": "在",
+        "codes": [
+          "大",
+          "土"
+        ],
+        "keys": [
+          "K",
+          "G"
+        ],
+        "full": "大土 (KG)",
+        "cj_full": "大中土 (KLG)",
+        "secret": "速成首碼【大】(K) ＋ 尾碼【土】(G)",
+        "quickCode": "KG"
+      },
+      {
+        "char": "狗",
+        "codes": [
+          "大",
+          "口"
+        ],
+        "keys": [
+          "K",
+          "R"
+        ],
+        "full": "大口 (KR)",
+        "cj_full": "大竹心口 (KHPR)",
+        "secret": "速成首碼【大】(K) ＋ 尾碼【口】(R)",
+        "quickCode": "KR"
+      },
+      {
+        "char": "公",
+        "codes": [
+          "金",
+          "戈"
+        ],
+        "keys": [
+          "C",
+          "I"
+        ],
+        "full": "金戈 (CI)",
+        "cj_full": "金戈 (CI)",
+        "secret": "速成首碼【金】(C) ＋ 尾碼【戈】(I)",
+        "quickCode": "CI"
+      },
+      {
+        "char": "出",
+        "codes": [
+          "山",
+          "山"
+        ],
+        "keys": [
+          "U",
+          "U"
+        ],
+        "full": "山山 (UU)",
+        "cj_full": "山山 (UU)",
+        "secret": "速成首碼【山】(U) ＋ 尾碼【山】(U)",
+        "quickCode": "UU"
+      },
+      {
+        "char": "表",
+        "codes": [
+          "手",
+          "女"
+        ],
+        "keys": [
+          "Q",
+          "V"
+        ],
+        "full": "手女 (QV)",
+        "cj_full": "手一女 (QMV)",
+        "secret": "速成首碼【手】(Q) ＋ 尾碼【女】(V)",
+        "quickCode": "QV"
+      },
+      {
+        "char": "書",
+        "codes": [
+          "中",
+          "日"
+        ],
+        "keys": [
+          "L",
+          "A"
+        ],
+        "full": "中日 (LA)",
+        "cj_full": "中土日 (LGA)",
+        "secret": "速成首碼【中】(L) ＋ 尾碼【日】(A)",
+        "quickCode": "LA"
+      },
+      {
+        "char": "夥",
+        "codes": [
+          "田",
+          "弓"
+        ],
+        "keys": [
+          "W",
+          "N"
+        ],
+        "full": "田弓 (WN)",
+        "cj_full": "田木弓戈弓 (WDNIN)",
+        "secret": "速成首碼【田】(W) ＋ 尾碼【弓】(N)",
+        "quickCode": "WN"
+      },
+      {
+        "char": "擁",
+        "codes": [
+          "手",
+          "土"
+        ],
+        "keys": [
+          "Q",
+          "G"
+        ],
+        "full": "手土 (QG)",
+        "cj_full": "手卜女土 (QYVG)",
+        "secret": "速成首碼【手】(Q) ＋ 尾碼【土】(G)",
+        "quickCode": "QG"
+      },
+      {
+        "char": "退",
+        "codes": [
+          "卜",
+          "女"
+        ],
+        "keys": [
+          "Y",
+          "V"
+        ],
+        "full": "卜女 (YV)",
+        "cj_full": "卜日女 (YAV)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【女】(V)",
+        "quickCode": "YV"
+      },
+      {
+        "char": "性",
+        "codes": [
+          "心",
+          "一"
+        ],
+        "keys": [
+          "P",
+          "M"
+        ],
+        "full": "心一 (PM)",
+        "cj_full": "心竹手一 (PHQM)",
+        "secret": "速成首碼【心】(P) ＋ 尾碼【一】(M)",
+        "quickCode": "PM"
+      },
+      {
+        "char": "習",
+        "codes": [
+          "尸",
+          "日"
+        ],
+        "keys": [
+          "S",
+          "A"
+        ],
+        "full": "尸日 (SA)",
+        "cj_full": "尸一竹日 (SMHA)",
+        "secret": "速成首碼【尸】(S) ＋ 尾碼【日】(A)",
+        "quickCode": "SA"
+      },
+      {
+        "char": "色",
+        "codes": [
+          "弓",
+          "山"
+        ],
+        "keys": [
+          "N",
+          "U"
+        ],
+        "full": "弓山 (NU)",
+        "cj_full": "弓日山 (NAU)",
+        "secret": "速成首碼【弓】(N) ＋ 尾碼【山】(U)",
+        "quickCode": "NU"
+      },
+      {
+        "char": "繼",
+        "codes": [
+          "女",
+          "戈"
+        ],
+        "keys": [
+          "V",
+          "I"
+        ],
+        "full": "女戈 (VI)",
+        "cj_full": "女火女女戈 (VFVVI)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【戈】(I)",
+        "quickCode": "VI"
+      },
+      {
+        "char": "酒",
+        "codes": [
+          "水",
+          "田"
+        ],
+        "keys": [
+          "E",
+          "W"
+        ],
+        "full": "水田 (EW)",
+        "cj_full": "水一金田 (EMCW)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【田】(W)",
+        "quickCode": "EW"
+      },
+      {
+        "char": "牛",
+        "codes": [
+          "竹",
+          "手"
+        ],
+        "keys": [
+          "H",
+          "Q"
+        ],
+        "full": "竹手 (HQ)",
+        "cj_full": "竹手 (HQ)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【手】(Q)",
+        "quickCode": "HQ"
+      },
+      {
+        "char": "具",
+        "codes": [
+          "月",
+          "金"
+        ],
+        "keys": [
+          "B",
+          "C"
+        ],
+        "full": "月金 (BC)",
+        "cj_full": "月一一金 (BMMC)",
+        "secret": "速成首碼【月】(B) ＋ 尾碼【金】(C)",
+        "quickCode": "BC"
+      },
+      {
+        "char": "劇",
+        "codes": [
+          "卜",
+          "弓"
+        ],
+        "keys": [
+          "Y",
+          "N"
+        ],
+        "full": "卜弓 (YN)",
+        "cj_full": "卜人中弓 (YOLN)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【弓】(N)",
+        "quickCode": "YN"
+      },
+      {
+        "char": "客",
+        "codes": [
+          "十",
+          "口"
+        ],
+        "keys": [
+          "J",
+          "R"
+        ],
+        "full": "十口 (JR)",
+        "cj_full": "十竹水口 (JHER)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【口】(R)",
+        "quickCode": "JR"
+      },
+      {
+        "char": "呼",
+        "codes": [
+          "口",
+          "木"
+        ],
+        "keys": [
+          "R",
+          "D"
+        ],
+        "full": "口木 (RD)",
+        "cj_full": "口竹火木 (RHFD)",
+        "secret": "速成首碼【口】(R) ＋ 尾碼【木】(D)",
+        "quickCode": "RD"
+      },
+      {
+        "char": "凡",
+        "codes": [
+          "竹",
+          "戈"
+        ],
+        "keys": [
+          "H",
+          "I"
+        ],
+        "full": "竹戈 (HI)",
+        "cj_full": "竹弓戈 (HNI)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【戈】(I)",
+        "quickCode": "HI"
+      },
+      {
+        "char": "體",
+        "codes": [
+          "月",
+          "廿"
+        ],
+        "keys": [
+          "B",
+          "T"
+        ],
+        "full": "月廿 (BT)",
+        "cj_full": "月廿田廿 (BTWT)",
+        "secret": "速成首碼【月】(B) ＋ 尾碼【廿】(T)",
+        "quickCode": "BT"
+      },
+      {
+        "char": "忙",
+        "codes": [
+          "心",
+          "女"
+        ],
+        "keys": [
+          "P",
+          "V"
+        ],
+        "full": "心女 (PV)",
+        "cj_full": "心卜女 (PYV)",
+        "secret": "速成首碼【心】(P) ＋ 尾碼【女】(V)",
+        "quickCode": "PV"
+      },
+      {
+        "char": "仍",
+        "codes": [
+          "人",
+          "尸"
+        ],
+        "keys": [
+          "O",
+          "S"
+        ],
+        "full": "人尸 (OS)",
+        "cj_full": "人弓竹尸 (ONHS)",
+        "secret": "速成首碼【人】(O) ＋ 尾碼【尸】(S)",
+        "quickCode": "OS"
+      },
+      {
+        "char": "清",
+        "codes": [
+          "水",
+          "月"
+        ],
+        "keys": [
+          "E",
+          "B"
+        ],
+        "full": "水月 (EB)",
+        "cj_full": "水手一月 (EQMB)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【月】(B)",
+        "quickCode": "EB"
+      },
+      {
+        "char": "練",
+        "codes": [
+          "女",
+          "火"
+        ],
+        "keys": [
+          "V",
+          "F"
+        ],
+        "full": "女火 (VF)",
+        "cj_full": "女火木田火 (VFDWF)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【火】(F)",
+        "quickCode": "VF"
+      },
+      {
+        "char": "急",
+        "codes": [
+          "弓",
+          "心"
+        ],
+        "keys": [
+          "N",
+          "P"
+        ],
+        "full": "弓心 (NP)",
+        "cj_full": "弓尸心 (NSP)",
+        "secret": "速成首碼【弓】(N) ＋ 尾碼【心】(P)",
+        "quickCode": "NP"
+      }
+    ]
+  },
+  "w13_hw2": {
+    "key": "w13_hw2",
+    "week": "w13",
+    "weekName": "第13周",
+    "hwName": "功課2",
+    "title": "📅 第 13 周 功課 2 (例、畫、汽、肉... 50字)",
+    "words": [
+      {
+        "char": "例",
+        "codes": [
+          "人",
+          "弓"
+        ],
+        "keys": [
+          "O",
+          "N"
+        ],
+        "full": "人弓 (ON)",
+        "cj_full": "人一弓弓 (OMNN)",
+        "secret": "速成首碼【人】(O) ＋ 尾碼【弓】(N)",
+        "quickCode": "ON"
+      },
+      {
+        "char": "畫",
+        "codes": [
+          "中",
+          "一"
+        ],
+        "keys": [
+          "L",
+          "M"
+        ],
+        "full": "中一 (LM)",
+        "cj_full": "中土田一 (LGWM)",
+        "secret": "速成首碼【中】(L) ＋ 尾碼【一】(M)",
+        "quickCode": "LM"
+      },
+      {
+        "char": "汽",
+        "codes": [
+          "水",
+          "弓"
+        ],
+        "keys": [
+          "E",
+          "N"
+        ],
+        "full": "水弓 (EN)",
+        "cj_full": "水人一弓 (EOMN)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【弓】(N)",
+        "quickCode": "EN"
+      },
+      {
+        "char": "肉",
+        "codes": [
+          "人",
+          "人"
+        ],
+        "keys": [
+          "O",
+          "O"
+        ],
+        "full": "人人 (OO)",
+        "cj_full": "人月人 (OBO)",
+        "secret": "速成首碼【人】(O) ＋ 尾碼【人】(O)",
+        "quickCode": "OO"
+      },
+      {
+        "char": "迷",
+        "codes": [
+          "卜",
+          "木"
+        ],
+        "keys": [
+          "Y",
+          "D"
+        ],
+        "full": "卜木 (YD)",
+        "cj_full": "卜火木 (YFD)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【木】(D)",
+        "quickCode": "YD"
+      },
+      {
+        "char": "功",
+        "codes": [
+          "一",
+          "尸"
+        ],
+        "keys": [
+          "M",
+          "S"
+        ],
+        "full": "一尸 (MS)",
+        "cj_full": "一大尸 (MKS)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【尸】(S)",
+        "quickCode": "MS"
+      },
+      {
+        "char": "注",
+        "codes": [
+          "水",
+          "土"
+        ],
+        "keys": [
+          "E",
+          "G"
+        ],
+        "full": "水土 (EG)",
+        "cj_full": "水卜土 (EYG)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【土】(G)",
+        "quickCode": "EG"
+      },
+      {
+        "char": "秘",
+        "codes": [
+          "竹",
+          "竹"
+        ],
+        "keys": [
+          "H",
+          "H"
+        ],
+        "full": "竹竹 (HH)",
+        "cj_full": "竹木心竹 (HDPH)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【竹】(H)",
+        "quickCode": "HH"
+      },
+      {
+        "char": "成",
+        "codes": [
+          "戈",
+          "尸"
+        ],
+        "keys": [
+          "I",
+          "S"
+        ],
+        "full": "戈尸 (IS)",
+        "cj_full": "戈竹尸 (IHS)",
+        "secret": "速成首碼【戈】(I) ＋ 尾碼【尸】(S)",
+        "quickCode": "IS"
+      },
+      {
+        "char": "溫",
+        "codes": [
+          "水",
+          "廿"
+        ],
+        "keys": [
+          "E",
+          "T"
+        ],
+        "full": "水廿 (ET)",
+        "cj_full": "水田人廿 (EWOT)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【廿】(T)",
+        "quickCode": "ET"
+      },
+      {
+        "char": "親",
+        "codes": [
+          "卜",
+          "山"
+        ],
+        "keys": [
+          "Y",
+          "U"
+        ],
+        "full": "卜山 (YU)",
+        "cj_full": "卜木月山山 (YDBUU)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【山】(U)",
+        "quickCode": "YU"
+      },
+      {
+        "char": "短",
+        "codes": [
+          "人",
+          "廿"
+        ],
+        "keys": [
+          "O",
+          "T"
+        ],
+        "full": "人廿 (OT)",
+        "cj_full": "人大一口廿 (OKMRT)",
+        "secret": "速成首碼【人】(O) ＋ 尾碼【廿】(T)",
+        "quickCode": "OT"
+      },
+      {
+        "char": "骨",
+        "codes": [
+          "月",
+          "月"
+        ],
+        "keys": [
+          "B",
+          "B"
+        ],
+        "full": "月月 (BB)",
+        "cj_full": "月月月 (BBB)",
+        "secret": "速成首碼【月】(B) ＋ 尾碼【月】(B)",
+        "quickCode": "BB"
+      },
+      {
+        "char": "商",
+        "codes": [
+          "卜",
+          "口"
+        ],
+        "keys": [
+          "Y",
+          "R"
+        ],
+        "full": "卜口 (YR)",
+        "cj_full": "卜金月口 (YCBR)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【口】(R)",
+        "quickCode": "YR"
+      },
+      {
+        "char": "靜",
+        "codes": [
+          "手",
+          "木"
+        ],
+        "keys": [
+          "Q",
+          "D"
+        ],
+        "full": "手木 (QD)",
+        "cj_full": "手月月尸木 (QBBSD)",
+        "secret": "速成首碼【手】(Q) ＋ 尾碼【木】(D)",
+        "quickCode": "QD"
+      },
+      {
+        "char": "選",
+        "codes": [
+          "卜",
+          "金"
+        ],
+        "keys": [
+          "Y",
+          "C"
+        ],
+        "full": "卜金 (YC)",
+        "cj_full": "卜口山金 (YRUC)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【金】(C)",
+        "quickCode": "YC"
+      },
+      {
+        "char": "要",
+        "codes": [
+          "一",
+          "女"
+        ],
+        "keys": [
+          "M",
+          "V"
+        ],
+        "full": "一女 (MV)",
+        "cj_full": "一田女 (MWV)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【女】(V)",
+        "quickCode": "MV"
+      },
+      {
+        "char": "她",
+        "codes": [
+          "女",
+          "木"
+        ],
+        "keys": [
+          "V",
+          "D"
+        ],
+        "full": "女木 (VD)",
+        "cj_full": "女心木 (VPD)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【木】(D)",
+        "quickCode": "VD"
+      },
+      {
+        "char": "讀",
+        "codes": [
+          "卜",
+          "金"
+        ],
+        "keys": [
+          "Y",
+          "C"
+        ],
+        "full": "卜金 (YC)",
+        "cj_full": "卜口土田金 (YRGWC)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【金】(C)",
+        "quickCode": "YC"
+      },
+      {
+        "char": "回",
+        "codes": [
+          "田",
+          "口"
+        ],
+        "keys": [
+          "W",
+          "R"
+        ],
+        "full": "田口 (WR)",
+        "cj_full": "田口 (WR)",
+        "secret": "速成首碼【田】(W) ＋ 尾碼【口】(R)",
+        "quickCode": "WR"
+      },
+      {
+        "char": "頓",
+        "codes": [
+          "心",
+          "金"
+        ],
+        "keys": [
+          "P",
+          "C"
+        ],
+        "full": "心金 (PC)",
+        "cj_full": "心山一月金 (PUMBC)",
+        "secret": "速成首碼【心】(P) ＋ 尾碼【金】(C)",
+        "quickCode": "PC"
+      },
+      {
+        "char": "犯",
+        "codes": [
+          "大",
+          "山"
+        ],
+        "keys": [
+          "K",
+          "U"
+        ],
+        "full": "大山 (KU)",
+        "cj_full": "大竹尸山 (KHSU)",
+        "secret": "速成首碼【大】(K) ＋ 尾碼【山】(U)",
+        "quickCode": "KU"
+      },
+      {
+        "char": "走",
+        "codes": [
+          "土",
+          "人"
+        ],
+        "keys": [
+          "G",
+          "O"
+        ],
+        "full": "土人 (GO)",
+        "cj_full": "土卜人 (GYO)",
+        "secret": "速成首碼【土】(G) ＋ 尾碼【人】(O)",
+        "quickCode": "GO"
+      },
+      {
+        "char": "有",
+        "codes": [
+          "大",
+          "月"
+        ],
+        "keys": [
+          "K",
+          "B"
+        ],
+        "full": "大月 (KB)",
+        "cj_full": "大月 (KB)",
+        "secret": "速成首碼【大】(K) ＋ 尾碼【月】(B)",
+        "quickCode": "KB"
+      },
+      {
+        "char": "怕",
+        "codes": [
+          "心",
+          "日"
+        ],
+        "keys": [
+          "P",
+          "A"
+        ],
+        "full": "心日 (PA)",
+        "cj_full": "心日 (PA)",
+        "secret": "速成首碼【心】(P) ＋ 尾碼【日】(A)",
+        "quickCode": "PA"
+      },
+      {
+        "char": "喜",
+        "codes": [
+          "土",
+          "口"
+        ],
+        "keys": [
+          "G",
+          "R"
+        ],
+        "full": "土口 (GR)",
+        "cj_full": "土口廿口 (GRTR)",
+        "secret": "速成首碼【土】(G) ＋ 尾碼【口】(R)",
+        "quickCode": "GR"
+      },
+      {
+        "char": "活",
+        "codes": [
+          "水",
+          "口"
+        ],
+        "keys": [
+          "E",
+          "R"
+        ],
+        "full": "水口 (ER)",
+        "cj_full": "水竹十口 (EHJR)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【口】(R)",
+        "quickCode": "ER"
+      },
+      {
+        "char": "套",
+        "codes": [
+          "大",
+          "戈"
+        ],
+        "keys": [
+          "K",
+          "I"
+        ],
+        "full": "大戈 (KI)",
+        "cj_full": "大尸一戈 (KSMI)",
+        "secret": "速成首碼【大】(K) ＋ 尾碼【戈】(I)",
+        "quickCode": "KI"
+      },
+      {
+        "char": "票",
+        "codes": [
+          "一",
+          "火"
+        ],
+        "keys": [
+          "M",
+          "F"
+        ],
+        "full": "一火 (MF)",
+        "cj_full": "一田一一火 (MWMMF)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【火】(F)",
+        "quickCode": "MF"
+      },
+      {
+        "char": "近",
+        "codes": [
+          "卜",
+          "中"
+        ],
+        "keys": [
+          "Y",
+          "L"
+        ],
+        "full": "卜中 (YL)",
+        "cj_full": "卜竹一中 (YHML)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【中】(L)",
+        "quickCode": "YL"
+      },
+      {
+        "char": "直",
+        "codes": [
+          "十",
+          "一"
+        ],
+        "keys": [
+          "J",
+          "M"
+        ],
+        "full": "十一 (JM)",
+        "cj_full": "十月一一 (JBMM)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【一】(M)",
+        "quickCode": "JM"
+      },
+      {
+        "char": "丈",
+        "codes": [
+          "十",
+          "大"
+        ],
+        "keys": [
+          "J",
+          "K"
+        ],
+        "full": "十大 (JK)",
+        "cj_full": "十大 (JK)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【大】(K)",
+        "quickCode": "JK"
+      },
+      {
+        "char": "續",
+        "codes": [
+          "女",
+          "金"
+        ],
+        "keys": [
+          "V",
+          "C"
+        ],
+        "full": "女金 (VC)",
+        "cj_full": "女火土田金 (VFGWC)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【金】(C)",
+        "quickCode": "VC"
+      },
+      {
+        "char": "洲",
+        "codes": [
+          "水",
+          "中"
+        ],
+        "keys": [
+          "E",
+          "L"
+        ],
+        "full": "水中 (EL)",
+        "cj_full": "水戈中中 (EILL)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【中】(L)",
+        "quickCode": "EL"
+      },
+      {
+        "char": "等",
+        "codes": [
+          "竹",
+          "戈"
+        ],
+        "keys": [
+          "H",
+          "I"
+        ],
+        "full": "竹戈 (HI)",
+        "cj_full": "竹土木戈 (HGDI)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【戈】(I)",
+        "quickCode": "HI"
+      },
+      {
+        "char": "希",
+        "codes": [
+          "大",
+          "月"
+        ],
+        "keys": [
+          "K",
+          "B"
+        ],
+        "full": "大月 (KB)",
+        "cj_full": "大大中月 (KKLB)",
+        "secret": "速成首碼【大】(K) ＋ 尾碼【月】(B)",
+        "quickCode": "KB"
+      },
+      {
+        "char": "春",
+        "codes": [
+          "手",
+          "日"
+        ],
+        "keys": [
+          "Q",
+          "A"
+        ],
+        "full": "手日 (QA)",
+        "cj_full": "手大日 (QKA)",
+        "secret": "速成首碼【手】(Q) ＋ 尾碼【日】(A)",
+        "quickCode": "QA"
+      },
+      {
+        "char": "提",
+        "codes": [
+          "手",
+          "人"
+        ],
+        "keys": [
+          "Q",
+          "O"
+        ],
+        "full": "手人 (QO)",
+        "cj_full": "手日一人 (QAMO)",
+        "secret": "速成首碼【手】(Q) ＋ 尾碼【人】(O)",
+        "quickCode": "QO"
+      },
+      {
+        "char": "根",
+        "codes": [
+          "木",
+          "女"
+        ],
+        "keys": [
+          "D",
+          "V"
+        ],
+        "full": "木女 (DV)",
+        "cj_full": "木日女 (DAV)",
+        "secret": "速成首碼【木】(D) ＋ 尾碼【女】(V)",
+        "quickCode": "DV"
+      },
+      {
+        "char": "樣",
+        "codes": [
+          "木",
+          "水"
+        ],
+        "keys": [
+          "D",
+          "E"
+        ],
+        "full": "木水 (DE)",
+        "cj_full": "木廿土人 (DTGO)",
+        "secret": "樣：木水 (DE)",
+        "quickCode": "DO",
+        "fullCode": "DTGE"
+      },
+      {
+        "char": "托",
+        "codes": [
+          "手",
+          "心"
+        ],
+        "keys": [
+          "Q",
+          "P"
+        ],
+        "full": "手心 (QP)",
+        "cj_full": "手竹心 (QHP)",
+        "secret": "速成首碼【手】(Q) ＋ 尾碼【心】(P)",
+        "quickCode": "QP"
+      },
+      {
+        "char": "懷",
+        "codes": [
+          "心",
+          "女"
+        ],
+        "keys": [
+          "P",
+          "V"
+        ],
+        "full": "心女 (PV)",
+        "cj_full": "心卜田女 (PYWV)",
+        "secret": "速成首碼【心】(P) ＋ 尾碼【女】(V)",
+        "quickCode": "PV"
+      },
+      {
+        "char": "納",
+        "codes": [
+          "女",
+          "月"
+        ],
+        "keys": [
+          "V",
+          "B"
+        ],
+        "full": "女月 (VB)",
+        "cj_full": "女火人月 (VFOB)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【月】(B)",
+        "quickCode": "VB"
+      },
+      {
+        "char": "索",
+        "codes": [
+          "十",
+          "火"
+        ],
+        "keys": [
+          "J",
+          "F"
+        ],
+        "full": "十火 (JF)",
+        "cj_full": "十月女戈火 (JBVIF)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【火】(F)",
+        "quickCode": "JF"
+      },
+      {
+        "char": "響",
+        "codes": [
+          "女",
+          "日"
+        ],
+        "keys": [
+          "V",
+          "A"
+        ],
+        "full": "女日 (VA)",
+        "cj_full": "女中卜廿日 (VLYTA)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【日】(A)",
+        "quickCode": "VA"
+      },
+      {
+        "char": "雨",
+        "codes": [
+          "一",
+          "卜"
+        ],
+        "keys": [
+          "M",
+          "Y"
+        ],
+        "full": "一卜 (MY)",
+        "cj_full": "一中月卜 (MLBY)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【卜】(Y)",
+        "quickCode": "MY"
+      },
+      {
+        "char": "收",
+        "codes": [
+          "女",
+          "大"
+        ],
+        "keys": [
+          "V",
+          "K"
+        ],
+        "full": "女大 (VK)",
+        "cj_full": "女中人大 (VLOK)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【大】(K)",
+        "quickCode": "VK"
+      },
+      {
+        "char": "相",
+        "codes": [
+          "木",
+          "山"
+        ],
+        "keys": [
+          "D",
+          "U"
+        ],
+        "full": "木山 (DU)",
+        "cj_full": "木月山 (DBU)",
+        "secret": "速成首碼【木】(D) ＋ 尾碼【山】(U)",
+        "quickCode": "DU"
+      },
+      {
+        "char": "敢",
+        "codes": [
+          "一",
+          "大"
+        ],
+        "keys": [
+          "M",
+          "K"
+        ],
+        "full": "一大 (MK)",
+        "cj_full": "一十人大 (MJOK)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【大】(K)",
+        "quickCode": "MK"
+      },
+      {
+        "char": "加",
+        "codes": [
+          "大",
+          "口"
+        ],
+        "keys": [
+          "K",
+          "R"
+        ],
+        "full": "大口 (KR)",
+        "cj_full": "大尸口 (KSR)",
+        "secret": "速成首碼【大】(K) ＋ 尾碼【口】(R)",
+        "quickCode": "KR"
+      }
+    ]
+  },
+  "w13_hw3": {
+    "key": "w13_hw3",
+    "week": "w13",
+    "weekName": "第13周",
+    "hwName": "功課3",
+    "title": "📅 第 13 周 功課 3 (每、編、應、設... 50字)",
+    "words": [
+      {
+        "char": "每",
+        "codes": [
+          "人",
+          "戈"
+        ],
+        "keys": [
+          "O",
+          "I"
+        ],
+        "full": "人戈 (OI)",
+        "cj_full": "人田卜戈 (OWYI)",
+        "secret": "速成首碼【人】(O) ＋ 尾碼【戈】(I)",
+        "quickCode": "OI"
+      },
+      {
+        "char": "編",
+        "codes": [
+          "女",
+          "月"
+        ],
+        "keys": [
+          "V",
+          "B"
+        ],
+        "full": "女月 (VB)",
+        "cj_full": "女火竹尸月 (VFHSB)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【月】(B)",
+        "quickCode": "VB"
+      },
+      {
+        "char": "應",
+        "codes": [
+          "戈",
+          "心"
+        ],
+        "keys": [
+          "I",
+          "P"
+        ],
+        "full": "戈心 (IP)",
+        "cj_full": "戈人土心 (IOGP)",
+        "secret": "速成首碼【戈】(I) ＋ 尾碼【心】(P)",
+        "quickCode": "IP"
+      },
+      {
+        "char": "設",
+        "codes": [
+          "卜",
+          "水"
+        ],
+        "keys": [
+          "Y",
+          "E"
+        ],
+        "full": "卜水 (YE)",
+        "cj_full": "卜口竹弓水 (YRHNE)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【水】(E)",
+        "quickCode": "YE"
+      },
+      {
+        "char": "廣",
+        "codes": [
+          "戈",
+          "金"
+        ],
+        "keys": [
+          "I",
+          "C"
+        ],
+        "full": "戈金 (IC)",
+        "cj_full": "戈廿一金 (ITMC)",
+        "secret": "速成首碼【戈】(I) ＋ 尾碼【金】(C)",
+        "quickCode": "IC"
+      },
+      {
+        "char": "感",
+        "codes": [
+          "戈",
+          "心"
+        ],
+        "keys": [
+          "I",
+          "P"
+        ],
+        "full": "戈心 (IP)",
+        "cj_full": "戈口心 (IRP)",
+        "secret": "速成首碼【戈】(I) ＋ 尾碼【心】(P)",
+        "quickCode": "IP"
+      },
+      {
+        "char": "惡",
+        "codes": [
+          "一",
+          "心"
+        ],
+        "keys": [
+          "M",
+          "P"
+        ],
+        "full": "一心 (MP)",
+        "cj_full": "一一心 (MMP)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【心】(P)",
+        "quickCode": "MP"
+      },
+      {
+        "char": "照",
+        "codes": [
+          "日",
+          "火"
+        ],
+        "keys": [
+          "A",
+          "F"
+        ],
+        "full": "日火 (AF)",
+        "cj_full": "日口火 (ARF)",
+        "secret": "速成首碼【日】(A) ＋ 尾碼【火】(F)",
+        "quickCode": "AF"
+      },
+      {
+        "char": "散",
+        "codes": [
+          "廿",
+          "大"
+        ],
+        "keys": [
+          "T",
+          "K"
+        ],
+        "full": "廿大 (TK)",
+        "cj_full": "廿月人大 (TBOK)",
+        "secret": "速成首碼【廿】(T) ＋ 尾碼【大】(K)",
+        "quickCode": "TK"
+      },
+      {
+        "char": "准",
+        "codes": [
+          "戈",
+          "土"
+        ],
+        "keys": [
+          "I",
+          "G"
+        ],
+        "full": "戈土 (IG)",
+        "cj_full": "戈一人土 (IMOG)",
+        "secret": "速成首碼【戈】(I) ＋ 尾碼【土】(G)",
+        "quickCode": "IG"
+      },
+      {
+        "char": "瑪",
+        "codes": [
+          "一",
+          "火"
+        ],
+        "keys": [
+          "M",
+          "F"
+        ],
+        "full": "一火 (MF)",
+        "cj_full": "一土尸手火 (MGSQF)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【火】(F)",
+        "quickCode": "MF"
+      },
+      {
+        "char": "組",
+        "codes": [
+          "女",
+          "一"
+        ],
+        "keys": [
+          "V",
+          "M"
+        ],
+        "full": "女一 (VM)",
+        "cj_full": "女火月一 (VFBM)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【一】(M)",
+        "quickCode": "VM"
+      },
+      {
+        "char": "魯",
+        "codes": [
+          "弓",
+          "日"
+        ],
+        "keys": [
+          "N",
+          "A"
+        ],
+        "full": "弓日 (NA)",
+        "cj_full": "弓田火日 (NWFA)",
+        "secret": "速成首碼【弓】(N) ＋ 尾碼【日】(A)",
+        "quickCode": "NA"
+      },
+      {
+        "char": "於",
+        "codes": [
+          "卜",
+          "卜"
+        ],
+        "keys": [
+          "Y",
+          "Y"
+        ],
+        "full": "卜卜 (YY)",
+        "cj_full": "卜尸人卜 (YSOY)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【卜】(Y)",
+        "quickCode": "YY"
+      },
+      {
+        "char": "隊",
+        "codes": [
+          "弓",
+          "人"
+        ],
+        "keys": [
+          "N",
+          "O"
+        ],
+        "full": "弓人 (NO)",
+        "cj_full": "弓中廿心人 (NLTPO)",
+        "secret": "速成首碼【弓】(N) ＋ 尾碼【人】(O)",
+        "quickCode": "NO"
+      },
+      {
+        "char": "彈",
+        "codes": [
+          "弓",
+          "十"
+        ],
+        "keys": [
+          "N",
+          "J"
+        ],
+        "full": "弓十 (NJ)",
+        "cj_full": "弓口口十 (NRRJ)",
+        "secret": "速成首碼【弓】(N) ＋ 尾碼【十】(J)",
+        "quickCode": "NJ"
+      },
+      {
+        "char": "跑",
+        "codes": [
+          "口",
+          "山"
+        ],
+        "keys": [
+          "R",
+          "U"
+        ],
+        "full": "口山 (RU)",
+        "cj_full": "口一心口山 (RMPRU)",
+        "secret": "速成首碼【口】(R) ＋ 尾碼【山】(U)",
+        "quickCode": "RU"
+      },
+      {
+        "char": "警",
+        "codes": [
+          "廿",
+          "口"
+        ],
+        "keys": [
+          "T",
+          "R"
+        ],
+        "full": "廿口 (TR)",
+        "cj_full": "廿大卜一口 (TKYMR)",
+        "secret": "速成首碼【廿】(T) ＋ 尾碼【口】(R)",
+        "quickCode": "TR"
+      },
+      {
+        "char": "才",
+        "codes": [
+          "木",
+          "竹"
+        ],
+        "keys": [
+          "D",
+          "H"
+        ],
+        "full": "木竹 (DH)",
+        "cj_full": "木竹 (DH)",
+        "secret": "速成首碼【木】(D) ＋ 尾碼【竹】(H)",
+        "quickCode": "DH"
+      },
+      {
+        "char": "務",
+        "codes": [
+          "弓",
+          "尸"
+        ],
+        "keys": [
+          "N",
+          "S"
+        ],
+        "full": "弓尸 (NS)",
+        "cj_full": "弓竹人大尸 (NHOKS)",
+        "secret": "速成首碼【弓】(N) ＋ 尾碼【尸】(S)",
+        "quickCode": "NS"
+      },
+      {
+        "char": "吃",
+        "codes": [
+          "口",
+          "弓"
+        ],
+        "keys": [
+          "R",
+          "N"
+        ],
+        "full": "口弓 (RN)",
+        "cj_full": "口人弓 (RON)",
+        "secret": "速成首碼【口】(R) ＋ 尾碼【弓】(N)",
+        "quickCode": "RN"
+      },
+      {
+        "char": "命",
+        "codes": [
+          "人",
+          "中"
+        ],
+        "keys": [
+          "O",
+          "L"
+        ],
+        "full": "人中 (OL)",
+        "cj_full": "人一口中 (OMRL)",
+        "secret": "速成首碼【人】(O) ＋ 尾碼【中】(L)",
+        "quickCode": "OL"
+      },
+      {
+        "char": "很",
+        "codes": [
+          "竹",
+          "女"
+        ],
+        "keys": [
+          "H",
+          "V"
+        ],
+        "full": "竹女 (HV)",
+        "cj_full": "竹人日女 (HOAV)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【女】(V)",
+        "quickCode": "HV"
+      },
+      {
+        "char": "麗",
+        "codes": [
+          "一",
+          "心"
+        ],
+        "keys": [
+          "M",
+          "P"
+        ],
+        "full": "一心 (MP)",
+        "cj_full": "一一月月心 (MMBBP)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【心】(P)",
+        "quickCode": "MP"
+      },
+      {
+        "char": "增",
+        "codes": [
+          "土",
+          "日"
+        ],
+        "keys": [
+          "G",
+          "A"
+        ],
+        "full": "土日 (GA)",
+        "cj_full": "土金田日 (GCWA)",
+        "secret": "速成首碼【土】(G) ＋ 尾碼【日】(A)",
+        "quickCode": "GA"
+      },
+      {
+        "char": "桌",
+        "codes": [
+          "卜",
+          "木"
+        ],
+        "keys": [
+          "Y",
+          "D"
+        ],
+        "full": "卜木 (YD)",
+        "cj_full": "卜日木 (YAD)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【木】(D)",
+        "quickCode": "YD"
+      },
+      {
+        "char": "育",
+        "codes": [
+          "卜",
+          "月"
+        ],
+        "keys": [
+          "Y",
+          "B"
+        ],
+        "full": "卜月 (YB)",
+        "cj_full": "卜戈月 (YIB)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【月】(B)",
+        "quickCode": "YB"
+      },
+      {
+        "char": "小",
+        "codes": [
+          "弓",
+          "金"
+        ],
+        "keys": [
+          "N",
+          "C"
+        ],
+        "full": "弓金 (NC)",
+        "cj_full": "弓金 (NC)",
+        "secret": "速成首碼【弓】(N) ＋ 尾碼【金】(C)",
+        "quickCode": "NC"
+      },
+      {
+        "char": "願",
+        "codes": [
+          "一",
+          "金"
+        ],
+        "keys": [
+          "M",
+          "C"
+        ],
+        "full": "一金 (MC)",
+        "cj_full": "一火一月金 (MFMBC)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【金】(C)",
+        "quickCode": "MC"
+      },
+      {
+        "char": "由",
+        "codes": [
+          "中",
+          "田"
+        ],
+        "keys": [
+          "L",
+          "W"
+        ],
+        "full": "中田 (LW)",
+        "cj_full": "中田 (LW)",
+        "secret": "速成首碼【中】(L) ＋ 尾碼【田】(W)",
+        "quickCode": "LW"
+      },
+      {
+        "char": "項",
+        "codes": [
+          "一",
+          "金"
+        ],
+        "keys": [
+          "M",
+          "C"
+        ],
+        "full": "一金 (MC)",
+        "cj_full": "一一月金 (MMBC)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【金】(C)",
+        "quickCode": "MC"
+      },
+      {
+        "char": "片",
+        "codes": [
+          "中",
+          "中"
+        ],
+        "keys": [
+          "L",
+          "L"
+        ],
+        "full": "中中 (LL)",
+        "cj_full": "中中一中 (LLML)",
+        "secret": "速成首碼【中】(L) ＋ 尾碼【中】(L)",
+        "quickCode": "LL"
+      },
+      {
+        "char": "多",
+        "codes": [
+          "弓",
+          "戈"
+        ],
+        "keys": [
+          "N",
+          "I"
+        ],
+        "full": "弓戈 (NI)",
+        "cj_full": "弓戈弓戈 (NINI)",
+        "secret": "速成首碼【弓】(N) ＋ 尾碼【戈】(I)",
+        "quickCode": "NI"
+      },
+      {
+        "char": "意",
+        "codes": [
+          "卜",
+          "心"
+        ],
+        "keys": [
+          "Y",
+          "P"
+        ],
+        "full": "卜心 (YP)",
+        "cj_full": "卜廿日心 (YTAP)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【心】(P)",
+        "quickCode": "YP"
+      },
+      {
+        "char": "脫",
+        "codes": [
+          "月",
+          "山"
+        ],
+        "keys": [
+          "B",
+          "U"
+        ],
+        "full": "月山 (BU)",
+        "cj_full": "月金口山 (BCRU)",
+        "secret": "速成首碼【月】(B) ＋ 尾碼【山】(U)",
+        "quickCode": "BU"
+      },
+      {
+        "char": "牌",
+        "codes": [
+          "中",
+          "十"
+        ],
+        "keys": [
+          "L",
+          "J"
+        ],
+        "full": "中十 (LJ)",
+        "cj_full": "中中竹田十 (LLHWJ)",
+        "secret": "速成首碼【中】(L) ＋ 尾碼【十】(J)",
+        "quickCode": "LJ"
+      },
+      {
+        "char": "術",
+        "codes": [
+          "竹",
+          "弓"
+        ],
+        "keys": [
+          "H",
+          "N"
+        ],
+        "full": "竹弓 (HN)",
+        "cj_full": "竹人戈金弓 (HOICN)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【弓】(N)",
+        "quickCode": "HN"
+      },
+      {
+        "char": "人",
+        "codes": [
+          "人"
+        ],
+        "keys": [
+          "O"
+        ],
+        "full": "人 (O)",
+        "cj_full": "人 (O)",
+        "secret": "速成首碼【人】(O)",
+        "quickCode": "O"
+      },
+      {
+        "char": "塞",
+        "codes": [
+          "十",
+          "土"
+        ],
+        "keys": [
+          "J",
+          "G"
+        ],
+        "full": "十土 (JG)",
+        "cj_full": "十廿金土 (JTCG)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【土】(G)",
+        "quickCode": "JG"
+      },
+      {
+        "char": "席",
+        "codes": [
+          "戈",
+          "月"
+        ],
+        "keys": [
+          "I",
+          "B"
+        ],
+        "full": "戈月 (IB)",
+        "cj_full": "戈廿中月 (ITLB)",
+        "secret": "速成首碼【戈】(I) ＋ 尾碼【月】(B)",
+        "quickCode": "IB"
+      },
+      {
+        "char": "示",
+        "codes": [
+          "一",
+          "火"
+        ],
+        "keys": [
+          "M",
+          "F"
+        ],
+        "full": "一火 (MF)",
+        "cj_full": "一一火 (MMF)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【火】(F)",
+        "quickCode": "MF"
+      },
+      {
+        "char": "奧",
+        "codes": [
+          "竹",
+          "大"
+        ],
+        "keys": [
+          "H",
+          "K"
+        ],
+        "full": "竹大 (HK)",
+        "cj_full": "竹月大 (HBK)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【大】(K)",
+        "quickCode": "HK"
+      },
+      {
+        "char": "即",
+        "codes": [
+          "日",
+          "中"
+        ],
+        "keys": [
+          "A",
+          "L"
+        ],
+        "full": "日中 (AL)",
+        "cj_full": "日戈尸中 (AISL)",
+        "secret": "速成首碼【日】(A) ＋ 尾碼【中】(L)",
+        "quickCode": "AL"
+      },
+      {
+        "char": "錯",
+        "codes": [
+          "金",
+          "日"
+        ],
+        "keys": [
+          "C",
+          "A"
+        ],
+        "full": "金日 (CA)",
+        "cj_full": "金廿日 (CTA)",
+        "secret": "速成首碼【金】(C) ＋ 尾碼【日】(A)",
+        "quickCode": "CA"
+      },
+      {
+        "char": "機",
+        "codes": [
+          "木",
+          "戈"
+        ],
+        "keys": [
+          "D",
+          "I"
+        ],
+        "full": "木戈 (DI)",
+        "cj_full": "木女戈戈 (DVII)",
+        "secret": "速成首碼【木】(D) ＋ 尾碼【戈】(I)",
+        "quickCode": "DI"
+      },
+      {
+        "char": "雄",
+        "codes": [
+          "大",
+          "土"
+        ],
+        "keys": [
+          "K",
+          "G"
+        ],
+        "full": "大土 (KG)",
+        "cj_full": "大戈人土 (KIOG)",
+        "secret": "速成首碼【大】(K) ＋ 尾碼【土】(G)",
+        "quickCode": "KG"
+      },
+      {
+        "char": "克",
+        "codes": [
+          "十",
+          "山"
+        ],
+        "keys": [
+          "J",
+          "U"
+        ],
+        "full": "十山 (JU)",
+        "cj_full": "十口竹山 (JRHU)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【山】(U)",
+        "quickCode": "JU"
+      },
+      {
+        "char": "解",
+        "codes": [
+          "弓",
+          "手"
+        ],
+        "keys": [
+          "N",
+          "Q"
+        ],
+        "full": "弓手 (NQ)",
+        "cj_full": "弓月尸竹手 (NBSHQ)",
+        "secret": "速成首碼【弓】(N) ＋ 尾碼【手】(Q)",
+        "quickCode": "NQ"
+      },
+      {
+        "char": "禮",
+        "codes": [
+          "戈",
+          "廿"
+        ],
+        "keys": [
+          "I",
+          "T"
+        ],
+        "full": "戈廿 (IT)",
+        "cj_full": "戈火廿田廿 (IFTWT)",
+        "secret": "速成首碼【戈】(I) ＋ 尾碼【廿】(T)",
+        "quickCode": "IT"
+      },
+      {
+        "char": "度",
+        "codes": [
+          "戈",
+          "水"
+        ],
+        "keys": [
+          "I",
+          "E"
+        ],
+        "full": "戈水 (IE)",
+        "cj_full": "戈廿水 (ITE)",
+        "secret": "速成首碼【戈】(I) ＋ 尾碼【水】(E)",
+        "quickCode": "IE"
+      }
+    ]
+  },
+  "w13_hw4": {
+    "key": "w13_hw4",
+    "week": "w13",
+    "weekName": "第13周",
+    "hwName": "功課4",
+    "title": "📅 第 13 周 功課 4 (案、所、從、醒... 50字)",
+    "words": [
+      {
+        "char": "案",
+        "codes": [
+          "十",
+          "木"
+        ],
+        "keys": [
+          "J",
+          "D"
+        ],
+        "full": "十木 (JD)",
+        "cj_full": "十女木 (JVD)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【木】(D)",
+        "quickCode": "JD"
+      },
+      {
+        "char": "所",
+        "codes": [
+          "竹",
+          "中"
+        ],
+        "keys": [
+          "H",
+          "L"
+        ],
+        "full": "竹中 (HL)",
+        "cj_full": "竹尸竹一中 (HSHML)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【中】(L)",
+        "quickCode": "HL"
+      },
+      {
+        "char": "從",
+        "codes": [
+          "竹",
+          "人"
+        ],
+        "keys": [
+          "H",
+          "O"
+        ],
+        "full": "竹人 (HO)",
+        "cj_full": "竹人人人人 (HOOOO)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【人】(O)",
+        "quickCode": "HO"
+      },
+      {
+        "char": "醒",
+        "codes": [
+          "一",
+          "一"
+        ],
+        "keys": [
+          "M",
+          "M"
+        ],
+        "full": "一一 (MM)",
+        "cj_full": "一田日竹一 (MWAHM)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【一】(M)",
+        "quickCode": "MM"
+      },
+      {
+        "char": "資",
+        "codes": [
+          "戈",
+          "金"
+        ],
+        "keys": [
+          "I",
+          "C"
+        ],
+        "full": "戈金 (IC)",
+        "cj_full": "戈人月山金 (IOBUC)",
+        "secret": "速成首碼【戈】(I) ＋ 尾碼【金】(C)",
+        "quickCode": "IC"
+      },
+      {
+        "char": "塊",
+        "codes": [
+          "土",
+          "戈"
+        ],
+        "keys": [
+          "G",
+          "I"
+        ],
+        "full": "土戈 (GI)",
+        "cj_full": "土竹山戈 (GHUI)",
+        "secret": "速成首碼【土】(G) ＋ 尾碼【戈】(I)",
+        "quickCode": "GI"
+      },
+      {
+        "char": "舊",
+        "codes": [
+          "廿",
+          "難"
+        ],
+        "keys": [
+          "T",
+          "X"
+        ],
+        "full": "廿難 (TX)",
+        "cj_full": "廿人土難 (TOGX)",
+        "secret": "速成首碼【廿】(T) ＋ 尾碼【難】(X)",
+        "quickCode": "TX"
+      },
+      {
+        "char": "留",
+        "codes": [
+          "竹",
+          "田"
+        ],
+        "keys": [
+          "H",
+          "W"
+        ],
+        "full": "竹田 (HW)",
+        "cj_full": "竹竹田 (HHW)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【田】(W)",
+        "quickCode": "HW"
+      },
+      {
+        "char": "將",
+        "codes": [
+          "女",
+          "戈"
+        ],
+        "keys": [
+          "V",
+          "I"
+        ],
+        "full": "女戈 (VI)",
+        "cj_full": "女一月木戈 (VMBDI)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【戈】(I)",
+        "quickCode": "VI"
+      },
+      {
+        "char": "啊",
+        "codes": [
+          "口",
+          "口"
+        ],
+        "keys": [
+          "R",
+          "R"
+        ],
+        "full": "口口 (RR)",
+        "cj_full": "口弓中口 (RNLR)",
+        "secret": "速成首碼【口】(R) ＋ 尾碼【口】(R)",
+        "quickCode": "RR"
+      },
+      {
+        "char": "管",
+        "codes": [
+          "竹",
+          "口"
+        ],
+        "keys": [
+          "H",
+          "R"
+        ],
+        "full": "竹口 (HR)",
+        "cj_full": "竹十口口 (HJRR)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【口】(R)",
+        "quickCode": "HR"
+      },
+      {
+        "char": "科",
+        "codes": [
+          "竹",
+          "十"
+        ],
+        "keys": [
+          "H",
+          "J"
+        ],
+        "full": "竹十 (HJ)",
+        "cj_full": "竹木卜十 (HDYJ)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【十】(J)",
+        "quickCode": "HJ"
+      },
+      {
+        "char": "濟",
+        "codes": [
+          "水",
+          "難"
+        ],
+        "keys": [
+          "E",
+          "X"
+        ],
+        "full": "水難 (EX)",
+        "cj_full": "水卜難 (EYX)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【難】(X)",
+        "quickCode": "EX"
+      },
+      {
+        "char": "形",
+        "codes": [
+          "一",
+          "竹"
+        ],
+        "keys": [
+          "M",
+          "H"
+        ],
+        "full": "一竹 (MH)",
+        "cj_full": "一廿竹竹竹 (MTHHH)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【竹】(H)",
+        "quickCode": "MH"
+      },
+      {
+        "char": "宮",
+        "codes": [
+          "十",
+          "口"
+        ],
+        "keys": [
+          "J",
+          "R"
+        ],
+        "full": "十口 (JR)",
+        "cj_full": "十口竹口 (JRHR)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【口】(R)",
+        "quickCode": "JR"
+      },
+      {
+        "char": "路",
+        "codes": [
+          "口",
+          "口"
+        ],
+        "keys": [
+          "R",
+          "R"
+        ],
+        "full": "口口 (RR)",
+        "cj_full": "口一竹水口 (RMHER)",
+        "secret": "速成首碼【口】(R) ＋ 尾碼【口】(R)",
+        "quickCode": "RR"
+      },
+      {
+        "char": "拍",
+        "codes": [
+          "手",
+          "日"
+        ],
+        "keys": [
+          "Q",
+          "A"
+        ],
+        "full": "手日 (QA)",
+        "cj_full": "手竹日 (QHA)",
+        "secret": "速成首碼【手】(Q) ＋ 尾碼【日】(A)",
+        "quickCode": "QA"
+      },
+      {
+        "char": "搖",
+        "codes": [
+          "手",
+          "山"
+        ],
+        "keys": [
+          "Q",
+          "U"
+        ],
+        "full": "手山 (QU)",
+        "cj_full": "手月人山 (QBOU)",
+        "secret": "速成首碼【手】(Q) ＋ 尾碼【山】(U)",
+        "quickCode": "QU"
+      },
+      {
+        "char": "斯",
+        "codes": [
+          "廿",
+          "中"
+        ],
+        "keys": [
+          "T",
+          "L"
+        ],
+        "full": "廿中 (TL)",
+        "cj_full": "廿金竹一中 (TCHML)",
+        "secret": "速成首碼【廿】(T) ＋ 尾碼【中】(L)",
+        "quickCode": "TL"
+      },
+      {
+        "char": "察",
+        "codes": [
+          "十",
+          "火"
+        ],
+        "keys": [
+          "J",
+          "F"
+        ],
+        "full": "十火 (JF)",
+        "cj_full": "十月人火 (JBOF)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【火】(F)",
+        "quickCode": "JF"
+      },
+      {
+        "char": "做",
+        "codes": [
+          "人",
+          "大"
+        ],
+        "keys": [
+          "O",
+          "K"
+        ],
+        "full": "人大 (OK)",
+        "cj_full": "人十口大 (OJRK)",
+        "secret": "速成首碼【人】(O) ＋ 尾碼【大】(K)",
+        "quickCode": "OK"
+      },
+      {
+        "char": "之",
+        "codes": [
+          "戈",
+          "人"
+        ],
+        "keys": [
+          "I",
+          "O"
+        ],
+        "full": "戈人 (IO)",
+        "cj_full": "戈弓人 (INO)",
+        "secret": "速成首碼【戈】(I) ＋ 尾碼【人】(O)",
+        "quickCode": "IO"
+      },
+      {
+        "char": "升",
+        "codes": [
+          "竹",
+          "廿"
+        ],
+        "keys": [
+          "H",
+          "T"
+        ],
+        "full": "竹廿 (HT)",
+        "cj_full": "竹廿 (HT)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【廿】(T)",
+        "quickCode": "HT"
+      },
+      {
+        "char": "紀",
+        "codes": [
+          "女",
+          "山"
+        ],
+        "keys": [
+          "V",
+          "U"
+        ],
+        "full": "女山 (VU)",
+        "cj_full": "女火尸山 (VFSU)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【山】(U)",
+        "quickCode": "VU"
+      },
+      {
+        "char": "議",
+        "codes": [
+          "卜",
+          "戈"
+        ],
+        "keys": [
+          "Y",
+          "I"
+        ],
+        "full": "卜戈 (YI)",
+        "cj_full": "卜口廿土戈 (YRTGI)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【戈】(I)",
+        "quickCode": "YI"
+      },
+      {
+        "char": "點",
+        "codes": [
+          "田",
+          "口"
+        ],
+        "keys": [
+          "W",
+          "R"
+        ],
+        "full": "田口 (WR)",
+        "cj_full": "田火卜口 (WFYR)",
+        "secret": "速成首碼【田】(W) ＋ 尾碼【口】(R)",
+        "quickCode": "WR"
+      },
+      {
+        "char": "戲",
+        "codes": [
+          "卜",
+          "戈"
+        ],
+        "keys": [
+          "Y",
+          "I"
+        ],
+        "full": "卜戈 (YI)",
+        "cj_full": "卜廿戈 (YTI)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【戈】(I)",
+        "quickCode": "YI"
+      },
+      {
+        "char": "交",
+        "codes": [
+          "卜",
+          "大"
+        ],
+        "keys": [
+          "Y",
+          "K"
+        ],
+        "full": "卜大 (YK)",
+        "cj_full": "卜金大 (YCK)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【大】(K)",
+        "quickCode": "YK"
+      },
+      {
+        "char": "結",
+        "codes": [
+          "女",
+          "口"
+        ],
+        "keys": [
+          "V",
+          "R"
+        ],
+        "full": "女口 (VR)",
+        "cj_full": "女火土口 (VFGR)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【口】(R)",
+        "quickCode": "VR"
+      },
+      {
+        "char": "左",
+        "codes": [
+          "大",
+          "一"
+        ],
+        "keys": [
+          "K",
+          "M"
+        ],
+        "full": "大一 (KM)",
+        "cj_full": "大一 (KM)",
+        "secret": "速成首碼【大】(K) ＋ 尾碼【一】(M)",
+        "quickCode": "KM"
+      },
+      {
+        "char": "況",
+        "codes": [
+          "水",
+          "山"
+        ],
+        "keys": [
+          "E",
+          "U"
+        ],
+        "full": "水山 (EU)",
+        "cj_full": "水口竹山 (ERHU)",
+        "secret": "速成首碼【水】(E) ＋ 尾碼【山】(U)",
+        "quickCode": "EU"
+      },
+      {
+        "char": "葉",
+        "codes": [
+          "廿",
+          "木"
+        ],
+        "keys": [
+          "T",
+          "D"
+        ],
+        "full": "廿木 (TD)",
+        "cj_full": "廿心廿木 (TPTD)",
+        "secret": "速成首碼【廿】(T) ＋ 尾碼【木】(D)",
+        "quickCode": "TD"
+      },
+      {
+        "char": "勞",
+        "codes": [
+          "火",
+          "尸"
+        ],
+        "keys": [
+          "F",
+          "S"
+        ],
+        "full": "火尸 (FS)",
+        "cj_full": "火火月大尸 (FFBKS)",
+        "secret": "速成首碼【火】(F) ＋ 尾碼【尸】(S)",
+        "quickCode": "FS"
+      },
+      {
+        "char": "考",
+        "codes": [
+          "十",
+          "尸"
+        ],
+        "keys": [
+          "J",
+          "S"
+        ],
+        "full": "十尸 (JS)",
+        "cj_full": "十大一尸 (JKMS)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【尸】(S)",
+        "quickCode": "JS"
+      },
+      {
+        "char": "系",
+        "codes": [
+          "竹",
+          "火"
+        ],
+        "keys": [
+          "H",
+          "F"
+        ],
+        "full": "竹火 (HF)",
+        "cj_full": "竹女戈火 (HVIF)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【火】(F)",
+        "quickCode": "HF"
+      },
+      {
+        "char": "名",
+        "codes": [
+          "弓",
+          "口"
+        ],
+        "keys": [
+          "N",
+          "R"
+        ],
+        "full": "弓口 (NR)",
+        "cj_full": "弓戈口 (NIR)",
+        "secret": "速成首碼【弓】(N) ＋ 尾碼【口】(R)",
+        "quickCode": "NR"
+      },
+      {
+        "char": "亡",
+        "codes": [
+          "卜",
+          "女"
+        ],
+        "keys": [
+          "Y",
+          "V"
+        ],
+        "full": "卜女 (YV)",
+        "cj_full": "卜女 (YV)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【女】(V)",
+        "quickCode": "YV"
+      },
+      {
+        "char": "飯",
+        "codes": [
+          "人",
+          "水"
+        ],
+        "keys": [
+          "O",
+          "E"
+        ],
+        "full": "人水 (OE)",
+        "cj_full": "人戈竹水 (OIHE)",
+        "secret": "速成首碼【人】(O) ＋ 尾碼【水】(E)",
+        "quickCode": "OE"
+      },
+      {
+        "char": "較",
+        "codes": [
+          "十",
+          "大"
+        ],
+        "keys": [
+          "J",
+          "K"
+        ],
+        "full": "十大 (JK)",
+        "cj_full": "十十卜金大 (JJYCK)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【大】(K)",
+        "quickCode": "JK"
+      },
+      {
+        "char": "姐",
+        "codes": [
+          "女",
+          "一"
+        ],
+        "keys": [
+          "V",
+          "M"
+        ],
+        "full": "女一 (VM)",
+        "cj_full": "女月一 (VBM)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【一】(M)",
+        "quickCode": "VM"
+      },
+      {
+        "char": "可",
+        "codes": [
+          "一",
+          "口"
+        ],
+        "keys": [
+          "M",
+          "R"
+        ],
+        "full": "一口 (MR)",
+        "cj_full": "一弓口 (MNR)",
+        "secret": "速成首碼【一】(M) ＋ 尾碼【口】(R)",
+        "quickCode": "MR"
+      },
+      {
+        "char": "文",
+        "codes": [
+          "卜",
+          "大"
+        ],
+        "keys": [
+          "Y",
+          "K"
+        ],
+        "full": "卜大 (YK)",
+        "cj_full": "卜大 (YK)",
+        "secret": "速成首碼【卜】(Y) ＋ 尾碼【大】(K)",
+        "quickCode": "YK"
+      },
+      {
+        "char": "了",
+        "codes": [
+          "弓",
+          "弓"
+        ],
+        "keys": [
+          "N",
+          "N"
+        ],
+        "full": "弓弓 (NN)",
+        "cj_full": "弓弓 (NN)",
+        "secret": "速成首碼【弓】(N) ＋ 尾碼【弓】(N)",
+        "quickCode": "NN"
+      },
+      {
+        "char": "獎",
+        "codes": [
+          "女",
+          "大"
+        ],
+        "keys": [
+          "V",
+          "K"
+        ],
+        "full": "女大 (VK)",
+        "cj_full": "女戈戈大 (VIIK)",
+        "secret": "速成首碼【女】(V) ＋ 尾碼【大】(K)",
+        "quickCode": "VK"
+      },
+      {
+        "char": "教",
+        "codes": [
+          "十",
+          "大"
+        ],
+        "keys": [
+          "J",
+          "K"
+        ],
+        "full": "十大 (JK)",
+        "cj_full": "十木人大 (JDOK)",
+        "secret": "速成首碼【十】(J) ＋ 尾碼【大】(K)",
+        "quickCode": "JK"
+      },
+      {
+        "char": "簡",
+        "codes": [
+          "竹",
+          "日"
+        ],
+        "keys": [
+          "H",
+          "A"
+        ],
+        "full": "竹日 (HA)",
+        "cj_full": "竹日弓日 (HANA)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【日】(A)",
+        "quickCode": "HA"
+      },
+      {
+        "char": "使",
+        "codes": [
+          "人",
+          "大"
+        ],
+        "keys": [
+          "O",
+          "K"
+        ],
+        "full": "人大 (OK)",
+        "cj_full": "人十中大 (OJLK)",
+        "secret": "速成首碼【人】(O) ＋ 尾碼【大】(K)",
+        "quickCode": "OK"
+      },
+      {
+        "char": "另",
+        "codes": [
+          "口",
+          "尸"
+        ],
+        "keys": [
+          "R",
+          "S"
+        ],
+        "full": "口尸 (RS)",
+        "cj_full": "口大尸 (RKS)",
+        "secret": "速成首碼【口】(R) ＋ 尾碼【尸】(S)",
+        "quickCode": "RS"
+      },
+      {
+        "char": "身",
+        "codes": [
+          "竹",
+          "竹"
+        ],
+        "keys": [
+          "H",
+          "H"
+        ],
+        "full": "竹竹 (HH)",
+        "cj_full": "竹難竹 (HXH)",
+        "secret": "速成首碼【竹】(H) ＋ 尾碼【竹】(H)",
+        "quickCode": "HH"
+      },
+      {
+        "char": "分",
+        "codes": [
+          "金",
+          "竹"
+        ],
+        "keys": [
+          "C",
+          "H"
+        ],
+        "full": "金竹 (CH)",
+        "cj_full": "金尸竹 (CSH)",
+        "secret": "速成首碼【金】(C) ＋ 尾碼【竹】(H)",
+        "quickCode": "CH"
+      }
+    ]
   }
 };
 
@@ -34900,18 +40721,18 @@ const MASTER_CJ3_DICT = {
     "char": "赤",
     "codes": [
       "土",
-      "竹",
+      "中",
       "弓",
       "金"
     ],
     "keys": [
       "G",
-      "H",
+      "L",
       "N",
       "C"
     ],
-    "full": "土竹弓金 (GHNC)",
-    "secret": "赤：土竹弓金 (GHNC)",
+    "full": "土中弓金 (GLNC)",
+    "secret": "赤：土中弓金 (GLNC)",
     "quickCode": "GC"
   },
   "景": {
@@ -34983,21 +40804,21 @@ const MASTER_CJ3_DICT = {
     "quickCode": "GA"
   },
   "沒": {
-  "char": "沒",
-  "codes": [
-    "水",
-    "弓",
-    "水"
-  ],
-  "keys": [
-    "E",
-    "N",
-    "E"
-  ],
-  "full": "水弓水 (ENE)",
-  "secret": "沒：水弓水 (ENE)",
-  "quickCode": "EE"
-},
+    "char": "沒",
+    "codes": [
+      "水",
+      "弓",
+      "水"
+    ],
+    "keys": [
+      "E",
+      "N",
+      "E"
+    ],
+    "full": "水弓水 (ENE)",
+    "secret": "沒：水弓水 (ENE)",
+    "quickCode": "EE"
+  },
   "受": {
     "char": "受",
     "codes": [
@@ -35678,17 +41499,17 @@ const MASTER_CJ3_DICT = {
       "木",
       "廿",
       "土",
-      "人"
+      "水"
     ],
     "keys": [
       "D",
       "T",
       "G",
-      "O"
+      "E"
     ],
-    "full": "木廿土人 (DTGO)",
-    "secret": "樣：木廿土人 (DTGO)",
-    "quickCode": "DO"
+    "full": "木廿土水 (DTGE)",
+    "secret": "樣：木廿土水 (DTGE)",
+    "quickCode": "DE"
   },
   "標": {
     "char": "標",
@@ -36245,25 +42066,25 @@ const MASTER_CJ3_DICT = {
     "quickCode": "JN"
   },
   "陣": {
-  "char": "陣",
-  "codes": [
-    "弓",
-    "中",
-    "十",
-    "田",
-    "十"
-  ],
-  "keys": [
-    "N",
-    "L",
-    "J",
-    "W",
-    "J"
-  ],
-  "full": "弓中十田十 (NLJWJ)",
-  "secret": "陣：弓中十田十 (NLJWJ)",
-  "quickCode": "NJ"
-},
+    "char": "陣",
+    "codes": [
+      "弓",
+      "中",
+      "十",
+      "田",
+      "十"
+    ],
+    "keys": [
+      "N",
+      "L",
+      "J",
+      "W",
+      "J"
+    ],
+    "full": "弓中十田十 (NLJWJ)",
+    "secret": "陣：弓中十田十 (NLJWJ)",
+    "quickCode": "NJ"
+  },
   "箭": {
     "char": "箭",
     "codes": [
@@ -36376,18 +42197,18 @@ const MASTER_CJ3_DICT = {
       "一",
       "土",
       "人",
-      "一",
+      "戈",
       "弓"
     ],
     "keys": [
       "M",
       "G",
       "O",
-      "M",
+      "I",
       "N"
     ],
-    "full": "一土人一弓 (MGOMN)",
-    "secret": "琴：一土人一弓 (MGOMN)",
+    "full": "一土人戈弓 (MGOIN)",
+    "secret": "琴：一土人戈弓 (MGOIN)",
     "quickCode": "MN"
   },
   "序": {
@@ -36738,18 +42559,20 @@ const MASTER_CJ3_DICT = {
     "char": "歷",
     "codes": [
       "一",
-      "竹",
       "木",
+      "卜",
+      "中",
       "一"
     ],
     "keys": [
       "M",
-      "H",
       "D",
+      "Y",
+      "L",
       "M"
     ],
-    "full": "一竹木一 (MHDM)",
-    "secret": "歷：一竹木一 (MHDM)",
+    "full": "一木卜中一 (MDYLM)",
+    "secret": "歷：一木卜中一 (MDYLM)",
     "quickCode": "MM"
   },
   "雲": {
@@ -36973,14 +42796,18 @@ const MASTER_CJ3_DICT = {
   "工": {
     "char": "工",
     "codes": [
+      "一",
+      "中",
       "一"
     ],
     "keys": [
+      "M",
+      "L",
       "M"
     ],
-    "full": "一 (M)",
-    "secret": "工：一 (M)",
-    "quickCode": "M"
+    "full": "一中一 (MLM)",
+    "secret": "工：一中一 (MLM)",
+    "quickCode": "MM"
   },
   "畫": {
     "char": "畫",
@@ -37055,17 +42882,19 @@ const MASTER_CJ3_DICT = {
     "codes": [
       "竹",
       "弓",
+      "竹",
       "中",
       "戈"
     ],
     "keys": [
       "H",
       "N",
+      "H",
       "L",
       "I"
     ],
-    "full": "竹弓中戈 (HNLI)",
-    "secret": "風：竹弓中戈 (HNLI)",
+    "full": "竹弓竹中戈 (HNHLI)",
+    "secret": "風：竹弓竹中戈 (HNHLI)",
     "quickCode": "HI"
   },
   "術": {
@@ -37441,17 +43270,17 @@ const MASTER_CJ3_DICT = {
     "codes": [
       "月",
       "弓",
-      "日",
+      "山",
       "戈"
     ],
     "keys": [
       "B",
       "N",
-      "A",
+      "U",
       "I"
     ],
-    "full": "月弓日戈 (BNAI)",
-    "secret": "冤：月弓日戈 (BNAI)",
+    "full": "月弓山戈 (BNUI)",
+    "secret": "冤：月弓山戈 (BNUI)",
     "quickCode": "BI"
   },
   "炙": {
@@ -37534,15 +43363,17 @@ const MASTER_CJ3_DICT = {
     "char": "朮",
     "codes": [
       "戈",
-      "木"
+      "十",
+      "金"
     ],
     "keys": [
       "I",
-      "D"
+      "J",
+      "C"
     ],
-    "full": "戈木 (ID)",
-    "secret": "朮：戈木 (ID)",
-    "quickCode": "ID"
+    "full": "戈十金 (IJC)",
+    "secret": "朮：戈十金 (IJC)",
+    "quickCode": "IC"
   },
   "材": {
     "char": "材",
@@ -38281,25 +44112,25 @@ const MASTER_CJ3_DICT = {
     "quickCode": "IM"
   },
   "行": {
-  "char": "行",
-  "codes": [
-    "竹",
-    "人",
-    "一",
-    "一",
-    "弓"
-  ],
-  "keys": [
-    "H",
-    "O",
-    "M",
-    "M",
-    "N"
-  ],
-  "full": "竹人一一弓 (HOMMN)",
-  "secret": "行：竹人一一弓 (HOMMN)",
-  "quickCode": "HN"
-},
+    "char": "行",
+    "codes": [
+      "竹",
+      "人",
+      "一",
+      "一",
+      "弓"
+    ],
+    "keys": [
+      "H",
+      "O",
+      "M",
+      "M",
+      "N"
+    ],
+    "full": "竹人一一弓 (HOMMN)",
+    "secret": "行：竹人一一弓 (HOMMN)",
+    "quickCode": "HN"
+  },
   "微": {
     "char": "微",
     "codes": [
@@ -38430,19 +44261,19 @@ const MASTER_CJ3_DICT = {
     "char": "強",
     "codes": [
       "弓",
-      "口",
       "戈",
+      "中",
       "戈"
     ],
     "keys": [
       "N",
-      "R",
       "I",
+      "L",
       "I"
     ],
-    "full": "弓口戈戈 (NRII)",
-    "secret": "強：弓口戈戈 (NRII)",
-    "quickCode": "RI"
+    "full": "弓戈中戈 (NILI)",
+    "secret": "強：弓戈中戈 (NILI)",
+    "quickCode": "NI"
   },
   "鬥": {
     "char": "鬥",
@@ -39794,7 +45625,7 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "一女弓一 (MVNM)",
     "secret": "互：一女弓一 (MVNM)",
-    "quickCode": "NM"
+    "quickCode": "MM"
   },
   "充": {
     "char": "充",
@@ -39819,17 +45650,17 @@ const MASTER_CJ3_DICT = {
     "codes": [
       "竹",
       "難",
-      "月",
+      "卜",
       "金"
     ],
     "keys": [
       "H",
       "X",
-      "B",
+      "Y",
       "C"
     ],
-    "full": "竹難月金 (HXBC)",
-    "secret": "與：竹難月金 (HXBC)",
+    "full": "竹難卜金 (HXYC)",
+    "secret": "與：竹難卜金 (HXYC)",
     "quickCode": "HC"
   },
   "商": {
@@ -39848,7 +45679,7 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "卜金月口 (YCBR)",
     "secret": "商：卜金月口 (YCBR)",
-    "quickCode": "BR"
+    "quickCode": "YR"
   },
   "為": {
     "char": "為",
@@ -39866,7 +45697,7 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "戈大弓火 (IKNF)",
     "secret": "為：戈大弓火 (IKNF)",
-    "quickCode": "NF"
+    "quickCode": "IF"
   },
   "真": {
     "char": "真",
@@ -40416,7 +46247,7 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "大中田山 (KLWU)",
     "secret": "奄：大中田山 (KLWU)",
-    "quickCode": "LU"
+    "quickCode": "KU"
   },
   "淹": {
     "char": "淹",
@@ -40424,18 +46255,16 @@ const MASTER_CJ3_DICT = {
       "水",
       "大",
       "中",
-      "田",
       "山"
     ],
     "keys": [
       "E",
       "K",
       "L",
-      "W",
       "U"
     ],
-    "full": "水大中田山 (EKLWU)",
-    "secret": "淹：水大中田山 (EKLWU)",
+    "full": "水大中山 (EKLU)",
+    "secret": "淹：水大中山 (EKLU)",
     "quickCode": "EU"
   },
   "吏": {
@@ -40458,16 +46287,16 @@ const MASTER_CJ3_DICT = {
     "char": "婁",
     "codes": [
       "中",
-      "中",
+      "日",
       "女"
     ],
     "keys": [
       "L",
-      "L",
+      "A",
       "V"
     ],
-    "full": "中中女 (LLV)",
-    "secret": "婁：中中女 (LLV)",
+    "full": "中日女 (LAV)",
+    "secret": "婁：中日女 (LAV)",
     "quickCode": "LV"
   },
   "縷": {
@@ -40476,18 +46305,18 @@ const MASTER_CJ3_DICT = {
       "女",
       "火",
       "中",
-      "中",
+      "日",
       "女"
     ],
     "keys": [
       "V",
       "F",
       "L",
-      "L",
+      "A",
       "V"
     ],
-    "full": "女火中中女 (VFLLV)",
-    "secret": "縷：女火中中女 (VFLLV)",
+    "full": "女火中日女 (VFLAV)",
+    "secret": "縷：女火中日女 (VFLAV)",
     "quickCode": "VV"
   },
   "向": {
@@ -40509,22 +46338,22 @@ const MASTER_CJ3_DICT = {
   "師": {
     "char": "師",
     "codes": [
-      "戈",
       "竹",
+      "口",
       "一",
       "中",
       "月"
     ],
     "keys": [
-      "I",
       "H",
+      "R",
       "M",
       "L",
       "B"
     ],
-    "full": "戈竹一中月 (IHMLB)",
-    "secret": "師：戈竹一中月 (IHMLB)",
-    "quickCode": "IB"
+    "full": "竹口一中月 (HRMLB)",
+    "secret": "師：竹口一中月 (HRMLB)",
+    "quickCode": "HB"
   },
   "永": {
     "char": "永",
@@ -40752,7 +46581,7 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "廿心口 (TPR)",
     "secret": "苟：廿心口 (TPR)",
-    "quickCode": "PR"
+    "quickCode": "TR"
   },
   "泵": {
     "char": "泵",
@@ -40873,17 +46702,17 @@ const MASTER_CJ3_DICT = {
     "codes": [
       "十",
       "金",
-      "人",
+      "竹",
       "尸"
     ],
     "keys": [
       "J",
       "C",
-      "O",
+      "H",
       "S"
     ],
-    "full": "十金人尸 (JCOS)",
-    "secret": "窄：十金人尸 (JCOS)",
+    "full": "十金竹尸 (JCHS)",
+    "secret": "窄：十金竹尸 (JCHS)",
     "quickCode": "JS"
   },
   "帚": {
@@ -40996,7 +46825,7 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "廿金心 (TCP)",
     "secret": "恭：廿金心 (TCP)",
-    "quickCode": "CP"
+    "quickCode": "TP"
   },
   "皿": {
     "char": "皿",
@@ -41092,7 +46921,7 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "卜月土口 (YBGR)",
     "secret": "週：卜月土口 (YBGR)",
-    "quickCode": "BR"
+    "quickCode": "YR"
   },
   "幸": {
     "char": "幸",
@@ -41227,23 +47056,23 @@ const MASTER_CJ3_DICT = {
     "quickCode": "MB"
   },
   "葉": {
-  "char": "葉",
-  "codes": [
-    "廿",
-    "心",
-    "廿",
-    "木"
-  ],
-  "keys": [
-    "T",
-    "P",
-    "T",
-    "D"
-  ],
-  "full": "廿心廿木 (TPTD)",
-  "secret": "葉：廿心廿木 (TPTD)",
-  "quickCode": "TD"
-},
+    "char": "葉",
+    "codes": [
+      "廿",
+      "心",
+      "廿",
+      "木"
+    ],
+    "keys": [
+      "T",
+      "P",
+      "T",
+      "D"
+    ],
+    "full": "廿心廿木 (TPTD)",
+    "secret": "葉：廿心廿木 (TPTD)",
+    "quickCode": "TD"
+  },
   "泄": {
     "char": "泄",
     "codes": [
@@ -41418,16 +47247,16 @@ const MASTER_CJ3_DICT = {
     "char": "拳",
     "codes": [
       "火",
-      "人",
+      "手",
       "手"
     ],
     "keys": [
       "F",
-      "O",
+      "Q",
       "Q"
     ],
-    "full": "火人手 (FOQ)",
-    "secret": "拳：火人手 (FOQ)",
+    "full": "火手手 (FQQ)",
+    "secret": "拳：火手手 (FQQ)",
     "quickCode": "FQ"
   },
   "脊": {
@@ -41620,7 +47449,7 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "竹手月山 (HQBU)",
     "secret": "看：竹手月山 (HQBU)",
-    "quickCode": "QU"
+    "quickCode": "HU"
   },
   "們": {
     "char": "們",
@@ -41639,25 +47468,25 @@ const MASTER_CJ3_DICT = {
     "quickCode": "ON"
   },
   "現": {
-  "char": "現",
-  "codes": [
-    "一",
-    "土",
-    "月",
-    "山",
-    "山"
-  ],
-  "keys": [
-    "M",
-    "G",
-    "B",
-    "U",
-    "U"
-  ],
-  "full": "一土月山山 (MGBUU)",
-  "secret": "現：一土月山山 (MGBUU)",
-  "quickCode": "MU"
-},
+    "char": "現",
+    "codes": [
+      "一",
+      "土",
+      "月",
+      "山",
+      "山"
+    ],
+    "keys": [
+      "M",
+      "G",
+      "B",
+      "U",
+      "U"
+    ],
+    "full": "一土月山山 (MGBUU)",
+    "secret": "現：一土月山山 (MGBUU)",
+    "quickCode": "MU"
+  },
   "隊": {
     "char": "隊",
     "codes": [
@@ -41714,7 +47543,7 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "竹月月山山 (HBBUU)",
     "secret": "覺：竹月月山山 (HBBUU)",
-    "quickCode": "BU"
+    "quickCode": "HU"
   },
   "降": {
     "char": "降",
@@ -41861,17 +47690,17 @@ const MASTER_CJ3_DICT = {
     "codes": [
       "女",
       "竹",
-      "中",
+      "難",
       "水"
     ],
     "keys": [
       "V",
       "H",
-      "L",
+      "X",
       "E"
     ],
-    "full": "女竹中水 (VHLE)",
-    "secret": "嫂：女竹中水 (VHLE)",
+    "full": "女竹難水 (VHXE)",
+    "secret": "嫂：女竹難水 (VHXE)",
     "quickCode": "VE"
   },
   "慶": {
@@ -42249,19 +48078,19 @@ const MASTER_CJ3_DICT = {
     "codes": [
       "月",
       "金",
-      "人",
-      "戈",
-      "口"
+      "金",
+      "一",
+      "金"
     ],
     "keys": [
       "B",
       "C",
-      "O",
-      "I",
-      "R"
+      "C",
+      "M",
+      "C"
     ],
-    "full": "月金人戈口 (BCOIR)",
-    "secret": "賺：月金人戈口 (BCOIR)",
+    "full": "月金金一金 (BCCMC)",
+    "secret": "賺：月金金一金 (BCCMC)",
     "quickCode": "BC"
   },
   "舀": {
@@ -42468,18 +48297,18 @@ const MASTER_CJ3_DICT = {
     "char": "盥",
     "codes": [
       "竹",
-      "水",
+      "難",
       "月",
       "廿"
     ],
     "keys": [
       "H",
-      "E",
+      "X",
       "B",
       "T"
     ],
-    "full": "竹水月廿 (HEBT)",
-    "secret": "盥：竹水月廿 (HEBT)",
+    "full": "竹難月廿 (HXBT)",
+    "secret": "盥：竹難月廿 (HXBT)",
     "quickCode": "HT"
   },
   "搜": {
@@ -42523,19 +48352,19 @@ const MASTER_CJ3_DICT = {
     "codes": [
       "竹",
       "難",
-      "尸",
-      "一",
+      "女",
+      "卜",
       "女"
     ],
     "keys": [
       "H",
       "X",
-      "S",
-      "M",
+      "V",
+      "Y",
       "V"
     ],
-    "full": "竹難尸一女 (HXSMV)",
-    "secret": "鼠：竹難尸一女 (HXSMV)",
+    "full": "竹難女卜女 (HXVYV)",
+    "secret": "鼠：竹難女卜女 (HXVYV)",
     "quickCode": "HV"
   },
   "諂": {
@@ -42598,16 +48427,18 @@ const MASTER_CJ3_DICT = {
     "char": "輿",
     "codes": [
       "竹",
-      "一",
+      "難",
+      "十",
       "金"
     ],
     "keys": [
       "H",
-      "M",
+      "X",
+      "J",
       "C"
     ],
-    "full": "竹一金 (HMC)",
-    "secret": "輿：竹一金 (HMC)",
+    "full": "竹難十金 (HXJC)",
+    "secret": "輿：竹難十金 (HXJC)",
     "quickCode": "HC"
   },
   "詔": {
@@ -42783,7 +48614,6 @@ const MASTER_CJ3_DICT = {
     "codes": [
       "竹",
       "弓",
-      "弓",
       "日",
       "一",
       "竹"
@@ -42791,34 +48621,33 @@ const MASTER_CJ3_DICT = {
     "keys": [
       "H",
       "N",
-      "N",
       "A",
       "M",
       "H"
     ],
-    "full": "竹弓弓日一竹 (HNNAMH)",
-    "secret": "颺：竹弓弓日一竹 (HNNAMH)",
-    "quickCode": "MH"
+    "full": "竹弓日一竹 (HNAMH)",
+    "secret": "颺：竹弓日一竹 (HNAMH)",
+    "quickCode": "HH"
   },
   "稿": {
     "char": "稿",
     "codes": [
       "竹",
       "木",
+      "卜",
       "口",
-      "月",
-      "木"
+      "月"
     ],
     "keys": [
       "H",
       "D",
+      "Y",
       "R",
-      "B",
-      "D"
+      "B"
     ],
-    "full": "竹木口月木 (HDRBD)",
-    "secret": "稿：竹木口月木 (HDRBD)",
-    "quickCode": "HD"
+    "full": "竹木卜口月 (HDYRB)",
+    "secret": "稿：竹木卜口月 (HDYRB)",
+    "quickCode": "HB"
   },
   "醇": {
     "char": "醇",
@@ -42843,20 +48672,22 @@ const MASTER_CJ3_DICT = {
   "魑": {
     "char": "魑",
     "codes": [
-      "水",
+      "竹",
+      "戈",
       "卜",
       "山",
       "月"
     ],
     "keys": [
-      "E",
+      "H",
+      "I",
       "Y",
       "U",
       "B"
     ],
-    "full": "水卜山月 (EYUB)",
-    "secret": "魑：水卜山月 (EYUB)",
-    "quickCode": "EB"
+    "full": "竹戈卜山月 (HIYUB)",
+    "secret": "魑：竹戈卜山月 (HIYUB)",
+    "quickCode": "HB"
   },
   "裊": {
     "char": "裊",
@@ -42970,7 +48801,7 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "廿卜十十 (TYJJ)",
     "secret": "蓮：廿卜十十 (TYJJ)",
-    "quickCode": "YJ"
+    "quickCode": "TJ"
   },
   "條": {
     "char": "條",
@@ -43012,18 +48843,18 @@ const MASTER_CJ3_DICT = {
     "char": "候",
     "codes": [
       "人",
+      "中",
       "弓",
-      "一",
       "大"
     ],
     "keys": [
       "O",
+      "L",
       "N",
-      "M",
       "K"
     ],
-    "full": "人弓一大 (ONMK)",
-    "secret": "候：人弓一大 (ONMK)",
+    "full": "人中弓大 (OLNK)",
+    "secret": "候：人中弓大 (OLNK)",
     "quickCode": "OK"
   },
   "哪": {
@@ -43357,15 +49188,17 @@ const MASTER_CJ3_DICT = {
     "codes": [
       "一",
       "一",
+      "女",
       "尸"
     ],
     "keys": [
       "M",
       "M",
+      "V",
       "S"
     ],
-    "full": "一一尸 (MMS)",
-    "secret": "巧：一一尸 (MMS)",
+    "full": "一一女尸 (MMVS)",
+    "secret": "巧：一一女尸 (MMVS)",
     "quickCode": "MS"
   },
   "目": {
@@ -43416,7 +49249,7 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "水戈弓水 (EINE)",
     "secret": "泳：水戈弓水 (EINE)",
-    "quickCode": "IE"
+    "quickCode": "EE"
   },
   "倫": {
     "char": "倫",
@@ -43513,22 +49346,20 @@ const MASTER_CJ3_DICT = {
   "夠": {
     "char": "夠",
     "codes": [
-      "心",
-      "口",
       "弓",
-      "戈",
-      "弓"
+      "弓",
+      "心",
+      "口"
     ],
     "keys": [
-      "P",
-      "R",
       "N",
-      "I",
-      "N"
+      "N",
+      "P",
+      "R"
     ],
-    "full": "心口弓戈弓 (PRNIN)",
-    "secret": "夠：心口弓戈弓 (PRNIN)",
-    "quickCode": "PN"
+    "full": "弓弓心口 (NNPR)",
+    "secret": "夠：弓弓心口 (NNPR)",
+    "quickCode": "NR"
   },
   "齡": {
     "char": "齡",
@@ -43830,7 +49661,7 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "一口木竹水 (MRDHE)",
     "secret": "破：一口木竹水 (MRDHE)",
-    "quickCode": "RE"
+    "quickCode": "ME"
   },
   "去": {
     "char": "去",
@@ -43964,27 +49795,27 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "女火弓竹水 (VFNHE)",
     "secret": "級：女火弓竹水 (VFNHE)",
-    "quickCode": "NE"
+    "quickCode": "VE"
   },
   "確": {
     "char": "確",
     "codes": [
       "一",
       "口",
-      "弓",
+      "人",
       "月",
       "土"
     ],
     "keys": [
       "M",
       "R",
-      "N",
+      "O",
       "B",
       "G"
     ],
-    "full": "一口弓月土 (MRNBG)",
-    "secret": "確：一口弓月土 (MRNBG)",
-    "quickCode": "MR"
+    "full": "一口人月土 (MROBG)",
+    "secret": "確：一口人月土 (MROBG)",
+    "quickCode": "MG"
   },
   "票": {
     "char": "票",
@@ -44144,7 +49975,7 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "戈弓大土 (INKG)",
     "secret": "庭：戈弓大土 (INKG)",
-    "quickCode": "NG"
+    "quickCode": "IG"
   },
   "拿": {
     "char": "拿",
@@ -44222,15 +50053,19 @@ const MASTER_CJ3_DICT = {
     "char": "氣",
     "codes": [
       "人",
-      "弓"
+      "弓",
+      "火",
+      "木"
     ],
     "keys": [
       "O",
-      "N"
+      "N",
+      "F",
+      "D"
     ],
-    "full": "人弓 (ON)",
-    "secret": "氣：人弓 (ON)",
-    "quickCode": "ON"
+    "full": "人弓火木 (ONFD)",
+    "secret": "氣：人弓火木 (ONFD)",
+    "quickCode": "OD"
   },
   "她": {
     "char": "她",
@@ -44447,17 +50282,19 @@ const MASTER_CJ3_DICT = {
     "codes": [
       "尸",
       "一",
-      "木",
+      "一",
+      "口",
       "戈"
     ],
     "keys": [
       "S",
       "M",
-      "D",
+      "M",
+      "R",
       "I"
     ],
-    "full": "尸一木戈 (SMDI)",
-    "secret": "尋：尸一木戈 (SMDI)",
+    "full": "尸一一口戈 (SMMRI)",
+    "secret": "尋：尸一一口戈 (SMMRI)",
     "quickCode": "SI"
   },
   "上": {
@@ -44630,7 +50467,7 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "廿土戈廿 (TGIT)",
     "secret": "蓋：廿土戈廿 (TGIT)",
-    "quickCode": "GT"
+    "quickCode": "TT"
   },
   "頓": {
     "char": "頓",
@@ -44688,7 +50525,7 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "竹十口口 (HJRR)",
     "secret": "管：竹十口口 (HJRR)",
-    "quickCode": "JR"
+    "quickCode": "HR"
   },
   "認": {
     "char": "認",
@@ -44854,23 +50691,25 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "女中卜廿日 (VLYTA)",
     "secret": "響：女中卜廿日 (VLYTA)",
-    "quickCode": "YA"
+    "quickCode": "VA"
   },
   "次": {
     "char": "次",
     "codes": [
       "戈",
-      "人",
-      "弓"
+      "一",
+      "弓",
+      "人"
     ],
     "keys": [
       "I",
-      "O",
-      "N"
+      "M",
+      "N",
+      "O"
     ],
-    "full": "戈人弓 (ION)",
-    "secret": "次：戈人弓 (ION)",
-    "quickCode": "IN"
+    "full": "戈一弓人 (IMNO)",
+    "secret": "次：戈一弓人 (IMNO)",
+    "quickCode": "IO"
   },
   "水": {
     "char": "水",
@@ -44940,17 +50779,17 @@ const MASTER_CJ3_DICT = {
       "廿",
       "一",
       "一",
-      "尸"
+      "女"
     ],
     "keys": [
       "T",
       "M",
       "M",
-      "S"
+      "V"
     ],
-    "full": "廿一一尸 (TMMS)",
-    "secret": "甚：廿一一尸 (TMMS)",
-    "quickCode": "TS"
+    "full": "廿一一女 (TMMV)",
+    "secret": "甚：廿一一女 (TMMV)",
+    "quickCode": "TV"
   },
   "亂": {
     "char": "亂",
@@ -45706,7 +51545,7 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "口口田十 (RRWJ)",
     "secret": "單：口口田十 (RRWJ)",
-    "quickCode": "WJ"
+    "quickCode": "RJ"
   },
   "賣": {
     "char": "賣",
@@ -45956,7 +51795,7 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "竹心尸中 (HPSL)",
     "secret": "印：竹心尸中 (HPSL)",
-    "quickCode": "PL"
+    "quickCode": "HL"
   },
   "忽": {
     "char": "忽",
@@ -46098,7 +51937,7 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "大一人月 (KMOB)",
     "secret": "病：大一人月 (KMOB)",
-    "quickCode": "OB"
+    "quickCode": "KB"
   },
   "魯": {
     "char": "魯",
@@ -46116,7 +51955,7 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "弓田火日 (NWFA)",
     "secret": "魯：弓田火日 (NWFA)",
-    "quickCode": "WA"
+    "quickCode": "NA"
   },
   "托": {
     "char": "托",
@@ -46674,7 +52513,7 @@ const MASTER_CJ3_DICT = {
     ],
     "full": "人卜一口 (OYMR)",
     "secret": "信：人卜一口 (OYMR)",
-    "quickCode": "YR"
+    "quickCode": "OR"
   },
   "值": {
     "char": "值",
@@ -47626,16 +53465,18 @@ const MASTER_CJ3_DICT = {
       "竹",
       "人",
       "人",
+      "人",
       "人"
     ],
     "keys": [
       "H",
       "O",
       "O",
+      "O",
       "O"
     ],
-    "full": "竹人人人 (HOOO)",
-    "secret": "從：竹人人人 (HOOO)",
+    "full": "竹人人人人 (HOOOO)",
+    "secret": "從：竹人人人人 (HOOOO)",
     "quickCode": "HO"
   },
   "德": {
@@ -47775,21 +53616,21 @@ const MASTER_CJ3_DICT = {
     "quickCode": "YP"
   },
   "感": {
-  "char": "感",
-  "codes": [
-    "戈",
-    "口",
-    "心"
-  ],
-  "keys": [
-    "I",
-    "R",
-    "P"
-  ],
-  "full": "戈口心 (IRP)",
-  "secret": "感：戈口心 (IRP)",
-  "quickCode": "IP"
-},
+    "char": "感",
+    "codes": [
+      "戈",
+      "口",
+      "心"
+    ],
+    "keys": [
+      "I",
+      "R",
+      "P"
+    ],
+    "full": "戈口心 (IRP)",
+    "secret": "感：戈口心 (IRP)",
+    "quickCode": "IP"
+  },
   "慢": {
     "char": "慢",
     "codes": [
@@ -48111,19 +53952,19 @@ const MASTER_CJ3_DICT = {
     "codes": [
       "卜",
       "尸",
-      "卜",
+      "人",
       "人",
       "大"
     ],
     "keys": [
       "Y",
       "S",
-      "Y",
+      "O",
       "O",
       "K"
     ],
-    "full": "卜尸卜人大 (YSYOK)",
-    "secret": "族：卜尸卜人大 (YSYOK)",
+    "full": "卜尸人人大 (YSOOK)",
+    "secret": "族：卜尸人人大 (YSOOK)",
     "quickCode": "YK"
   },
   "既": {
@@ -48639,25 +54480,25 @@ const MASTER_CJ3_DICT = {
     "quickCode": "IT"
   },
   "禮": {
-  "char": "禮",
-  "codes": [
-    "戈",
-    "火",
-    "廿",
-    "田",
-    "廿"
-  ],
-  "keys": [
-    "I",
-    "F",
-    "T",
-    "W",
-    "T"
-  ],
-  "full": "戈火廿田廿 (IFTWT)",
-  "secret": "禮：戈火廿田廿 (IFTWT)",
-  "quickCode": "IT"
-},
+    "char": "禮",
+    "codes": [
+      "戈",
+      "火",
+      "廿",
+      "田",
+      "廿"
+    ],
+    "keys": [
+      "I",
+      "F",
+      "T",
+      "W",
+      "T"
+    ],
+    "full": "戈火廿田廿 (IFTWT)",
+    "secret": "禮：戈火廿田廿 (IFTWT)",
+    "quickCode": "IT"
+  },
   "程": {
     "char": "程",
     "codes": [
@@ -49667,18 +55508,18 @@ const MASTER_CJ3_DICT = {
     "codes": [
       "卜",
       "土",
-      "戈",
-      "大"
+      "廿",
+      "手"
     ],
     "keys": [
       "Y",
       "G",
-      "I",
-      "K"
+      "T",
+      "Q"
     ],
-    "full": "卜土戈大 (YGIK)",
-    "secret": "達：卜土戈大 (YGIK)",
-    "quickCode": "YK"
+    "full": "卜土廿手 (YGTQ)",
+    "secret": "達：卜土廿手 (YGTQ)",
+    "quickCode": "YQ"
   },
   "還": {
     "char": "還",
@@ -50159,12 +56000,3 @@ const MASTER_CJ3_DICT = {
     "quickCode": "WR"
   }
 };
-
-if (typeof window !== 'undefined') {
-  window.DATA = DATA;
-  window.MODE2_WEEKLY_BANKS = MODE2_WEEKLY_BANKS;
-  window.MASTER_CJ3_DICT = MASTER_CJ3_DICT;
-}
-if (typeof module !== 'undefined' && module.exports) {
-  module.exports = { DATA, MODE2_WEEKLY_BANKS, MASTER_CJ3_DICT };
-}
