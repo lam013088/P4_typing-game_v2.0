@@ -258,27 +258,46 @@ async function fetchCloudLeaderboard(silent = false) {
       if (data.speedLeaderboard || data.speedByWeek || data.speedRecords) {
         DATA.cloud_speed_records = data.speedLeaderboard || data.speedByWeek || data.speedRecords;
       }
-      // 僅在雲端明確提供 homeworkTop40 時才更新 DATA.top40，嚴禁使用 combatLeaderboard 覆蓋
-      if (Array.isArray(data.homeworkTop40) && data.homeworkTop40.length > 0) {
-        DATA.top40 = data.homeworkTop40;
-      } else if (Array.isArray(data.top40) && data.top40.length > 0) {
-        DATA.top40 = data.top40;
-      }
-      if (Array.isArray(DATA.top40)) {
-        DATA.top40 = DATA.top40.map(s => Object.assign({}, s, { cls: s.cls || s.class || '', num: s.num !== undefined ? s.num : s.seat }));
-      }
       if (data.class_top10) {
         Object.keys(data.class_top10).forEach(ck => {
           if (Array.isArray(data.class_top10[ck])) {
-            data.class_top10[ck] = data.class_top10[ck].map(s => Object.assign({}, s, { cls: s.cls || s.class || ck, num: s.num !== undefined ? s.num : s.seat }));
+            data.class_top10[ck] = data.class_top10[ck].map(s => {
+              const cls = s.cls || s.class || ck;
+              const num = s.num !== undefined ? s.num : s.seat;
+              const name = (s.name && isNaN(Number(s.name))) ? s.name : `${cls} ${String(num).padStart(2, '0')}號`;
+              return Object.assign({}, s, { cls, num, name });
+            });
           }
         });
         DATA.class_top10 = data.class_top10;
       }
+      // 僅在雲端明確提供 homeworkTop40 時才更新 DATA.top40，並自動修正無姓名欄導致的欄位右移
+      const rawTop40 = (Array.isArray(data.homeworkTop40) && data.homeworkTop40.length > 0)
+        ? data.homeworkTop40
+        : ((Array.isArray(data.top40) && data.top40.length > 0) ? data.top40 : null);
+      if (rawTop40) {
+        DATA.top40 = rawTop40.map(s => {
+          const cls = s.cls || s.class || '';
+          const num = s.num !== undefined ? s.num : s.seat;
+          const isShifted = (!isNaN(Number(s.name)) && Number(s.total) <= 5 && Number(s.hw4) >= 100);
+          let total = isShifted ? Number(s.hw4) : Number(s.total || 0);
+          let stamps = isShifted ? Number(s.total) : Number(s.stamps || s.badges || 0);
+          let dateStr = s.date || '';
+          if (!dateStr && DATA.class_top10 && Array.isArray(DATA.class_top10[cls])) {
+            const match = DATA.class_top10[cls].find(x => Number(x.num) === Number(num));
+            if (match && match.date) dateStr = match.date;
+          }
+          const name = (s.name && isNaN(Number(s.name))) ? s.name : `${cls} ${String(num).padStart(2, '0')}號`;
+          return Object.assign({}, s, { cls, num, name, total, stamps, badges: stamps, date: dateStr });
+        });
+      }
       if (Array.isArray(data.top12_errors) && data.top12_errors.length > 0) {
-        DATA.top12_errors = data.top12_errors;
-        DATA.cangjie_words = data.top12_errors;
-        try { renderVocabTable(); } catch(e) {}
+        const isConsistent = data.top12_errors.every(t => !t.secret || !t.first_key || !t.last_key || t.secret.includes(t.first_key + t.last_key));
+        if (isConsistent) {
+          DATA.top12_errors = data.top12_errors;
+          DATA.cangjie_words = data.top12_errors;
+          try { renderVocabTable(); } catch(e) {}
+        }
       }
       if (data.perfect_students) DATA.perfect_students = data.perfect_students;
       updateDynamicHonorRollHeader(data);
