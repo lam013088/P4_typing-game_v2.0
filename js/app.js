@@ -1343,7 +1343,7 @@ function initLoginDropdowns() {
       return stats;
     }
 
-    function saveStudentStats(cls, num, addScore, addKill, mode, bestTime = null, wordCount = 10, weekKey = null) {
+    function saveStudentStats(cls, num, addScore, addKill, mode, bestTime = null, wordCount = 10, weekKey = null, extraPayload = null) {
       if (!weekKey) {
         const actWk = (typeof getActiveSpeedWeek === 'function') ? getActiveSpeedWeek() : 'w8';
         weekKey = `${actWk}_hw1`;
@@ -1443,8 +1443,8 @@ function initLoginDropdowns() {
         try { renderSpeedLeaderboardTable(); } catch(e) {}
       }
 
-      // 背景發送可靠 Webhook 至 Google Apps Script
-      sendReliableWebhook({
+      // 背景發送單一可靠 Webhook 至 Google Apps Script
+      const webhookPayload = Object.assign({
         grade: 4,
         cls: cls,
         num: num,
@@ -1458,7 +1458,8 @@ function initLoginDropdowns() {
         totalScore: updated.totalScore,
         kills: updated.kills,
         timestamp: updated.lastTime
-      });
+      }, extraPayload || {});
+      sendReliableWebhook(webhookPayload);
 
       return updated;
     }
@@ -4236,6 +4237,7 @@ function initLoginDropdowns() {
     }
 
     function onSiegeGameOver() {
+      if (!siegeRunning) return;
       siegeRunning = false;
       if (siegeAnimId) cancelAnimationFrame(siegeAnimId);
       if (siegeTimeInterval) clearInterval(siegeTimeInterval);
@@ -4246,22 +4248,20 @@ function initLoginDropdowns() {
         decayMult = P4Mode.getScoreDecayMultiplier('siege', currentStudent.cls, currentStudent.num, isTeacherCheck);
       }
       const earned = Math.round(siegeScore * decayMult);
+      siegeScore = 0;
 
       if (currentStudent && earned > 0) {
-        saveStudentStats(currentStudent.cls, currentStudent.num, earned, siegeKills > 0, 'siege');
-        sendReliableWebhook({
-          grade: 4,
-          cls: currentStudent.cls,
-          num: currentStudent.num,
-          scoreDelta: earned,
-          roundScore: earned,
-          gameMode: 'siege',
-          mode: 'siege',
-          kills: siegeKills,
-          level: siegeLevel,
-          survSeconds: siegeSeconds,
-          timestamp: new Date().toISOString()
-        });
+        saveStudentStats(
+          currentStudent.cls,
+          currentStudent.num,
+          earned,
+          siegeKills > 0,
+          'siege',
+          null,
+          siegeKills,
+          null,
+          { kills: siegeKills, level: siegeLevel, survSeconds: siegeSeconds }
+        );
       }
 
       const overOverlay = document.getElementById('siege-over-overlay');
@@ -6751,82 +6751,22 @@ if (typeof global !== 'undefined') {
 }
 
     // =========================================================================
-    // ⚡ 教師測試專屬全解鎖引擎 (嚴格僅保留：Ctrl+Alt+P [Mac: Option+Shift+P] 與 連點計分規則橫幅 3 下)
+    // 🔒 教師測試全解鎖快捷鍵已關閉（已停用 Ctrl+Alt+P / Option+Shift+P 與全域呼叫）
     // =========================================================================
-    function toggleTeacherUnlockMode(forceState) {
-      isTeacherMode = (typeof forceState === "boolean") ? forceState : !isTeacherMode;
-      if (typeof window !== "undefined") window.isTeacherMode = isTeacherMode;
-      if (typeof global !== "undefined") global.isTeacherMode = isTeacherMode;
-
-      // 若教師在首頁登入框（尚未選擇學生）直接觸發解鎖，自動以測試身份進入戰鬥主畫面
-      if (isTeacherMode) {
-        const idSec = document.getElementById("identity-section");
-        const batSec = document.getElementById("battle-section");
-        const confirmModal = document.getElementById("modal-confirm");
-        if (confirmModal) confirmModal.style.display = "none";
-        if (!currentStudent) {
-          currentStudent = { cls: "P4A", num: 1, name: "訓練家" };
-        }
-        if (batSec && batSec.style.display === "none") {
-          if (idSec) idSec.style.display = "none";
-          batSec.style.display = "block";
-          try { if (typeof loadStudentProfile === "function") loadStudentProfile(); } catch(e) {}
-          try { if (typeof startNewSession === "function" && !currentQuiz) startNewSession(); } catch(e) {}
-        }
-      }
-
-      if (typeof renderModeTabs === "function") {
-        try { renderModeTabs(); } catch(err) { console.error("renderModeTabs err:", err); }
-      }
-      if (typeof initSpeedWeekDropdown === "function") {
-        try { initSpeedWeekDropdown(); } catch(err) {}
-        setTimeout(() => { try { initSpeedWeekDropdown(); } catch(err) {} }, 50);
-      }
-
-      const tip = isTeacherMode
-        ? "🔓【教師測試特權已啟動】全部遊戲鏈條已全數解鎖！可自由進入站 1~4 及手速賽全部週次"
-        : "🔒【教師測試特權已關閉】已恢復學生正常每日階梯解鎖鏈條";
-      if (typeof showPassToast === "function") {
-        showPassToast(tip);
-      }
-      return isTeacherMode;
+    function toggleTeacherUnlockMode() {
+      isTeacherMode = false;
+      if (typeof window !== "undefined") window.isTeacherMode = false;
+      if (typeof global !== "undefined") global.isTeacherMode = false;
+      return false;
     }
 
     if (typeof window !== "undefined") {
-      window.toggleTeacherUnlockMode = toggleTeacherUnlockMode;
       window.renderModeTabs = renderModeTabs;
       window.setGameMode = setGameMode;
     }
     if (typeof global !== "undefined") {
-      global.toggleTeacherUnlockMode = toggleTeacherUnlockMode;
       global.renderModeTabs = renderModeTabs;
       global.setGameMode = setGameMode;
-    }
-
-    if (typeof window !== "undefined" && !window.__p4TeacherShortcutBound) {
-      window.__p4TeacherShortcutBound = true;
-      // 方式一（原方式二）：僅限 Ctrl + Alt + P (Windows) 或 Option + Shift + P (Mac)
-      window.addEventListener("keydown", function(e) {
-        if (e.repeat) return;
-        const code = e.code || "";
-        const key = e.key || "";
-        const kc = e.keyCode || e.which || 0;
-        const isPKey = (
-          code === "KeyP" ||
-          kc === 80 ||
-          key === "p" || key === "P" || key === "∏" || key === "π" || key === "心"
-        );
-        const isCtrlAlt = (e.ctrlKey && e.altKey && !e.shiftKey && !e.metaKey);
-        const isOptShift = (e.altKey && e.shiftKey && !e.ctrlKey && !e.metaKey);
-        if (isPKey && (isCtrlAlt || isOptShift)) {
-          if (e.preventDefault) e.preventDefault();
-          if (e.stopPropagation) e.stopPropagation();
-          if (e.stopImmediatePropagation) e.stopImmediatePropagation();
-          toggleTeacherUnlockMode();
-        }
-      }, true);
-
-      // 🛡️ 已移除點擊「計分規則」橫幅 3 下觸發教師特權之機制，杜絕學生誤觸顯示【教師測試特權已啟動】
     }
 
 
